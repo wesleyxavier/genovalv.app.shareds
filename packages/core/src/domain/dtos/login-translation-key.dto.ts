@@ -31,4 +31,10 @@ export type LoginTranslationKey =
   | 'mfa.yubikey.hint'
   | 'mfa.biometric.label'
   | 'mfa.biometric.title'
-  | 'mfa.biometric.hint';
+  | 'mfa.biometric.hint'
+  | 'table.actionsColumn'
+  | 'pagination.label'
+  | 'pagination.previous'
+  | 'pagination.next'
+  | 'pagination.range'
+  | 'pagination.empty';

@@ -105,8 +105,8 @@
     "semantic_hash": ""
   },
   "packages/elements/package.json": {
-    "mtime": 1795893132.6244612,
-    "ast_hash": "cad8ec3cfda083b223c9d1d8ae4b9761",
+    "mtime": 1795894400.7293894,
+    "ast_hash": "2b6580a3c6a3b7746fc6c599cc8005f0",
     "semantic_hash": ""
   },
   "packages/elements/src/components/genova-action-button.ts": {
@@ -845,8 +845,8 @@
     "semantic_hash": ""
   },
   "packages/core/src/domain/dtos/login-translation-key.dto.ts": {
-    "mtime": 1795893132.574782,
-    "ast_hash": "34c81b6927a20bbbfdcfc43f3bffedd7",
+    "mtime": 1795894234.096916,
+    "ast_hash": "7b502ffe379fdc58c1723002da467a34",
     "semantic_hash": ""
   },
   "packages/core/src/domain/dtos/login-validation-result.dto.ts": {
@@ -1149,11 +1149,6 @@
     "ast_hash": "fc8a0f5fa523e03045bb3f564dde8770",
     "semantic_hash": ""
   },
-  "packages/elements/src/components/data/genova-table.ts": {
-    "mtime": 1795893132.6338148,
-    "ast_hash": "b41bff5ce5c9997495d65347fa733ae6",
-    "semantic_hash": ""
-  },
   "packages/elements/src/components/data/genova-tag.ts": {
     "mtime": 1795893132.634319,
     "ast_hash": "f64ec85cb652acccbbabdf5edeb4e0ab",
@@ -1330,8 +1325,8 @@
     "semantic_hash": ""
   },
   "packages/elements/tests/etapa1.elements.test.ts": {
-    "mtime": 1795893132.670615,
-    "ast_hash": "cd780a0f3c6f867cd89a581677fa8fe9",
+    "mtime": 1795894414.625464,
+    "ast_hash": "f891e27fe734a31e3ac57ea4e213fd73",
     "semantic_hash": ""
   },
   "playground/src/stories/etapa1/00-fundamentos.stories.ts": {
@@ -1855,13 +1850,13 @@
     "semantic_hash": ""
   },
   "packages/elements/src/components/data/genova-pagination.styles.ts": {
-    "mtime": 1795893132.6316748,
-    "ast_hash": "06ec096681f3a870f726533c0f3c7999",
+    "mtime": 1795894279.1922646,
+    "ast_hash": "55b20d09714c6e89e5b9c3855c5f0542",
     "semantic_hash": ""
   },
   "packages/elements/src/components/data/genova-pagination.ts": {
-    "mtime": 1795893132.6326754,
-    "ast_hash": "7f677e4051b5a1808044f368e088343e",
+    "mtime": 1795894278.169771,
+    "ast_hash": "588e307db41858e4d83ab7a9cd5ed48e",
     "semantic_hash": ""
   },
   "packages/elements/src/components/forms/genova-file-dropzone.styles.ts": {
@@ -2105,18 +2100,18 @@
     "semantic_hash": ""
   },
   "packages/core/src/domain/constants/login-translations.en.ts": {
-    "mtime": 1795893132.5574088,
-    "ast_hash": "5be1d4888bff34bd73e590ee0db2bd1b",
+    "mtime": 1795894234.097916,
+    "ast_hash": "1a2df614f2b884119e4c41a322a15a1a",
     "semantic_hash": ""
   },
   "packages/core/src/domain/constants/login-translations.es.ts": {
-    "mtime": 1795893132.5574088,
-    "ast_hash": "978574d1dd403948bdeba0e85af6dce1",
+    "mtime": 1795894234.097916,
+    "ast_hash": "a1dbfbd47361bf18d64e05df5d08e93e",
     "semantic_hash": ""
   },
   "packages/core/src/domain/constants/login-translations.pt.ts": {
-    "mtime": 1795893132.5584083,
-    "ast_hash": "08efbc20598550c8bd6967024f082f3d",
+    "mtime": 1795894234.096916,
+    "ast_hash": "c36d1e3bcb04fd9f8896621cd6764c37",
     "semantic_hash": ""
   },
   "packages/core/src/domain/validators/format-document-mask.ts": {
@@ -2255,8 +2250,8 @@
     "semantic_hash": ""
   },
   "specs/014-table-avatar-evolution/plan.md": {
-    "mtime": 1795893132.8087187,
-    "ast_hash": "4d52063c2eee1e1e61464007dd17a399",
+    "mtime": 1795894433.2280693,
+    "ast_hash": "6b85418b0e05c5e7441fd9c708a67d8f",
     "semantic_hash": ""
   },
   "specs/014-table-avatar-evolution/quickstart.md": {
@@ -2265,8 +2260,8 @@
     "semantic_hash": ""
   },
   "specs/014-table-avatar-evolution/research.md": {
-    "mtime": 1795893132.8102758,
-    "ast_hash": "78c0cdd6e33f831f85134b42d40437e9",
+    "mtime": 1795894433.1542022,
+    "ast_hash": "5bec54a31e67bd9ad1852cf7bb34f637",
     "semantic_hash": ""
   },
   "specs/014-table-avatar-evolution/spec.md": {
@@ -2275,8 +2270,8 @@
     "semantic_hash": ""
   },
   "specs/014-table-avatar-evolution/tasks.md": {
-    "mtime": 1795894138.5871487,
-    "ast_hash": "b358df5e16352cea6e70053967e9e70c",
+    "mtime": 1795895041.0275352,
+    "ast_hash": "ba02c7188eb4f1e7cdd8fe78835c7cab",
     "semantic_hash": ""
   },
   "specs/014-table-avatar-evolution/design/ref-foto-perfil-estados.webp": {
@@ -2290,8 +2285,8 @@
     "semantic_hash": ""
   },
   "packages/core/src/exports/application-and-ui.ts": {
-    "mtime": 1795893238.3919282,
-    "ast_hash": "84b04024e2be8b2d131b62f93c92f232",
+    "mtime": 1795894234.020399,
+    "ast_hash": "8ae648a8bfd2ad82be7974da324bf80c",
     "semantic_hash": ""
   },
   "packages/core/src/exports/auth-domain.ts": {
@@ -2320,8 +2315,8 @@
     "semantic_hash": ""
   },
   "packages/elements/src/registry/data-elements.ts": {
-    "mtime": 1795893239.032387,
-    "ast_hash": "a8d988acd8667cfe4bd2cbd581fb6a1c",
+    "mtime": 1795894279.3444679,
+    "ast_hash": "044892603a56b4c3889285fde471b601",
     "semantic_hash": ""
   },
   "packages/elements/src/registry/element-entry.ts": {
@@ -2337,6 +2332,76 @@
   "packages/elements/src/registry/navigation-elements.ts": {
     "mtime": 1795893238.9532833,
     "ast_hash": "a256793bebf3ecded16282f2ec53dcef",
+    "semantic_hash": ""
+  },
+  "packages/core/src/domain/dtos/data-table.dto.ts": {
+    "mtime": 1795894233.6159196,
+    "ast_hash": "5672db4e90521652d03e11990ab9953d",
+    "semantic_hash": ""
+  },
+  "packages/core/src/domain/helpers/data-table.helpers.ts": {
+    "mtime": 1795894233.6826046,
+    "ast_hash": "00f8e0805d153f7de367d864d47ca809",
+    "semantic_hash": ""
+  },
+  "packages/core/tests/data-table.test.ts": {
+    "mtime": 1795894211.9392962,
+    "ast_hash": "5684f8d054df556c52eafae19e4f0131",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/table/genova-table.actions.styles.ts": {
+    "mtime": 1795894278.047329,
+    "ast_hash": "eb14f6ce07021100a85c6c5a41b89f2c",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/table/genova-table.actions.ts": {
+    "mtime": 1795894277.8766017,
+    "ast_hash": "cf01da73d085134c49946316b8f90070",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/table/genova-table.cells.styles.ts": {
+    "mtime": 1795894277.9867377,
+    "ast_hash": "a090d3d6bf7c1b65ebe7289f39f15c3a",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/table/genova-table.cells.ts": {
+    "mtime": 1795894277.815947,
+    "ast_hash": "c411044b779806941b1d72ac3d402be8",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/table/genova-table.icons.ts": {
+    "mtime": 1795894277.7578573,
+    "ast_hash": "d71a28257590e444c77d52fa898682f8",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/table/genova-table.styles.ts": {
+    "mtime": 1795894277.936407,
+    "ast_hash": "27cedb62edd4ada9adb326a44c8d1d64",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/table/genova-table.ts": {
+    "mtime": 1795894296.3526404,
+    "ast_hash": "f4dedcfc09742159113f56326f1a4d80",
+    "semantic_hash": ""
+  },
+  "packages/elements/tests/data-table.cells.test.ts": {
+    "mtime": 1795894401.1520846,
+    "ast_hash": "8c3de9a39e3b45057a3bd7d1e450e5a1",
+    "semantic_hash": ""
+  },
+  "packages/elements/tests/pagination.test.ts": {
+    "mtime": 1795894212.059587,
+    "ast_hash": "6859e09318c632ad7823f9e20a9db3ff",
+    "semantic_hash": ""
+  },
+  "playground/src/stories/flows/company-list.data.ts": {
+    "mtime": 1795894454.6130478,
+    "ast_hash": "2c7f2a30f0f1bbb22a5ee4b6874b13fa",
+    "semantic_hash": ""
+  },
+  "playground/src/stories/flows/company-list.stories.ts": {
+    "mtime": 1795894454.6818023,
+    "ast_hash": "2b0ef1f266674bdc315c5b48c6beb8d8",
     "semantic_hash": ""
   }
 }

@@ -34,4 +34,10 @@ export const LOGIN_TRANSLATIONS_EN: LoginDictionary = {
   'mfa.biometric.label': 'Biometrics',
   'mfa.biometric.title': 'Biometric Authentication Ready',
   'mfa.biometric.hint': 'Place your finger on Touch ID or use Windows Hello.',
+  'table.actionsColumn': 'Actions',
+  'pagination.label': 'Pagination',
+  'pagination.previous': 'Previous',
+  'pagination.next': 'Next',
+  'pagination.range': '{start}–{end} of {total}',
+  'pagination.empty': '0 of 0',
 };

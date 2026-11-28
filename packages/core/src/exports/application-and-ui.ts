@@ -12,3 +12,5 @@ export * from '../domain/dtos/list-ui.dto';
 export * from '../domain/helpers/list-ui.helpers';
 export * from '../domain/dtos/file-upload.dto';
 export * from '../domain/helpers/file-upload.helpers';
+export * from '../domain/dtos/data-table.dto';
+export * from '../domain/helpers/data-table.helpers';

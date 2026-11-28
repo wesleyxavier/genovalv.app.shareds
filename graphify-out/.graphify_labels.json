@@ -212,8 +212,14 @@
   "210": "check-prerequisites.ps1",
   "211": "resolve-template.ps1",
   "212": "setup-plan.ps1",
+  "213": "Phase 3: US1 - Conteúdo rico, ações e paginação compacta (P1) 🎯 MVP",
   "214": "vite.config.ts",
+  "215": "Phase 4: US2 - Troca de foto com recorte (P2)",
   "216": "genova-table.ts",
+  "217": "GenovaControlBoxElement",
+  "218": "GenovaDividerElement",
+  "219": "GenovaHeadingElement",
   "220": "genova-radio-button-group.ts",
+  "221": "GenovaPseudoBoxElement",
   "229": "Data Model: 014-table-avatar-evolution"
 }

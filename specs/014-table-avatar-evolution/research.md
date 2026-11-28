@@ -85,3 +85,14 @@
   [design/](design/) como referência de layout.
 - **Mudança visível**: as iniciais passam de fundo lilás claro para roxo sólido com texto branco,
   como na imagem; isso altera a aparência dos avatares já em uso, sem exigir mudança de código.
+
+## R12. DOM de teste da tabela
+
+- **Achado**: o happy-dom 17.6.3 descarta `<tr>`, `<th>` e `<td>` com atributos dinâmicos em
+  templates do Lit (`Detected duplicate attribute bindings`). Reproduzido em teste mínimo.
+- **Decision** (aprovada pelo usuário durante a implementação): `jsdom` como `devDependency` de
+  `packages/elements`, só nos testes que montam a tabela (`// @vitest-environment jsdom`). Os
+  demais seguem em `happy-dom`. A tabela continua usando `<table>` nativa.
+- **Alternatives**: atualizar o happy-dom (afeta todos os testes; correção não verificada);
+  tabela com `div` e ARIA (perde a semântica nativa por causa da ferramenta de teste).
+- **Nota**: `jsdom` 31 exige Node `^22.22.2`, `^24.15.0` ou `>=26`.

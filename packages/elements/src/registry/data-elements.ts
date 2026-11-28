@@ -2,7 +2,7 @@ import { GenovaAvatarElement } from '../components/data/genova-avatar';
 import { GenovaBadgeElement } from '../components/data/genova-badge';
 import { GenovaListElement } from '../components/data/genova-list';
 import { GenovaStatsElement } from '../components/data/genova-stats';
-import { GenovaTableElement } from '../components/data/genova-table';
+import { GenovaTableElement } from '../components/data/table/genova-table';
 import { GenovaTagElement } from '../components/data/genova-tag';
 import { GenovaListToolbarElement } from '../components/data/genova-list-toolbar';
 import { GenovaPaginationElement } from '../components/data/genova-pagination';

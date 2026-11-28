@@ -63,23 +63,23 @@ usos legados sem alteração.
 
 ### Testes primeiro
 
-- [ ] T006 [P] [US1] Criar `core/tests/data-table.test.ts` para `normalizeColumns` ("`string`
+- [X] T006 [P] [US1] Criar `core/tests/data-table.test.ts` para `normalizeColumns` ("`string`
   vira `{ id: índice, label }`") e `normalizeRows` ("`string[]` vira linha com id igual ao
   índice e células pelo id da coluna"; "Célula ausente é exibida vazia"; célula `string`
   equivale a `text`; formatos novos passam inalterados)
-- [ ] T007 [P] [US1] Criar `el/tests/data-table.cells.test.ts`: tipos `text`, `stacked`, `mono`,
+- [X] T007 [P] [US1] Criar `el/tests/data-table.cells.test.ts`: tipos `text`, `stacked`, `mono`,
   `badge`, `buttons`; coluna de ações alinhada à direita só quando alguma linha define
   `actions`; `genova-row-action` com `{ rowId, actionId }`; desabilitados não emitem; ícones com
   nome acessível; `slot="footer"`; formato legado `string[]`/`string[][]`; texto nunca é
   interpretado como HTML
-- [ ] T008 [P] [US1] Criar `el/tests/pagination.test.ts`: padrão `numbered` inalterado em
+- [X] T008 [P] [US1] Criar `el/tests/pagination.test.ts`: padrão `numbered` inalterado em
   pt-BR; `variant="compact"` com "1–6 de 6", só anterior e próxima, desabilitados em página
   única; total zero no compacto exibe "0 de 0"; textos e `aria-label` nos três idiomas nos dois
   modos; `genova-page-change` com `{ page }`
 
 ### Implementação
 
-- [ ] T009 [US1] Criar `core/src/domain/dtos/data-table.dto.ts` com os tipos de
+- [X] T009 [US1] Criar `core/src/domain/dtos/data-table.dto.ts` com os tipos de
   `data-model.md`: `TableColumn` (`id`, `label`, `align?: 'start' | 'end'`, `sortable?`),
   `TableRow` (`id`, `label?`, `cells`, `actions?`), `TableRowAction` (`id`, `label`, `icon`,
   `disabled?`), `TableCellButton` (`id`, `label`, `variant?: 'primary' | 'secondary'`, `icon?`,
@@ -88,30 +88,30 @@ usos legados sem alteração.
   `TableViewState` (`'ready' | 'loading' | 'error'`) e `TableCell` (`text`: `value`, `muted?`;
   `stacked`: `primary`, `secondary?`; `mono`: `value`; `badge`: `label`,
   `variant: 'success' | 'error' | 'warning' | 'neutral'`; `buttons`: `buttons`; ou `string`)
-- [ ] T010 [US1] Criar `core/src/domain/helpers/data-table.helpers.ts` (`normalizeColumns`,
+- [X] T010 [US1] Criar `core/src/domain/helpers/data-table.helpers.ts` (`normalizeColumns`,
   `normalizeRows`) e exportar tipos e funções pelos barrels do core
-- [ ] T011 [US1] Adicionar chaves `table.actionsColumn` e `pagination.*` (rótulo de navegação,
+- [X] T011 [US1] Adicionar chaves `table.actionsColumn` e `pagination.*` (rótulo de navegação,
   anterior, próxima, intervalo `{start}–{end} de {total}`, vazio "0 de 0") em
   `core/src/domain/dtos/login-translation-key.dto.ts` e nos três
   `core/src/domain/constants/login-translations.{pt,en,es}.ts`
-- [ ] T012 [US1] Mover `el/src/components/data/genova-table.ts` para
+- [X] T012 [US1] Mover `el/src/components/data/genova-table.ts` para
   `el/src/components/data/table/` e implementar `genova-table.ts`, `genova-table.cells.ts`,
   `genova-table.actions.ts`, `genova-table.icons.ts` e `genova-table.styles.ts` conforme o
   contrato e `design/ref-listagem-empresas.webp` (cartão, cabeçalho em maiúsculas, selos,
   botões, ações à direita, textos longos sem sobrepor colunas, `slot="footer"`); atualizar o
   import no registro
-- [ ] T013 [US1] Em `el/src/components/data/genova-pagination.ts` e
+- [X] T013 [US1] Em `el/src/components/data/genova-pagination.ts` e
   `genova-pagination.styles.ts`, adicionar `variant: 'numbered' | 'compact'` (padrão
   `numbered`) e `locale`
-- [ ] T014 [US1] Criar a story "Empresas clientes" (6 linhas, dados fictícios da imagem, barra
+- [X] T014 [US1] Criar a story "Empresas clientes" (6 linhas, dados fictícios da imagem, barra
   `genova-list-toolbar` e paginação compacta) em
   `playground/src/stories/flows/company-list.stories.ts`, mantendo
   `playground/src/stories/atoms/table.stories.ts` sem alteração
-- [ ] T015 [US1] Rodar `npm run build` e `npm run test:coverage` (core em 100%)
+- [X] T015 [US1] Rodar `npm run build` e `npm run test:coverage` (core em 100%)
 
 ### Commit do grupo US1
 
-- [ ] T016 [US1] Pedir autorização e então `git commit` + `git push`
+- [X] T016 [US1] Pedir autorização e então `git commit` + `git push`
 
 ---
 
