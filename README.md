@@ -26,6 +26,8 @@ npm run test:edge:hmr   # HMR/WebSocket via borda
 
 ## Proxy de borda local (simulação Cloudflare)
 
+> **Cloudflare em produção é opcional** (decisão de 2026-11-28, ver `New/README.md` §2 "Domínio, roteamento e hospedagem"). Este proxy local continua útil para validar TLS e o roteamento por host e caminho.
+>
 > **Simulação de desenvolvimento.** Não é equivalente funcional ao Cloudflare real: não há rede global, DDoS, Bot Management nem WAF gerenciado. Serve para validar o contrato de borda (HTTPS, headers `CF-*`, cache, rate limit e bloqueios básicos) antes do deploy.
 
 Nginx em Docker (`edge/`, specs `002-cloudflare-edge-proxy` e `010-shared-cleanup-and-edge-proxy`), sem instalar Nginx/OpenSSL no host e sem serviço `postgres` no `docker-compose.yml`:
