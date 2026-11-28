@@ -1336,7 +1336,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_execute_idempotent_usecase",
-      "community": 51,
+      "community": 96,
       "norm_label": "execute-idempotent.usecase.ts"
     },
     {
@@ -1346,7 +1346,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_execute_idempotent_usecase_executeidempotent",
-      "community": 51,
+      "community": 96,
       "norm_label": "executeidempotent()"
     },
     {
@@ -1356,7 +1356,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_post_login_action_usecase",
-      "community": 5,
+      "community": 54,
       "norm_label": "post-login-action.usecase.ts"
     },
     {
@@ -1366,7 +1366,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_post_login_action_usecase_onexecutepostlogin",
-      "community": 5,
+      "community": 54,
       "norm_label": "onexecutepostlogin()"
     },
     {
@@ -1576,7 +1576,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_mfa_guidance_map_mfa_guidance_map",
-      "community": 182,
+      "community": 35,
       "norm_label": "mfa_guidance_map"
     },
     {
@@ -1666,7 +1666,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_entry_dto",
-      "community": 54,
+      "community": 55,
       "norm_label": "audit-log-entry.dto.ts"
     },
     {
@@ -1676,7 +1676,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_entry_dto_auditlogentry",
-      "community": 54,
+      "community": 55,
       "norm_label": "auditlogentry"
     },
     {
@@ -1686,7 +1686,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_input_dto",
-      "community": 54,
+      "community": 55,
       "norm_label": "audit-log-input.dto.ts"
     },
     {
@@ -1696,7 +1696,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_input_dto_auditloginput",
-      "community": 54,
+      "community": 55,
       "norm_label": "auditloginput"
     },
     {
@@ -1706,7 +1706,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_level_dto",
-      "community": 54,
+      "community": 55,
       "norm_label": "audit-log-level.dto.ts"
     },
     {
@@ -1716,7 +1716,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_level_dto_auditloglevel",
-      "community": 54,
+      "community": 55,
       "norm_label": "auditloglevel"
     },
     {
@@ -1746,7 +1746,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_auth0_token_claims_dto",
-      "community": 5,
+      "community": 92,
       "norm_label": "auth0-token-claims.dto.ts"
     },
     {
@@ -1756,7 +1756,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_auth0_token_claims_dto_auth0tokenclaims",
-      "community": 5,
+      "community": 92,
       "norm_label": "auth0tokenclaims"
     },
     {
@@ -1826,7 +1826,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_binding_validation_result_dto",
-      "community": 5,
+      "community": 54,
       "norm_label": "binding-validation-result.dto.ts"
     },
     {
@@ -1836,7 +1836,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_binding_validation_result_dto_bindingvalidationresult",
-      "community": 5,
+      "community": 54,
       "norm_label": "bindingvalidationresult"
     },
     {
@@ -1846,7 +1846,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_branch_type_dto",
-      "community": 5,
+      "community": 92,
       "norm_label": "branch-type.dto.ts"
     },
     {
@@ -1856,7 +1856,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_branch_type_dto_branchtype",
-      "community": 5,
+      "community": 92,
       "norm_label": "branchtype"
     },
     {
@@ -2076,7 +2076,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_idempotency_record_dto",
-      "community": 51,
+      "community": 96,
       "norm_label": "idempotency-record.dto.ts"
     },
     {
@@ -2086,7 +2086,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_idempotency_record_dto_idempotencyrecord",
-      "community": 51,
+      "community": 96,
       "norm_label": "idempotencyrecord"
     },
     {
@@ -2096,7 +2096,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_list_ui_dto",
-      "community": 51,
+      "community": 176,
       "norm_label": "list-ui.dto.ts"
     },
     {
@@ -2106,7 +2106,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_list_ui_dto_listfilteroption",
-      "community": 51,
+      "community": 176,
       "norm_label": "listfilteroption"
     },
     {
@@ -2116,7 +2116,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_list_ui_dto_listfilterconfig",
-      "community": 51,
+      "community": 176,
       "norm_label": "listfilterconfig"
     },
     {
@@ -2126,7 +2126,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_list_ui_dto_paginationsummary",
-      "community": 51,
+      "community": 176,
       "norm_label": "paginationsummary"
     },
     {
@@ -2456,7 +2456,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_entities_company_binding_entity",
-      "community": 5,
+      "community": 92,
       "norm_label": "company-binding.entity.ts"
     },
     {
@@ -2466,7 +2466,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_entities_company_binding_entity_companybinding",
-      "community": 5,
+      "community": 92,
       "norm_label": "companybinding"
     },
     {
@@ -2546,7 +2546,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_entities_user_model_entity_usermodel",
-      "community": 5,
+      "community": 107,
       "norm_label": "usermodel"
     },
     {
@@ -2636,7 +2636,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_list_ui_helpers",
-      "community": 51,
+      "community": 176,
       "norm_label": "list-ui.helpers.ts"
     },
     {
@@ -2646,7 +2646,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_list_ui_helpers_computepaginationrange",
-      "community": 51,
+      "community": 176,
       "norm_label": "computepaginationrange()"
     },
     {
@@ -2656,7 +2656,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_list_ui_helpers_formatmaskedcpf",
-      "community": 51,
+      "community": 176,
       "norm_label": "formatmaskedcpf()"
     },
     {
@@ -2726,7 +2726,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iaudit_logger",
-      "community": 54,
+      "community": 55,
       "norm_label": "iaudit-logger.ts"
     },
     {
@@ -2736,7 +2736,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iaudit_logger_auditlogger",
-      "community": 54,
+      "community": 55,
       "norm_label": "auditlogger"
     },
     {
@@ -2746,7 +2746,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iaudit_logger_auditlogger_log",
-      "community": 54,
+      "community": 55,
       "norm_label": ".log()"
     },
     {
@@ -2846,7 +2846,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iidempotency_store",
-      "community": 51,
+      "community": 96,
       "norm_label": "iidempotency-store.ts"
     },
     {
@@ -2856,7 +2856,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iidempotency_store_idempotencystore",
-      "community": 51,
+      "community": 96,
       "norm_label": "idempotencystore"
     },
     {
@@ -2866,7 +2866,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iidempotency_store_idempotencystore_findbykey",
-      "community": 51,
+      "community": 96,
       "norm_label": ".findbykey()"
     },
     {
@@ -2876,7 +2876,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iidempotency_store_idempotencystore_save",
-      "community": 51,
+      "community": 96,
       "norm_label": ".save()"
     },
     {
@@ -2976,7 +2976,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_app_setup_context",
-      "community": 107,
+      "community": 55,
       "norm_label": "app-setup-context.ts"
     },
     {
@@ -2986,7 +2986,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_app_setup_context_appsetupcontext",
-      "community": 107,
+      "community": 55,
       "norm_label": "appsetupcontext"
     },
     {
@@ -2996,7 +2996,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_app_setup_context_auth0usermetadatasnapshot",
-      "community": 107,
+      "community": 55,
       "norm_label": "auth0usermetadatasnapshot"
     },
     {
@@ -3086,7 +3086,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iaudit_log_reader",
-      "community": 54,
+      "community": 55,
       "norm_label": "iaudit-log-reader.ts"
     },
     {
@@ -3096,7 +3096,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iaudit_log_reader_iauditlogreader",
-      "community": 54,
+      "community": 55,
       "norm_label": "iauditlogreader"
     },
     {
@@ -3106,7 +3106,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iaudit_log_reader_iauditlogreader_listrecent",
-      "community": 54,
+      "community": 55,
       "norm_label": ".listrecent()"
     },
     {
@@ -3236,7 +3236,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iauth0_gateway_iauth0gateway_getusermetadata",
-      "community": 107,
+      "community": 55,
       "norm_label": ".getusermetadata()"
     },
     {
@@ -3246,7 +3246,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository",
-      "community": 5,
+      "community": 107,
       "norm_label": "ibase-auth-user-repository.ts"
     },
     {
@@ -3256,7 +3256,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository_ibaseauthuserrepository",
-      "community": 5,
+      "community": 107,
       "norm_label": "ibaseauthuserrepository"
     },
     {
@@ -3266,7 +3266,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository_ibaseauthuserrepository_findbyid",
-      "community": 5,
+      "community": 107,
       "norm_label": ".findbyid()"
     },
     {
@@ -3276,7 +3276,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository_ibaseauthuserrepository_findbyemail",
-      "community": 5,
+      "community": 107,
       "norm_label": ".findbyemail()"
     },
     {
@@ -3286,7 +3286,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository_ibaseauthuserrepository_findbyauth0id",
-      "community": 5,
+      "community": 107,
       "norm_label": ".findbyauth0id()"
     },
     {
@@ -3296,7 +3296,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository_ibaseauthuserrepository_linkauth0id",
-      "community": 5,
+      "community": 107,
       "norm_label": ".linkauth0id()"
     },
     {
@@ -3306,7 +3306,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository_ibaseauthuserrepository_findbindingsbyuserid",
-      "community": 5,
+      "community": 107,
       "norm_label": ".findbindingsbyuserid()"
     },
     {
@@ -3356,7 +3356,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ipost_login_api",
-      "community": 5,
+      "community": 54,
       "norm_label": "ipost-login-api.ts"
     },
     {
@@ -3366,7 +3366,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ipost_login_api_postloginapi",
-      "community": 5,
+      "community": 54,
       "norm_label": "postloginapi"
     },
     {
@@ -3376,7 +3376,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ipost_login_event",
-      "community": 5,
+      "community": 92,
       "norm_label": "ipost-login-event.ts"
     },
     {
@@ -3386,7 +3386,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ipost_login_event_postloginevent",
-      "community": 5,
+      "community": 92,
       "norm_label": "postloginevent"
     },
     {
@@ -3416,7 +3416,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_isession_token_gateway_isessiontokengateway_sign",
-      "community": 55,
+      "community": 5,
       "norm_label": ".sign()"
     },
     {
@@ -3516,7 +3516,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_post_login_user_metadata",
-      "community": 5,
+      "community": 92,
       "norm_label": "post-login-user-metadata.ts"
     },
     {
@@ -3526,7 +3526,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_post_login_user_metadata_postloginusermetadata",
-      "community": 5,
+      "community": 92,
       "norm_label": "postloginusermetadata"
     },
     {
@@ -3576,7 +3576,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_validate_app_setup_metadata",
-      "community": 107,
+      "community": 55,
       "norm_label": "validate-app-setup-metadata.ts"
     },
     {
@@ -3586,7 +3586,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_validate_app_setup_metadata_appsetupvalidationsuccess",
-      "community": 107,
+      "community": 55,
       "norm_label": "appsetupvalidationsuccess"
     },
     {
@@ -3596,7 +3596,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_validate_app_setup_metadata_appsetupvalidationfailure",
-      "community": 107,
+      "community": 55,
       "norm_label": "appsetupvalidationfailure"
     },
     {
@@ -3606,7 +3606,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_validate_app_setup_metadata_readstring",
-      "community": 107,
+      "community": 55,
       "norm_label": "readstring()"
     },
     {
@@ -3616,7 +3616,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_validate_app_setup_metadata_extractappsetupmetadata",
-      "community": 107,
+      "community": 55,
       "norm_label": "extractappsetupmetadata()"
     },
     {
@@ -3626,7 +3626,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_validate_app_setup_metadata_validateappsetupmetadata",
-      "community": 107,
+      "community": 55,
       "norm_label": "validateappsetupmetadata()"
     },
     {
@@ -3676,7 +3676,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_extract_cnpj_root",
-      "community": 51,
+      "community": 54,
       "norm_label": "extract-cnpj-root.ts"
     },
     {
@@ -3686,7 +3686,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_extract_cnpj_root_extractcnpjroot",
-      "community": 51,
+      "community": 54,
       "norm_label": "extractcnpjroot()"
     },
     {
@@ -3756,7 +3756,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_format_mfa_code_display",
-      "community": 182,
+      "community": 35,
       "norm_label": "format-mfa-code-display.ts"
     },
     {
@@ -3766,7 +3766,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_format_mfa_code_display_formatmfacodedisplay",
-      "community": 182,
+      "community": 35,
       "norm_label": "formatmfacodedisplay()"
     },
     {
@@ -3786,7 +3786,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_get_mfa_guidance_getmfaguidance",
-      "community": 182,
+      "community": 35,
       "norm_label": "getmfaguidance()"
     },
     {
@@ -3896,7 +3896,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_sanitize_mfa_code",
-      "community": 182,
+      "community": 35,
       "norm_label": "sanitize-mfa-code.ts"
     },
     {
@@ -3906,7 +3906,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_sanitize_mfa_code_sanitizemfacode",
-      "community": 182,
+      "community": 35,
       "norm_label": "sanitizemfacode()"
     },
     {
@@ -3936,7 +3936,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_validate_active_bindings",
-      "community": 5,
+      "community": 54,
       "norm_label": "validate-active-bindings.ts"
     },
     {
@@ -3946,7 +3946,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_validate_active_bindings_validateactivebindings",
-      "community": 5,
+      "community": 54,
       "norm_label": "validateactivebindings()"
     },
     {
@@ -4006,7 +4006,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_validate_mfa_code_validatemfacode",
-      "community": 0,
+      "community": 35,
       "norm_label": "validatemfacode()"
     },
     {
@@ -4196,7 +4196,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_app_setup_validation_test",
-      "community": 107,
+      "community": 55,
       "norm_label": "app-setup-validation.test.ts"
     },
     {
@@ -4206,7 +4206,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_tests_app_setup_validation_test_basectx",
-      "community": 107,
+      "community": 55,
       "norm_label": "basectx"
     },
     {
@@ -4236,7 +4236,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_auth_mfa_test",
-      "community": 182,
+      "community": 35,
       "norm_label": "auth.mfa.test.ts"
     },
     {
@@ -4286,7 +4286,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_domain_and_idempotency_test",
-      "community": 51,
+      "community": 96,
       "norm_label": "domain-and-idempotency.test.ts"
     },
     {
@@ -4326,7 +4326,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_list_ui_test",
-      "community": 51,
+      "community": 176,
       "norm_label": "list-ui.test.ts"
     },
     {
@@ -4346,7 +4346,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_post_login_action_test",
-      "community": 5,
+      "community": 54,
       "norm_label": "post-login-action.test.ts"
     },
     {
@@ -4356,7 +4356,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_tests_post_login_action_test_createapi",
-      "community": 5,
+      "community": 54,
       "norm_label": "createapi()"
     },
     {
@@ -4366,7 +4366,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "packages_core_tests_post_login_action_test_binding",
-      "community": 5,
+      "community": 54,
       "norm_label": "binding()"
     },
     {
@@ -4676,7 +4676,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_actions_genova_button_group",
-      "community": 92,
+      "community": 82,
       "norm_label": "genova-button-group.ts"
     },
     {
@@ -4686,7 +4686,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_actions_genova_button_group_genovabuttongroupelement",
-      "community": 92,
+      "community": 82,
       "norm_label": "genovabuttongroupelement"
     },
     {
@@ -4696,7 +4696,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_actions_genova_button_group_ts_property",
-      "community": 92,
+      "community": 82,
       "norm_label": "property"
     },
     {
@@ -4706,7 +4706,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "packages_elements_src_components_actions_genova_button_group_genovabuttongroupelement_render",
-      "community": 92,
+      "community": 82,
       "norm_label": ".render()"
     },
     {
@@ -4866,7 +4866,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_actions_genova_link",
-      "community": 90,
+      "community": 82,
       "norm_label": "genova-link.ts"
     },
     {
@@ -4876,7 +4876,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_actions_genova_link_genovalinkelement",
-      "community": 90,
+      "community": 82,
       "norm_label": "genovalinkelement"
     },
     {
@@ -4886,7 +4886,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_actions_genova_link_ts_property",
-      "community": 90,
+      "community": 82,
       "norm_label": "property"
     },
     {
@@ -4896,7 +4896,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "packages_elements_src_components_actions_genova_link_genovalinkelement_render",
-      "community": 90,
+      "community": 82,
       "norm_label": ".render()"
     },
     {
@@ -4956,7 +4956,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_badge",
-      "community": 93,
+      "community": 11,
       "norm_label": "genova-badge.ts"
     },
     {
@@ -4966,7 +4966,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_badge_genovabadgeelement",
-      "community": 93,
+      "community": 11,
       "norm_label": "genovabadgeelement"
     },
     {
@@ -4976,7 +4976,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_badge_ts_property",
-      "community": 93,
+      "community": 11,
       "norm_label": "property"
     },
     {
@@ -4986,7 +4986,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_badge_genovabadgeelement_render",
-      "community": 93,
+      "community": 11,
       "norm_label": ".render()"
     },
     {
@@ -4996,7 +4996,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_list_toolbar_styles",
-      "community": 82,
+      "community": 180,
       "norm_label": "genova-list-toolbar.styles.ts"
     },
     {
@@ -5006,7 +5006,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_list_toolbar_styles_listtoolbarstyles",
-      "community": 82,
+      "community": 180,
       "norm_label": "listtoolbarstyles"
     },
     {
@@ -5016,7 +5016,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_list_toolbar",
-      "community": 82,
+      "community": 180,
       "norm_label": "genova-list-toolbar.ts"
     },
     {
@@ -5026,7 +5026,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_list_toolbar_genovalisttoolbarelement",
-      "community": 1,
+      "community": 180,
       "norm_label": "genovalisttoolbarelement"
     },
     {
@@ -5036,7 +5036,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_list_toolbar_ts_property",
-      "community": 1,
+      "community": 180,
       "norm_label": "property"
     },
     {
@@ -5046,7 +5046,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_list_toolbar_genovalisttoolbarelement_onsearch",
-      "community": 1,
+      "community": 180,
       "norm_label": ".onsearch()"
     },
     {
@@ -5056,7 +5056,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_list_toolbar_genovalisttoolbarelement_onfilter",
-      "community": 1,
+      "community": 180,
       "norm_label": ".onfilter()"
     },
     {
@@ -5066,7 +5066,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_list_toolbar_genovalisttoolbarelement_render",
-      "community": 1,
+      "community": 180,
       "norm_label": ".render()"
     },
     {
@@ -5146,7 +5146,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_pagination_genovapaginationelement",
-      "community": 1,
+      "community": 220,
       "norm_label": "genovapaginationelement"
     },
     {
@@ -5156,7 +5156,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_pagination_ts_property",
-      "community": 1,
+      "community": 220,
       "norm_label": "property"
     },
     {
@@ -5166,7 +5166,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_pagination_genovapaginationelement_goto",
-      "community": 1,
+      "community": 220,
       "norm_label": ".goto()"
     },
     {
@@ -5176,7 +5176,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_pagination_genovapaginationelement_render",
-      "community": 1,
+      "community": 220,
       "norm_label": ".render()"
     },
     {
@@ -5186,7 +5186,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_stats",
-      "community": 185,
+      "community": 11,
       "norm_label": "genova-stats.ts"
     },
     {
@@ -5196,7 +5196,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_stats_genovastatselement",
-      "community": 185,
+      "community": 11,
       "norm_label": "genovastatselement"
     },
     {
@@ -5206,7 +5206,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_stats_ts_property",
-      "community": 185,
+      "community": 11,
       "norm_label": "property"
     },
     {
@@ -5216,7 +5216,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_stats_genovastatselement_render",
-      "community": 185,
+      "community": 11,
       "norm_label": ".render()"
     },
     {
@@ -5226,7 +5226,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_table",
-      "community": 11,
+      "community": 192,
       "norm_label": "genova-table.ts"
     },
     {
@@ -5236,7 +5236,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_table_genovatableelement",
-      "community": 11,
+      "community": 192,
       "norm_label": "genovatableelement"
     },
     {
@@ -5246,7 +5246,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_table_ts_property",
-      "community": 11,
+      "community": 192,
       "norm_label": "property"
     },
     {
@@ -5256,7 +5256,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_table_genovatableelement_render",
-      "community": 11,
+      "community": 192,
       "norm_label": ".render()"
     },
     {
@@ -5266,7 +5266,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_tag",
-      "community": 82,
+      "community": 196,
       "norm_label": "genova-tag.ts"
     },
     {
@@ -5276,7 +5276,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_tag_genovatagelement",
-      "community": 82,
+      "community": 196,
       "norm_label": "genovatagelement"
     },
     {
@@ -5286,7 +5286,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_tag_ts_property",
-      "community": 82,
+      "community": 196,
       "norm_label": "property"
     },
     {
@@ -5296,7 +5296,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_tag_genovatagelement_render",
-      "community": 82,
+      "community": 196,
       "norm_label": ".render()"
     },
     {
@@ -5306,7 +5306,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_alert",
-      "community": 192,
+      "community": 82,
       "norm_label": "genova-alert.ts"
     },
     {
@@ -5316,7 +5316,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_alert_genovaalertelement",
-      "community": 192,
+      "community": 82,
       "norm_label": "genovaalertelement"
     },
     {
@@ -5326,7 +5326,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_alert_ts_property",
-      "community": 192,
+      "community": 82,
       "norm_label": "property"
     },
     {
@@ -5336,7 +5336,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_alert_genovaalertelement_render",
-      "community": 192,
+      "community": 82,
       "norm_label": ".render()"
     },
     {
@@ -5386,7 +5386,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_loading_state",
-      "community": 96,
+      "community": 82,
       "norm_label": "genova-loading-state.ts"
     },
     {
@@ -5396,7 +5396,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_loading_state_genovaloadingstateelement",
-      "community": 96,
+      "community": 82,
       "norm_label": "genovaloadingstateelement"
     },
     {
@@ -5406,7 +5406,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_loading_state_ts_property",
-      "community": 96,
+      "community": 82,
       "norm_label": "property"
     },
     {
@@ -5416,7 +5416,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_loading_state_genovaloadingstateelement_render",
-      "community": 96,
+      "community": 82,
       "norm_label": ".render()"
     },
     {
@@ -5426,7 +5426,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_progress",
-      "community": 199,
+      "community": 11,
       "norm_label": "genova-progress.ts"
     },
     {
@@ -5436,7 +5436,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_progress_genovaprogresselement",
-      "community": 199,
+      "community": 11,
       "norm_label": "genovaprogresselement"
     },
     {
@@ -5446,7 +5446,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_progress_ts_property",
-      "community": 199,
+      "community": 11,
       "norm_label": "property"
     },
     {
@@ -5456,7 +5456,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_progress_genovaprogresselement_render",
-      "community": 199,
+      "community": 11,
       "norm_label": ".render()"
     },
     {
@@ -5466,7 +5466,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_skeleton",
-      "community": 176,
+      "community": 11,
       "norm_label": "genova-skeleton.ts"
     },
     {
@@ -5476,7 +5476,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_skeleton_genovaskeletonelement",
-      "community": 176,
+      "community": 11,
       "norm_label": "genovaskeletonelement"
     },
     {
@@ -5486,7 +5486,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_skeleton_ts_property",
-      "community": 176,
+      "community": 11,
       "norm_label": "property"
     },
     {
@@ -5496,7 +5496,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_skeleton_genovaskeletonelement_render",
-      "community": 176,
+      "community": 11,
       "norm_label": ".render()"
     },
     {
@@ -5646,7 +5646,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_file_dropzone_styles",
-      "community": 82,
+      "community": 112,
       "norm_label": "genova-file-dropzone.styles.ts"
     },
     {
@@ -5656,7 +5656,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_file_dropzone_styles_filedropzonestyles",
-      "community": 82,
+      "community": 112,
       "norm_label": "filedropzonestyles"
     },
     {
@@ -5666,7 +5666,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_file_dropzone",
-      "community": 82,
+      "community": 112,
       "norm_label": "genova-file-dropzone.ts"
     },
     {
@@ -5676,7 +5676,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_file_dropzone_genovafiledropzoneelement",
-      "community": 1,
+      "community": 112,
       "norm_label": "genovafiledropzoneelement"
     },
     {
@@ -5686,7 +5686,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_file_dropzone_ts_property",
-      "community": 1,
+      "community": 112,
       "norm_label": "property"
     },
     {
@@ -5696,7 +5696,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_file_dropzone_ts_state",
-      "community": 1,
+      "community": 112,
       "norm_label": "state"
     },
     {
@@ -5706,7 +5706,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_file_dropzone_genovafiledropzoneelement_processfiles",
-      "community": 1,
+      "community": 112,
       "norm_label": ".processfiles()"
     },
     {
@@ -5716,7 +5716,7 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_file_dropzone_genovafiledropzoneelement_openpicker",
-      "community": 1,
+      "community": 112,
       "norm_label": ".openpicker()"
     },
     {
@@ -5726,7 +5726,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_file_dropzone_genovafiledropzoneelement_render",
-      "community": 1,
+      "community": 112,
       "norm_label": ".render()"
     },
     {
@@ -5806,7 +5806,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_number_input",
-      "community": 84,
+      "community": 82,
       "norm_label": "genova-number-input.ts"
     },
     {
@@ -7016,7 +7016,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_breadcrumb",
-      "community": 202,
+      "community": 11,
       "norm_label": "genova-breadcrumb.ts"
     },
     {
@@ -7026,7 +7026,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_breadcrumb_genovabreadcrumbelement",
-      "community": 202,
+      "community": 11,
       "norm_label": "genovabreadcrumbelement"
     },
     {
@@ -7036,7 +7036,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_breadcrumb_ts_property",
-      "community": 202,
+      "community": 11,
       "norm_label": "property"
     },
     {
@@ -7046,7 +7046,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_breadcrumb_genovabreadcrumbelement_render",
-      "community": 202,
+      "community": 11,
       "norm_label": ".render()"
     },
     {
@@ -7056,7 +7056,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_collapse",
-      "community": 11,
+      "community": 199,
       "norm_label": "genova-collapse.ts"
     },
     {
@@ -7066,7 +7066,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_collapse_genovacollapseelement",
-      "community": 11,
+      "community": 199,
       "norm_label": "genovacollapseelement"
     },
     {
@@ -7076,7 +7076,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_collapse_ts_property",
-      "community": 11,
+      "community": 199,
       "norm_label": "property"
     },
     {
@@ -7086,7 +7086,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_collapse_genovacollapseelement_render",
-      "community": 11,
+      "community": 199,
       "norm_label": ".render()"
     },
     {
@@ -7216,7 +7216,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_drawer",
-      "community": 82,
+      "community": 202,
       "norm_label": "genova-drawer.ts"
     },
     {
@@ -7226,7 +7226,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_drawer_genovadrawerelement",
-      "community": 82,
+      "community": 202,
       "norm_label": "genovadrawerelement"
     },
     {
@@ -7236,7 +7236,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_drawer_ts_property",
-      "community": 82,
+      "community": 202,
       "norm_label": "property"
     },
     {
@@ -7246,7 +7246,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_drawer_genovadrawerelement_render",
-      "community": 82,
+      "community": 202,
       "norm_label": ".render()"
     },
     {
@@ -7336,7 +7336,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_tooltip",
-      "community": 85,
+      "community": 82,
       "norm_label": "genova-tooltip.ts"
     },
     {
@@ -7346,7 +7346,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_tooltip_genovatooltipelement",
-      "community": 85,
+      "community": 82,
       "norm_label": "genovatooltipelement"
     },
     {
@@ -7356,7 +7356,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_tooltip_ts_property",
-      "community": 85,
+      "community": 82,
       "norm_label": "property"
     },
     {
@@ -7366,7 +7366,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_tooltip_ts_state",
-      "community": 85,
+      "community": 82,
       "norm_label": "state"
     },
     {
@@ -7376,7 +7376,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_tooltip_genovatooltipelement_render",
-      "community": 85,
+      "community": 82,
       "norm_label": ".render()"
     },
     {
@@ -7386,7 +7386,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_box",
-      "community": 11,
+      "community": 82,
       "norm_label": "genova-box.ts"
     },
     {
@@ -7396,7 +7396,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_box_genovaboxelement",
-      "community": 11,
+      "community": 82,
       "norm_label": "genovaboxelement"
     },
     {
@@ -7406,7 +7406,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_box_ts_property",
-      "community": 11,
+      "community": 82,
       "norm_label": "property"
     },
     {
@@ -7416,7 +7416,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_box_genovaboxelement_render",
-      "community": 11,
+      "community": 82,
       "norm_label": ".render()"
     },
     {
@@ -7506,7 +7506,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_heading",
-      "community": 180,
+      "community": 82,
       "norm_label": "genova-heading.ts"
     },
     {
@@ -7516,7 +7516,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_heading_genovaheadingelement",
-      "community": 180,
+      "community": 82,
       "norm_label": "genovaheadingelement"
     },
     {
@@ -7526,7 +7526,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_heading_ts_property",
-      "community": 180,
+      "community": 82,
       "norm_label": "property"
     },
     {
@@ -7536,7 +7536,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_heading_genovaheadingelement_render",
-      "community": 180,
+      "community": 82,
       "norm_label": ".render()"
     },
     {
@@ -7736,7 +7736,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_selection_genova_radio_button_group",
-      "community": 82,
+      "community": 219,
       "norm_label": "genova-radio-button-group.ts"
     },
     {
@@ -7746,7 +7746,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_selection_genova_radio_button_group_genovaradiobuttongroupelement",
-      "community": 82,
+      "community": 219,
       "norm_label": "genovaradiobuttongroupelement"
     },
     {
@@ -7756,7 +7756,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_selection_genova_radio_button_group_ts_property",
-      "community": 82,
+      "community": 219,
       "norm_label": "property"
     },
     {
@@ -7766,7 +7766,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "packages_elements_src_components_selection_genova_radio_button_group_genovaradiobuttongroupelement_render",
-      "community": 82,
+      "community": 219,
       "norm_label": ".render()"
     },
     {
@@ -7946,7 +7946,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_selection_genova_switch",
-      "community": 196,
+      "community": 82,
       "norm_label": "genova-switch.ts"
     },
     {
@@ -7956,7 +7956,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_selection_genova_switch_genovaswitchelement",
-      "community": 196,
+      "community": 82,
       "norm_label": "genovaswitchelement"
     },
     {
@@ -7966,7 +7966,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_selection_genova_switch_ts_property",
-      "community": 196,
+      "community": 82,
       "norm_label": "property"
     },
     {
@@ -7976,7 +7976,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "packages_elements_src_components_selection_genova_switch_genovaswitchelement_render",
-      "community": 196,
+      "community": 82,
       "norm_label": ".render()"
     },
     {
@@ -8526,7 +8526,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_backchannel_logout_usecase",
-      "community": 219,
+      "community": 49,
       "norm_label": "backchannel-logout.usecase.ts"
     },
     {
@@ -8536,7 +8536,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_backchannel_logout_usecase_backchannellogoutusecase",
-      "community": 219,
+      "community": 49,
       "norm_label": "backchannellogoutusecase"
     },
     {
@@ -8546,7 +8546,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_backchannel_logout_usecase_backchannellogoutusecase_constructor",
-      "community": 219,
+      "community": 49,
       "norm_label": ".constructor()"
     },
     {
@@ -8556,7 +8556,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_backchannel_logout_usecase_backchannellogoutusecase_execute",
-      "community": 219,
+      "community": 55,
       "norm_label": ".execute()"
     },
     {
@@ -8566,7 +8566,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_oauth_callback_usecase",
-      "community": 60,
+      "community": 49,
       "norm_label": "oauth-callback.usecase.ts"
     },
     {
@@ -8576,7 +8576,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_oauth_callback_usecase_oauthcallbackusecase",
-      "community": 60,
+      "community": 49,
       "norm_label": "oauthcallbackusecase"
     },
     {
@@ -8586,7 +8586,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_oauth_callback_usecase_oauthcallbackusecase_constructor",
-      "community": 60,
+      "community": 49,
       "norm_label": ".constructor()"
     },
     {
@@ -8606,7 +8606,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_password_login_usecase",
-      "community": 60,
+      "community": 49,
       "norm_label": "password-login.usecase.ts"
     },
     {
@@ -8616,7 +8616,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_password_login_usecase_passwordloginusecase",
-      "community": 60,
+      "community": 49,
       "norm_label": "passwordloginusecase"
     },
     {
@@ -8626,7 +8626,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_password_login_usecase_passwordloginusecase_constructor",
-      "community": 60,
+      "community": 49,
       "norm_label": ".constructor()"
     },
     {
@@ -8646,7 +8646,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_resolve_post_login_usecase",
-      "community": 60,
+      "community": 49,
       "norm_label": "resolve-post-login.usecase.ts"
     },
     {
@@ -8656,7 +8656,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_resolve_post_login_usecase_resolvepostloginusecase",
-      "community": 60,
+      "community": 49,
       "norm_label": "resolvepostloginusecase"
     },
     {
@@ -8666,7 +8666,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_resolve_post_login_usecase_resolvepostloginusecase_constructor",
-      "community": 60,
+      "community": 49,
       "norm_label": ".constructor()"
     },
     {
@@ -8676,7 +8676,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_resolve_post_login_usecase_resolvepostloginusecase_execute",
-      "community": 5,
+      "community": 107,
       "norm_label": ".execute()"
     },
     {
@@ -8686,7 +8686,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_verify_app_setup_login",
-      "community": 60,
+      "community": 49,
       "norm_label": "verify-app-setup-login.ts"
     },
     {
@@ -8696,7 +8696,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_verify_app_setup_login_verifyappsetuplogin",
-      "community": 60,
+      "community": 49,
       "norm_label": "verifyappsetuplogin()"
     },
     {
@@ -8716,7 +8716,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_server_src_domain_constants_auth_cookie_constants_auth0_password_realm_grant",
-      "community": 112,
+      "community": 49,
       "norm_label": "auth0_password_realm_grant"
     },
     {
@@ -8726,7 +8726,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_domain_constants_shared_auth_audit_actions",
-      "community": 60,
+      "community": 49,
       "norm_label": "shared-auth-audit-actions.ts"
     },
     {
@@ -8736,7 +8736,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_domain_constants_shared_auth_audit_actions_shared_auth_audit_actions",
-      "community": 60,
+      "community": 49,
       "norm_label": "shared_auth_audit_actions"
     },
     {
@@ -8756,7 +8756,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway",
-      "community": 112,
+      "community": 49,
       "norm_label": "auth0.gateway.ts"
     },
     {
@@ -8766,7 +8766,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway",
-      "community": 52,
+      "community": 49,
       "norm_label": "auth0gateway"
     },
     {
@@ -8776,7 +8776,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_constructor",
-      "community": 112,
+      "community": 49,
       "norm_label": ".constructor()"
     },
     {
@@ -8786,7 +8786,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_verifyjwt",
-      "community": 52,
+      "community": 49,
       "norm_label": ".verifyjwt()"
     },
     {
@@ -8796,7 +8796,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_oauthcreds",
-      "community": 52,
+      "community": 49,
       "norm_label": ".oauthcreds()"
     },
     {
@@ -8806,7 +8806,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_loginwithpassword",
-      "community": 52,
+      "community": 49,
       "norm_label": ".loginwithpassword()"
     },
     {
@@ -8816,7 +8816,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_exchangeauthorizationcode",
-      "community": 52,
+      "community": 49,
       "norm_label": ".exchangeauthorizationcode()"
     },
     {
@@ -8826,7 +8826,7 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_buildauthorizeurl",
-      "community": 52,
+      "community": 49,
       "norm_label": ".buildauthorizeurl()"
     },
     {
@@ -8836,7 +8836,7 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_buildlogouturl",
-      "community": 52,
+      "community": 49,
       "norm_label": ".buildlogouturl()"
     },
     {
@@ -8846,7 +8846,7 @@
       "source_location": "L54",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_obtainmanagementtoken",
-      "community": 52,
+      "community": 49,
       "norm_label": ".obtainmanagementtoken()"
     },
     {
@@ -8856,7 +8856,7 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_createmanagementuser",
-      "community": 112,
+      "community": 49,
       "norm_label": ".createmanagementuser()"
     },
     {
@@ -8866,7 +8866,7 @@
       "source_location": "L70",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_createpasswordchangeticket",
-      "community": 52,
+      "community": 49,
       "norm_label": ".createpasswordchangeticket()"
     },
     {
@@ -8876,7 +8876,7 @@
       "source_location": "L75",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_signupdatabaseuser",
-      "community": 52,
+      "community": 49,
       "norm_label": ".signupdatabaseuser()"
     },
     {
@@ -8886,7 +8886,7 @@
       "source_location": "L82",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_getuseremailverified",
-      "community": 52,
+      "community": 49,
       "norm_label": ".getuseremailverified()"
     },
     {
@@ -8896,7 +8896,7 @@
       "source_location": "L100",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_getusermetadata",
-      "community": 52,
+      "community": 49,
       "norm_label": ".getusermetadata()"
     },
     {
@@ -8906,7 +8906,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_build_management_user_body",
-      "community": 112,
+      "community": 49,
       "norm_label": "build-management-user-body.ts"
     },
     {
@@ -8916,7 +8916,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_build_management_user_body_buildmanagementuserbody",
-      "community": 112,
+      "community": 49,
       "norm_label": "buildmanagementuserbody()"
     },
     {
@@ -8926,7 +8926,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_exchange_auth0_token",
-      "community": 52,
+      "community": 49,
       "norm_label": "exchange-auth0-token.ts"
     },
     {
@@ -8936,7 +8936,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_exchange_auth0_token_exchangeauth0token",
-      "community": 52,
+      "community": 49,
       "norm_label": "exchangeauth0token()"
     },
     {
@@ -8946,7 +8946,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_post_auth0_json",
-      "community": 112,
+      "community": 49,
       "norm_label": "post-auth0-json.ts"
     },
     {
@@ -8956,7 +8956,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_post_auth0_json_postauth0json",
-      "community": 112,
+      "community": 49,
       "norm_label": "postauth0json()"
     },
     {
@@ -8966,7 +8966,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_resolve_auth0_base_url",
-      "community": 112,
+      "community": 49,
       "norm_label": "resolve-auth0-base-url.ts"
     },
     {
@@ -8976,7 +8976,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_resolve_auth0_base_url_resolveauth0baseurl",
-      "community": 112,
+      "community": 49,
       "norm_label": "resolveauth0baseurl()"
     },
     {
@@ -8986,7 +8986,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_config_auth0_gateway_config",
-      "community": 112,
+      "community": 49,
       "norm_label": "auth0-gateway-config.ts"
     },
     {
@@ -8996,7 +8996,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_config_auth0_gateway_config_auth0gatewayconfig",
-      "community": 112,
+      "community": 49,
       "norm_label": "auth0gatewayconfig"
     },
     {
@@ -9156,7 +9156,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_tests_auth_usecases_test",
-      "community": 60,
+      "community": 49,
       "norm_label": "auth-usecases.test.ts"
     },
     {
@@ -20668,6 +20668,886 @@
       "id": "specs_013_shared_app_header_box_sizing_tasks_phase_2_release_0_6_1_readme_md_tarballs_tgz_pr",
       "community": 113,
       "norm_label": "phase 2: release `0.6.1`, `readme.md`, tarballs `.tgz` & pr"
+    },
+    {
+      "label": "requirements.md",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/checklists/requirements.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_checklists_requirements",
+      "community": 90,
+      "norm_label": "requirements.md"
+    },
+    {
+      "label": "Specification Quality Checklist: Evolu\u00e7\u00e3o da tabela de listagem e do avatar com foto",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/checklists/requirements.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_checklists_requirements_specification_quality_checklist_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "community": 185,
+      "norm_label": "specification quality checklist: evolucao da tabela de listagem e do avatar com foto"
+    },
+    {
+      "label": "Content Quality",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/checklists/requirements.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_checklists_requirements_content_quality",
+      "community": 185,
+      "norm_label": "content quality"
+    },
+    {
+      "label": "Requirement Completeness",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/checklists/requirements.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_checklists_requirements_requirement_completeness",
+      "community": 185,
+      "norm_label": "requirement completeness"
+    },
+    {
+      "label": "Feature Readiness",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/checklists/requirements.md",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_checklists_requirements_feature_readiness",
+      "community": 185,
+      "norm_label": "feature readiness"
+    },
+    {
+      "label": "Notes",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/checklists/requirements.md",
+      "source_location": "L32",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_checklists_requirements_notes",
+      "community": 185,
+      "norm_label": "notes"
+    },
+    {
+      "label": "elements-contract.md",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/contracts/elements-contract.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_contracts_elements_contract",
+      "community": 90,
+      "norm_label": "elements-contract.md"
+    },
+    {
+      "label": "Contrato p\u00fablico: elementos (v0.7.0)",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/contracts/elements-contract.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_contracts_elements_contract_contrato_p\u00fablico_elementos_v0_7_0",
+      "community": 182,
+      "norm_label": "contrato publico: elementos (v0.7.0)"
+    },
+    {
+      "label": "`genova-table`",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/contracts/elements-contract.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_contracts_elements_contract_genova_table",
+      "community": 182,
+      "norm_label": "`genova-table`"
+    },
+    {
+      "label": "`genova-pagination`",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/contracts/elements-contract.md",
+      "source_location": "L32",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_contracts_elements_contract_genova_pagination",
+      "community": 182,
+      "norm_label": "`genova-pagination`"
+    },
+    {
+      "label": "`genova-avatar`",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/contracts/elements-contract.md",
+      "source_location": "L37",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_contracts_elements_contract_genova_avatar",
+      "community": 182,
+      "norm_label": "`genova-avatar`"
+    },
+    {
+      "label": "`genova-app-header`",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/contracts/elements-contract.md",
+      "source_location": "L60",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_contracts_elements_contract_genova_app_header",
+      "community": 182,
+      "norm_label": "`genova-app-header`"
+    },
+    {
+      "label": "Uso de refer\u00eancia",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/contracts/elements-contract.md",
+      "source_location": "L65",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_contracts_elements_contract_uso_de_refer\u00eancia",
+      "community": 182,
+      "norm_label": "uso de referencia"
+    },
+    {
+      "label": "data-model.md",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/data-model.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_data_model",
+      "community": 90,
+      "norm_label": "data-model.md"
+    },
+    {
+      "label": "Data Model: 014-table-avatar-evolution",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/data-model.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_data_model_data_model_014_table_avatar_evolution",
+      "community": 229,
+      "norm_label": "data model: 014-table-avatar-evolution"
+    },
+    {
+      "label": "Tabela (`dtos/data-table.dto.ts`)",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/data-model.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_data_model_tabela_dtos_data_table_dto_ts",
+      "community": 229,
+      "norm_label": "tabela (`dtos/data-table.dto.ts`)"
+    },
+    {
+      "label": "Foto (`dtos/photo.dto.ts`)",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/data-model.md",
+      "source_location": "L41",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_data_model_foto_dtos_photo_dto_ts",
+      "community": 229,
+      "norm_label": "foto (`dtos/photo.dto.ts`)"
+    },
+    {
+      "label": "Pagina\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/data-model.md",
+      "source_location": "L72",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_data_model_pagina\u00e7\u00e3o",
+      "community": 229,
+      "norm_label": "paginacao"
+    },
+    {
+      "label": "plan.md",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_plan",
+      "community": 90,
+      "norm_label": "plan.md"
+    },
+    {
+      "label": "Implementation Plan: Evolu\u00e7\u00e3o da tabela de listagem e do avatar com foto",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_plan_implementation_plan_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "community": 93,
+      "norm_label": "implementation plan: evolucao da tabela de listagem e do avatar com foto"
+    },
+    {
+      "label": "Summary",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_plan_summary",
+      "community": 93,
+      "norm_label": "summary"
+    },
+    {
+      "label": "Technical Context",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_plan_technical_context",
+      "community": 93,
+      "norm_label": "technical context"
+    },
+    {
+      "label": "Constitution Check",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L36",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_plan_constitution_check",
+      "community": 93,
+      "norm_label": "constitution check"
+    },
+    {
+      "label": "Project Structure",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L52",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_plan_project_structure",
+      "community": 93,
+      "norm_label": "project structure"
+    },
+    {
+      "label": "Documentation (this feature)",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L54",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_plan_documentation_this_feature",
+      "community": 93,
+      "norm_label": "documentation (this feature)"
+    },
+    {
+      "label": "Source Code (repository root)",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L65",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_plan_source_code_repository_root",
+      "community": 93,
+      "norm_label": "source code (repository root)"
+    },
+    {
+      "label": "Ordem de entrega",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L91",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_plan_ordem_de_entrega",
+      "community": 93,
+      "norm_label": "ordem de entrega"
+    },
+    {
+      "label": "Riscos",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L102",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_plan_riscos",
+      "community": 93,
+      "norm_label": "riscos"
+    },
+    {
+      "label": "Complexity Tracking",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L109",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_plan_complexity_tracking",
+      "community": 93,
+      "norm_label": "complexity tracking"
+    },
+    {
+      "label": "quickstart.md",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/quickstart.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_quickstart",
+      "community": 90,
+      "norm_label": "quickstart.md"
+    },
+    {
+      "label": "Quickstart: valida\u00e7\u00e3o da 014-table-avatar-evolution",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/quickstart.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_quickstart_quickstart_valida\u00e7\u00e3o_da_014_table_avatar_evolution",
+      "community": 90,
+      "norm_label": "quickstart: validacao da 014-table-avatar-evolution"
+    },
+    {
+      "label": "Comandos (a partir de `New/Shareds/`, na worktree)",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/quickstart.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_quickstart_comandos_a_partir_de_new_shareds_na_worktree",
+      "community": 90,
+      "norm_label": "comandos (a partir de `new/shareds/`, na worktree)"
+    },
+    {
+      "label": "Cen\u00e1rios no Storybook",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/quickstart.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_quickstart_cen\u00e1rios_no_storybook",
+      "community": 90,
+      "norm_label": "cenarios no storybook"
+    },
+    {
+      "label": "research.md",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_research",
+      "community": 90,
+      "norm_label": "research.md"
+    },
+    {
+      "label": "Research: 014-table-avatar-evolution",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_research_research_014_table_avatar_evolution",
+      "community": 85,
+      "norm_label": "research: 014-table-avatar-evolution"
+    },
+    {
+      "label": "R1. Entrega de c\u00e9lulas ricas em tr\u00eas frameworks",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_research_r1_entrega_de_c\u00e9lulas_ricas_em_tr\u00eas_frameworks",
+      "community": 85,
+      "norm_label": "r1. entrega de celulas ricas em tres frameworks"
+    },
+    {
+      "label": "R2. Compatibilidade dos formatos atuais",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_research_r2_compatibilidade_dos_formatos_atuais",
+      "community": 85,
+      "norm_label": "r2. compatibilidade dos formatos atuais"
+    },
+    {
+      "label": "R3. Layout em cart\u00f5es",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_research_r3_layout_em_cart\u00f5es",
+      "community": 85,
+      "norm_label": "r3. layout em cartoes"
+    },
+    {
+      "label": "R4. Modal de troca e recorte",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_research_r4_modal_de_troca_e_recorte",
+      "community": 85,
+      "norm_label": "r4. modal de troca e recorte"
+    },
+    {
+      "label": "R5. Recorte sem depend\u00eancia nova",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L36",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_research_r5_recorte_sem_depend\u00eancia_nova",
+      "community": 85,
+      "norm_label": "r5. recorte sem dependencia nova"
+    },
+    {
+      "label": "R6. Formato da imagem recortada (precisa de aprova\u00e7\u00e3o)",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L45",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_research_r6_formato_da_imagem_recortada_precisa_de_aprova\u00e7\u00e3o",
+      "community": 85,
+      "norm_label": "r6. formato da imagem recortada (precisa de aprovacao)"
+    },
+    {
+      "label": "R7. Valida\u00e7\u00e3o de arquivo",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L52",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_research_r7_valida\u00e7\u00e3o_de_arquivo",
+      "community": 85,
+      "norm_label": "r7. validacao de arquivo"
+    },
+    {
+      "label": "R8. Estado de envio",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L57",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_research_r8_estado_de_envio",
+      "community": 85,
+      "norm_label": "r8. estado de envio"
+    },
+    {
+      "label": "R9. i18n",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L64",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_research_r9_i18n",
+      "community": 85,
+      "norm_label": "r9. i18n"
+    },
+    {
+      "label": "R10. Avatar no menu superior",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L72",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_research_r10_avatar_no_menu_superior",
+      "community": 85,
+      "norm_label": "r10. avatar no menu superior"
+    },
+    {
+      "label": "R11. Refer\u00eancia visual",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L80",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_research_r11_refer\u00eancia_visual",
+      "community": 85,
+      "norm_label": "r11. referencia visual"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_spec",
+      "community": 90,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "Feature Specification: Evolu\u00e7\u00e3o da tabela de listagem e do avatar com foto",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_spec_feature_specification_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "community": 60,
+      "norm_label": "feature specification: evolucao da tabela de listagem e do avatar com foto"
+    },
+    {
+      "label": "User Scenarios & Testing *(mandatory)*",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_spec_user_scenarios_testing_mandatory",
+      "community": 60,
+      "norm_label": "user scenarios & testing *(mandatory)*"
+    },
+    {
+      "label": "User Story 1 - Listar registros com conte\u00fado rico e a\u00e7\u00f5es (Priority: P1)",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_spec_user_story_1_listar_registros_com_conte\u00fado_rico_e_a\u00e7\u00f5es_priority_p1",
+      "community": 60,
+      "norm_label": "user story 1 - listar registros com conteudo rico e acoes (priority: p1)"
+    },
+    {
+      "label": "User Story 2 - Trocar a foto do perfil com recorte (Priority: P2)",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L47",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_spec_user_story_2_trocar_a_foto_do_perfil_com_recorte_priority_p2",
+      "community": 60,
+      "norm_label": "user story 2 - trocar a foto do perfil com recorte (priority: p2)"
+    },
+    {
+      "label": "User Story 3 - Ordenar, selecionar e acompanhar o estado da listagem (Priority: P3)",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L78",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_spec_user_story_3_ordenar_selecionar_e_acompanhar_o_estado_da_listagem_priority_p3",
+      "community": 60,
+      "norm_label": "user story 3 - ordenar, selecionar e acompanhar o estado da listagem (priority: p3)"
+    },
+    {
+      "label": "User Story 4 - Usar em tela estreita e no menu superior (Priority: P4)",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L100",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_spec_user_story_4_usar_em_tela_estreita_e_no_menu_superior_priority_p4",
+      "community": 60,
+      "norm_label": "user story 4 - usar em tela estreita e no menu superior (priority: p4)"
+    },
+    {
+      "label": "Edge Cases",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L118",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_spec_edge_cases",
+      "community": 60,
+      "norm_label": "edge cases"
+    },
+    {
+      "label": "Requirements *(mandatory)*",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L133",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_spec_requirements_mandatory",
+      "community": 60,
+      "norm_label": "requirements *(mandatory)*"
+    },
+    {
+      "label": "Functional Requirements",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L135",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_spec_functional_requirements",
+      "community": 60,
+      "norm_label": "functional requirements"
+    },
+    {
+      "label": "Key Entities",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L202",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_spec_key_entities",
+      "community": 60,
+      "norm_label": "key entities"
+    },
+    {
+      "label": "Success Criteria *(mandatory)*",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L210",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_spec_success_criteria_mandatory",
+      "community": 60,
+      "norm_label": "success criteria *(mandatory)*"
+    },
+    {
+      "label": "Measurable Outcomes",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L212",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_spec_measurable_outcomes",
+      "community": 60,
+      "norm_label": "measurable outcomes"
+    },
+    {
+      "label": "Assumptions",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L224",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_spec_assumptions",
+      "community": 60,
+      "norm_label": "assumptions"
+    },
+    {
+      "label": "tasks.md",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks",
+      "community": 90,
+      "norm_label": "tasks.md"
+    },
+    {
+      "label": "Tasks: 014-table-avatar-evolution (v0.7.0)",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_tasks_014_table_avatar_evolution_v0_7_0",
+      "community": 52,
+      "norm_label": "tasks: 014-table-avatar-evolution (v0.7.0)"
+    },
+    {
+      "label": "Regras para todas as tarefas",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_regras_para_todas_as_tarefas",
+      "community": 52,
+      "norm_label": "regras para todas as tarefas"
+    },
+    {
+      "label": "0. Branch",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_0_branch",
+      "community": 52,
+      "norm_label": "0. branch"
+    },
+    {
+      "label": "Phase 1: Setup",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L35",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_phase_1_setup",
+      "community": 52,
+      "norm_label": "phase 1: setup"
+    },
+    {
+      "label": "Phase 2: Foundational (bloqueia todas as hist\u00f3rias)",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L40",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_phase_2_foundational_bloqueia_todas_as_hist\u00f3rias",
+      "community": 52,
+      "norm_label": "phase 2: foundational (bloqueia todas as historias)"
+    },
+    {
+      "label": "Commit do grupo Foundational",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L51",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_commit_do_grupo_foundational",
+      "community": 52,
+      "norm_label": "commit do grupo foundational"
+    },
+    {
+      "label": "Phase 3: US1 - Conte\u00fado rico, a\u00e7\u00f5es e pagina\u00e7\u00e3o compacta (P1) \ud83c\udfaf MVP",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L57",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_phase_3_us1_conte\u00fado_rico_a\u00e7\u00f5es_e_pagina\u00e7\u00e3o_compacta_p1_mvp",
+      "community": 52,
+      "norm_label": "phase 3: us1 - conteudo rico, acoes e paginacao compacta (p1) \ud83c\udfaf mvp"
+    },
+    {
+      "label": "Testes primeiro",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L64",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_testes_primeiro",
+      "community": 52,
+      "norm_label": "testes primeiro"
+    },
+    {
+      "label": "Implementa\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L80",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_implementa\u00e7\u00e3o",
+      "community": 52,
+      "norm_label": "implementacao"
+    },
+    {
+      "label": "Commit do grupo US1",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L112",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_commit_do_grupo_us1",
+      "community": 52,
+      "norm_label": "commit do grupo us1"
+    },
+    {
+      "label": "Phase 4: US2 - Troca de foto com recorte (P2)",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L118",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_phase_4_us2_troca_de_foto_com_recorte_p2",
+      "community": 52,
+      "norm_label": "phase 4: us2 - troca de foto com recorte (p2)"
+    },
+    {
+      "label": "Testes primeiro",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L125",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_testes_primeiro_125",
+      "community": 52,
+      "norm_label": "testes primeiro"
+    },
+    {
+      "label": "Implementa\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L146",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_implementa\u00e7\u00e3o_146",
+      "community": 52,
+      "norm_label": "implementacao"
+    },
+    {
+      "label": "Commit do grupo US2",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L182",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_commit_do_grupo_us2",
+      "community": 52,
+      "norm_label": "commit do grupo us2"
+    },
+    {
+      "label": "Phase 5: US3 - Ordena\u00e7\u00e3o, sele\u00e7\u00e3o e estados (P3)",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L188",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_phase_5_us3_ordena\u00e7\u00e3o_sele\u00e7\u00e3o_e_estados_p3",
+      "community": 52,
+      "norm_label": "phase 5: us3 - ordenacao, selecao e estados (p3)"
+    },
+    {
+      "label": "Testes primeiro",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L195",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_testes_primeiro_195",
+      "community": 52,
+      "norm_label": "testes primeiro"
+    },
+    {
+      "label": "Implementa\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L206",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_implementa\u00e7\u00e3o_206",
+      "community": 52,
+      "norm_label": "implementacao"
+    },
+    {
+      "label": "Commit do grupo US3",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L220",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_commit_do_grupo_us3",
+      "community": 52,
+      "norm_label": "commit do grupo us3"
+    },
+    {
+      "label": "Phase 6: US4 - Tela estreita, tamanhos e menu superior (P4)",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L226",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_phase_6_us4_tela_estreita_tamanhos_e_menu_superior_p4",
+      "community": 52,
+      "norm_label": "phase 6: us4 - tela estreita, tamanhos e menu superior (p4)"
+    },
+    {
+      "label": "Testes primeiro",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L233",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_testes_primeiro_233",
+      "community": 52,
+      "norm_label": "testes primeiro"
+    },
+    {
+      "label": "Implementa\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L244",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_implementa\u00e7\u00e3o_244",
+      "community": 52,
+      "norm_label": "implementacao"
+    },
+    {
+      "label": "Commit do grupo US4",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L264",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_commit_do_grupo_us4",
+      "community": 52,
+      "norm_label": "commit do grupo us4"
+    },
+    {
+      "label": "Phase 7: Polish, pr\u00e9-PR e release 0.7.0",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L270",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_phase_7_polish_pr\u00e9_pr_e_release_0_7_0",
+      "community": 52,
+      "norm_label": "phase 7: polish, pre-pr e release 0.7.0"
+    },
+    {
+      "label": "Phase 8: Commit final e PR",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L287",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_phase_8_commit_final_e_pr",
+      "community": 52,
+      "norm_label": "phase 8: commit final e pr"
+    },
+    {
+      "label": "Dependencies & Execution Order",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L296",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_dependencies_execution_order",
+      "community": 52,
+      "norm_label": "dependencies & execution order"
+    },
+    {
+      "label": "Parallel Opportunities",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L307",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_parallel_opportunities",
+      "community": 52,
+      "norm_label": "parallel opportunities"
+    },
+    {
+      "label": "Implementation Strategy",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L317",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_tasks_implementation_strategy",
+      "community": 52,
+      "norm_label": "implementation strategy"
     }
   ],
   "links": [
@@ -49566,8 +50446,918 @@
       "source": "specs_013_shared_app_header_box_sizing_tasks_phase_1_fix_box_sizing_no_genova_app_header_us1_tdd_mvp",
       "target": "specs_013_shared_app_header_box_sizing_tasks_tests_first_red",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/checklists/requirements.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_checklists_requirements",
+      "target": "specs_014_table_avatar_evolution_checklists_requirements_specification_quality_checklist_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/checklists/requirements.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_checklists_requirements",
+      "target": "specs_014_table_avatar_evolution_spec",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/checklists/requirements.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_checklists_requirements_specification_quality_checklist_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "target": "specs_014_table_avatar_evolution_checklists_requirements_content_quality",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/checklists/requirements.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_checklists_requirements_specification_quality_checklist_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "target": "specs_014_table_avatar_evolution_checklists_requirements_feature_readiness",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/checklists/requirements.md",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_checklists_requirements_specification_quality_checklist_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "target": "specs_014_table_avatar_evolution_checklists_requirements_notes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/checklists/requirements.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_checklists_requirements_specification_quality_checklist_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "target": "specs_014_table_avatar_evolution_checklists_requirements_requirement_completeness",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/contracts/elements-contract.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_contracts_elements_contract",
+      "target": "specs_014_table_avatar_evolution_contracts_elements_contract_contrato_p\u00fablico_elementos_v0_7_0",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/contracts/elements-contract.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_contracts_elements_contract",
+      "target": "specs_014_table_avatar_evolution_data_model",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/quickstart.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_quickstart",
+      "target": "specs_014_table_avatar_evolution_contracts_elements_contract",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks",
+      "target": "specs_014_table_avatar_evolution_contracts_elements_contract",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/contracts/elements-contract.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_contracts_elements_contract_contrato_p\u00fablico_elementos_v0_7_0",
+      "target": "specs_014_table_avatar_evolution_contracts_elements_contract_genova_app_header",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/contracts/elements-contract.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_contracts_elements_contract_contrato_p\u00fablico_elementos_v0_7_0",
+      "target": "specs_014_table_avatar_evolution_contracts_elements_contract_genova_avatar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/contracts/elements-contract.md",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_contracts_elements_contract_contrato_p\u00fablico_elementos_v0_7_0",
+      "target": "specs_014_table_avatar_evolution_contracts_elements_contract_genova_pagination",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/contracts/elements-contract.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_contracts_elements_contract_contrato_p\u00fablico_elementos_v0_7_0",
+      "target": "specs_014_table_avatar_evolution_contracts_elements_contract_genova_table",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/contracts/elements-contract.md",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_contracts_elements_contract_contrato_p\u00fablico_elementos_v0_7_0",
+      "target": "specs_014_table_avatar_evolution_contracts_elements_contract_uso_de_refer\u00eancia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/data-model.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_data_model",
+      "target": "specs_014_table_avatar_evolution_data_model_data_model_014_table_avatar_evolution",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks",
+      "target": "specs_014_table_avatar_evolution_data_model",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/data-model.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_data_model_data_model_014_table_avatar_evolution",
+      "target": "specs_014_table_avatar_evolution_data_model_foto_dtos_photo_dto_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/data-model.md",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_data_model_data_model_014_table_avatar_evolution",
+      "target": "specs_014_table_avatar_evolution_data_model_pagina\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/data-model.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_data_model_data_model_014_table_avatar_evolution",
+      "target": "specs_014_table_avatar_evolution_data_model_tabela_dtos_data_table_dto_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_plan",
+      "target": "specs_014_table_avatar_evolution_plan_implementation_plan_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_plan",
+      "target": "specs_014_table_avatar_evolution_research",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_plan",
+      "target": "specs_014_table_avatar_evolution_spec",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks",
+      "target": "specs_014_table_avatar_evolution_plan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L109",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_plan_implementation_plan_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "target": "specs_014_table_avatar_evolution_plan_complexity_tracking",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_plan_implementation_plan_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "target": "specs_014_table_avatar_evolution_plan_constitution_check",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_plan_implementation_plan_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "target": "specs_014_table_avatar_evolution_plan_ordem_de_entrega",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_plan_implementation_plan_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "target": "specs_014_table_avatar_evolution_plan_project_structure",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L102",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_plan_implementation_plan_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "target": "specs_014_table_avatar_evolution_plan_riscos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_plan_implementation_plan_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "target": "specs_014_table_avatar_evolution_plan_summary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_plan_implementation_plan_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "target": "specs_014_table_avatar_evolution_plan_technical_context",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_plan_project_structure",
+      "target": "specs_014_table_avatar_evolution_plan_documentation_this_feature",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/plan.md",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_plan_project_structure",
+      "target": "specs_014_table_avatar_evolution_plan_source_code_repository_root",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/quickstart.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_quickstart",
+      "target": "specs_014_table_avatar_evolution_quickstart_quickstart_valida\u00e7\u00e3o_da_014_table_avatar_evolution",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks",
+      "target": "specs_014_table_avatar_evolution_quickstart",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/quickstart.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_quickstart_quickstart_valida\u00e7\u00e3o_da_014_table_avatar_evolution",
+      "target": "specs_014_table_avatar_evolution_quickstart_cen\u00e1rios_no_storybook",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/quickstart.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_quickstart_quickstart_valida\u00e7\u00e3o_da_014_table_avatar_evolution",
+      "target": "specs_014_table_avatar_evolution_quickstart_comandos_a_partir_de_new_shareds_na_worktree",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_research",
+      "target": "specs_014_table_avatar_evolution_research_research_014_table_avatar_evolution",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks",
+      "target": "specs_014_table_avatar_evolution_research",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_research_research_014_table_avatar_evolution",
+      "target": "specs_014_table_avatar_evolution_research_r10_avatar_no_menu_superior",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_research_research_014_table_avatar_evolution",
+      "target": "specs_014_table_avatar_evolution_research_r11_refer\u00eancia_visual",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_research_research_014_table_avatar_evolution",
+      "target": "specs_014_table_avatar_evolution_research_r1_entrega_de_c\u00e9lulas_ricas_em_tr\u00eas_frameworks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_research_research_014_table_avatar_evolution",
+      "target": "specs_014_table_avatar_evolution_research_r2_compatibilidade_dos_formatos_atuais",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_research_research_014_table_avatar_evolution",
+      "target": "specs_014_table_avatar_evolution_research_r3_layout_em_cart\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_research_research_014_table_avatar_evolution",
+      "target": "specs_014_table_avatar_evolution_research_r4_modal_de_troca_e_recorte",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_research_research_014_table_avatar_evolution",
+      "target": "specs_014_table_avatar_evolution_research_r5_recorte_sem_depend\u00eancia_nova",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_research_research_014_table_avatar_evolution",
+      "target": "specs_014_table_avatar_evolution_research_r6_formato_da_imagem_recortada_precisa_de_aprova\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_research_research_014_table_avatar_evolution",
+      "target": "specs_014_table_avatar_evolution_research_r7_valida\u00e7\u00e3o_de_arquivo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_research_research_014_table_avatar_evolution",
+      "target": "specs_014_table_avatar_evolution_research_r8_estado_de_envio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_research_research_014_table_avatar_evolution",
+      "target": "specs_014_table_avatar_evolution_research_r9_i18n",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_spec",
+      "target": "specs_014_table_avatar_evolution_spec_feature_specification_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks",
+      "target": "specs_014_table_avatar_evolution_spec",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L224",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_spec_feature_specification_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "target": "specs_014_table_avatar_evolution_spec_assumptions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L133",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_spec_feature_specification_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "target": "specs_014_table_avatar_evolution_spec_requirements_mandatory",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L210",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_spec_feature_specification_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "target": "specs_014_table_avatar_evolution_spec_success_criteria_mandatory",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_spec_feature_specification_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
+      "target": "specs_014_table_avatar_evolution_spec_user_scenarios_testing_mandatory",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L118",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_spec_user_scenarios_testing_mandatory",
+      "target": "specs_014_table_avatar_evolution_spec_edge_cases",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_spec_user_scenarios_testing_mandatory",
+      "target": "specs_014_table_avatar_evolution_spec_user_story_1_listar_registros_com_conte\u00fado_rico_e_a\u00e7\u00f5es_priority_p1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_spec_user_scenarios_testing_mandatory",
+      "target": "specs_014_table_avatar_evolution_spec_user_story_2_trocar_a_foto_do_perfil_com_recorte_priority_p2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L78",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_spec_user_scenarios_testing_mandatory",
+      "target": "specs_014_table_avatar_evolution_spec_user_story_3_ordenar_selecionar_e_acompanhar_o_estado_da_listagem_priority_p3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L100",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_spec_user_scenarios_testing_mandatory",
+      "target": "specs_014_table_avatar_evolution_spec_user_story_4_usar_em_tela_estreita_e_no_menu_superior_priority_p4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L135",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_spec_requirements_mandatory",
+      "target": "specs_014_table_avatar_evolution_spec_functional_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L202",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_spec_requirements_mandatory",
+      "target": "specs_014_table_avatar_evolution_spec_key_entities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/spec.md",
+      "source_location": "L212",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_spec_success_criteria_mandatory",
+      "target": "specs_014_table_avatar_evolution_spec_measurable_outcomes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks",
+      "target": "specs_014_table_avatar_evolution_tasks_tasks_014_table_avatar_evolution_v0_7_0",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_tasks_014_table_avatar_evolution_v0_7_0",
+      "target": "specs_014_table_avatar_evolution_tasks_0_branch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L296",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_tasks_014_table_avatar_evolution_v0_7_0",
+      "target": "specs_014_table_avatar_evolution_tasks_dependencies_execution_order",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L317",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_tasks_014_table_avatar_evolution_v0_7_0",
+      "target": "specs_014_table_avatar_evolution_tasks_implementation_strategy",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L307",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_tasks_014_table_avatar_evolution_v0_7_0",
+      "target": "specs_014_table_avatar_evolution_tasks_parallel_opportunities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_tasks_014_table_avatar_evolution_v0_7_0",
+      "target": "specs_014_table_avatar_evolution_tasks_phase_1_setup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_tasks_014_table_avatar_evolution_v0_7_0",
+      "target": "specs_014_table_avatar_evolution_tasks_phase_2_foundational_bloqueia_todas_as_hist\u00f3rias",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_tasks_014_table_avatar_evolution_v0_7_0",
+      "target": "specs_014_table_avatar_evolution_tasks_phase_3_us1_conte\u00fado_rico_a\u00e7\u00f5es_e_pagina\u00e7\u00e3o_compacta_p1_mvp",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L118",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_tasks_014_table_avatar_evolution_v0_7_0",
+      "target": "specs_014_table_avatar_evolution_tasks_phase_4_us2_troca_de_foto_com_recorte_p2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L188",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_tasks_014_table_avatar_evolution_v0_7_0",
+      "target": "specs_014_table_avatar_evolution_tasks_phase_5_us3_ordena\u00e7\u00e3o_sele\u00e7\u00e3o_e_estados_p3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L226",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_tasks_014_table_avatar_evolution_v0_7_0",
+      "target": "specs_014_table_avatar_evolution_tasks_phase_6_us4_tela_estreita_tamanhos_e_menu_superior_p4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L270",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_tasks_014_table_avatar_evolution_v0_7_0",
+      "target": "specs_014_table_avatar_evolution_tasks_phase_7_polish_pr\u00e9_pr_e_release_0_7_0",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L287",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_tasks_014_table_avatar_evolution_v0_7_0",
+      "target": "specs_014_table_avatar_evolution_tasks_phase_8_commit_final_e_pr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_tasks_014_table_avatar_evolution_v0_7_0",
+      "target": "specs_014_table_avatar_evolution_tasks_regras_para_todas_as_tarefas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_phase_2_foundational_bloqueia_todas_as_hist\u00f3rias",
+      "target": "specs_014_table_avatar_evolution_tasks_commit_do_grupo_foundational",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L112",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_phase_3_us1_conte\u00fado_rico_a\u00e7\u00f5es_e_pagina\u00e7\u00e3o_compacta_p1_mvp",
+      "target": "specs_014_table_avatar_evolution_tasks_commit_do_grupo_us1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_phase_3_us1_conte\u00fado_rico_a\u00e7\u00f5es_e_pagina\u00e7\u00e3o_compacta_p1_mvp",
+      "target": "specs_014_table_avatar_evolution_tasks_implementa\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_phase_3_us1_conte\u00fado_rico_a\u00e7\u00f5es_e_pagina\u00e7\u00e3o_compacta_p1_mvp",
+      "target": "specs_014_table_avatar_evolution_tasks_testes_primeiro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L182",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_phase_4_us2_troca_de_foto_com_recorte_p2",
+      "target": "specs_014_table_avatar_evolution_tasks_commit_do_grupo_us2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L146",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_phase_4_us2_troca_de_foto_com_recorte_p2",
+      "target": "specs_014_table_avatar_evolution_tasks_implementa\u00e7\u00e3o_146",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L125",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_phase_4_us2_troca_de_foto_com_recorte_p2",
+      "target": "specs_014_table_avatar_evolution_tasks_testes_primeiro_125",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L220",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_phase_5_us3_ordena\u00e7\u00e3o_sele\u00e7\u00e3o_e_estados_p3",
+      "target": "specs_014_table_avatar_evolution_tasks_commit_do_grupo_us3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L206",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_phase_5_us3_ordena\u00e7\u00e3o_sele\u00e7\u00e3o_e_estados_p3",
+      "target": "specs_014_table_avatar_evolution_tasks_implementa\u00e7\u00e3o_206",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L195",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_phase_5_us3_ordena\u00e7\u00e3o_sele\u00e7\u00e3o_e_estados_p3",
+      "target": "specs_014_table_avatar_evolution_tasks_testes_primeiro_195",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L264",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_phase_6_us4_tela_estreita_tamanhos_e_menu_superior_p4",
+      "target": "specs_014_table_avatar_evolution_tasks_commit_do_grupo_us4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L244",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_phase_6_us4_tela_estreita_tamanhos_e_menu_superior_p4",
+      "target": "specs_014_table_avatar_evolution_tasks_implementa\u00e7\u00e3o_244",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/tasks.md",
+      "source_location": "L233",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_tasks_phase_6_us4_tela_estreita_tamanhos_e_menu_superior_p4",
+      "target": "specs_014_table_avatar_evolution_tasks_testes_primeiro_233",
+      "confidence_score": 1.0
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "0aa82c2dcaaba18691af613172cc121079f67f2b"
+  "built_at_commit": "8bd9bcc3d9852e38b512bb7eb21afbbe1675f04f"
 }

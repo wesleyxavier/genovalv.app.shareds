@@ -24,9 +24,9 @@ implemente.
 
 ## 0. Branch
 
-- [ ] T000 Aplicar `/openspec-worktree`: confirmar a base `develop` e criar
-  `worktrees/014-table-avatar-evolution` na branch `feature/014-table-avatar-evolution`; mover
-  `specs/014-table-avatar-evolution/` para a worktree (deixando `develop` limpa) e criar nela
+- [X] T000 Aplicar `/openspec-worktree`: confirmar a base `develop` e criar
+  `worktrees/014-table-avatar-evolution` na branch `feature/014-table-avatar-evolution` a partir
+  da `develop` local (a spec já está commitada nela, não há pasta a mover) e criar na worktree
   `.specify/feature.json` (ignorado pelo Git) com
   `{"feature_directory":"specs/014-table-avatar-evolution"}`
 
@@ -34,23 +34,23 @@ implemente.
 
 ## Phase 1: Setup
 
-- [ ] T001 Rodar `npm install`, `npm run build`, `npm run test:coverage` e `npm run test:e2e` na
+- [X] T001 Rodar `npm install`, `npm run build`, `npm run test:coverage` e `npm run test:e2e` na
   worktree e anotar o resultado de partida (falhas pré-existentes são relatadas ao usuário)
 
 ## Phase 2: Foundational (bloqueia todas as histórias)
 
-- [ ] T002 [P] Dividir `core/src/index.ts` (hoje 109 linhas) em barrels sob `core/src/exports/`,
+- [X] T002 [P] Dividir `core/src/index.ts` (hoje 109 linhas) em barrels sob `core/src/exports/`,
   mantendo todos os exports públicos; ajustar o `exclude` de cobertura em
   `core/vitest.config.ts` para barrels
-- [ ] T003 [P] Extrair a lista `ELEMENTS` e `registerGenovaElements` de `el/src/index.ts` (hoje
+- [X] T003 [P] Extrair a lista `ELEMENTS` e `registerGenovaElements` de `el/src/index.ts` (hoje
   109 linhas) para `el/src/element-registry.ts` (dividir também os imports/exports se
   necessário), mantendo a API pública; `el/tests/etapa1.elements.test.ts` e
   `el/tests/elements.ssr.test.ts` devem continuar passando
-- [ ] T004 Rodar `npm run build` e `npm run test:coverage`
+- [X] T004 Rodar `npm run build` e `npm run test:coverage`
 
 ### Commit do grupo Foundational
 
-- [ ] T005 Pedir autorização e então `git commit` + `git push`
+- [X] T005 Pedir autorização e então `git commit` + `git push`
 
 ---
 
