@@ -228,5 +228,14 @@
   "226": "resolve-template.ps1",
   "227": "setup-plan.ps1",
   "228": "setup-tasks.ps1",
-  "229": "Data Model: 014-table-avatar-evolution"
+  "229": "Data Model: 014-table-avatar-evolution",
+  "230": "Feature Specification: 009-shared-loading-and-i18n",
+  "231": "BackchannelLogoutUseCase",
+  "232": "Códigos Oficiais — 009-shared-loading-and-i18n",
+  "233": "Implementation Plan: 009-shared-loading-and-i18n",
+  "234": "tasks.md",
+  "235": "check-prerequisites.ps1",
+  "236": "resolve-template.ps1",
+  "237": "setup-plan.ps1",
+  "238": "setup-tasks.ps1"
 }

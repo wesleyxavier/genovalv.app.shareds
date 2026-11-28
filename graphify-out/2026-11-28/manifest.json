@@ -300,13 +300,13 @@
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1795825606.9561377,
-    "ast_hash": "67d3ad2fda5958282f7bb72bb0e9a644",
+    "mtime": 1795882312.7393787,
+    "ast_hash": "d8f608d350ef1460635c4f436637d4be",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1795860139.930756,
-    "ast_hash": "53269eb6cea280423edd442e33845f3c",
+    "mtime": 1795882312.6516805,
+    "ast_hash": "1f7219f7e671e11c7d7af2a1831eae0c",
     "semantic_hash": ""
   },
   "docker-compose.yml": {
@@ -2180,8 +2180,8 @@
     "semantic_hash": ""
   },
   ".specify/feature.json": {
-    "mtime": 1795839852.8196561,
-    "ast_hash": "c0b843350f7bfdc37224d533d091f4c8",
+    "mtime": 1795869810.6915135,
+    "ast_hash": "eb11b83063b1bc98d558a2cf70c7e5ac",
     "semantic_hash": ""
   },
   ".specify/integrations/claude.manifest.json": {
@@ -2237,6 +2237,56 @@
   ".claude/skills/speckit-taskstoissues/SKILL.md": {
     "mtime": 1795863370.672639,
     "ast_hash": "b01a57934e581e8258d11dc9d40efdc9",
+    "semantic_hash": ""
+  },
+  "specs/014-table-avatar-evolution/checklists/requirements.md": {
+    "mtime": 1795869816.4273603,
+    "ast_hash": "025aba9283b7864471bb65d25e7e0b6e",
+    "semantic_hash": ""
+  },
+  "specs/014-table-avatar-evolution/contracts/elements-contract.md": {
+    "mtime": 1795870105.212883,
+    "ast_hash": "56c0c41e610c2decd226b2e3cbbbbc92",
+    "semantic_hash": ""
+  },
+  "specs/014-table-avatar-evolution/data-model.md": {
+    "mtime": 1795870105.126049,
+    "ast_hash": "ff9c577338d07197c63687a761bd7316",
+    "semantic_hash": ""
+  },
+  "specs/014-table-avatar-evolution/plan.md": {
+    "mtime": 1795870122.0025053,
+    "ast_hash": "7562ba980f93ef5a9e82946efbce95d5",
+    "semantic_hash": ""
+  },
+  "specs/014-table-avatar-evolution/quickstart.md": {
+    "mtime": 1795870105.2823377,
+    "ast_hash": "87624df39e8880ac798700dd43664c48",
+    "semantic_hash": ""
+  },
+  "specs/014-table-avatar-evolution/research.md": {
+    "mtime": 1795870080.969396,
+    "ast_hash": "f39f5c685fbc78b01f43de63c418ace9",
+    "semantic_hash": ""
+  },
+  "specs/014-table-avatar-evolution/spec.md": {
+    "mtime": 1795870130.7205658,
+    "ast_hash": "f60ece2e7b6d76531d6f1a81ce74bf88",
+    "semantic_hash": ""
+  },
+  "specs/014-table-avatar-evolution/tasks.md": {
+    "mtime": 1795871269.346464,
+    "ast_hash": "cb2755c599825cf36d3f638ec47c06af",
+    "semantic_hash": ""
+  },
+  "specs/014-table-avatar-evolution/design/ref-foto-perfil-estados.webp": {
+    "mtime": 1795864088.2932677,
+    "ast_hash": "f56f85a80a76fb269b99e639d3327eb9",
+    "semantic_hash": ""
+  },
+  "specs/014-table-avatar-evolution/design/ref-listagem-empresas.webp": {
+    "mtime": 1795864088.2843387,
+    "ast_hash": "bf0ed9dfcb92414d51bc91726fb87012",
     "semantic_hash": ""
   }
 }

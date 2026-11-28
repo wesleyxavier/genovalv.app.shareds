@@ -227,5 +227,6 @@
   "225": "check-prerequisites.ps1",
   "226": "resolve-template.ps1",
   "227": "setup-plan.ps1",
-  "228": "setup-tasks.ps1"
+  "228": "setup-tasks.ps1",
+  "229": "Data Model: 014-table-avatar-evolution"
 }
