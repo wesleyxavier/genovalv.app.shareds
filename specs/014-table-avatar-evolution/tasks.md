@@ -286,7 +286,7 @@ Depende de US1, US2 e US3.
 
 ## Phase 8: Commit final e PR
 
-- [ ] T051 Pedir autorização e então fazer o commit final + `git push` e criar o PR no GitHub
+- [X] T051 Pedir autorização e então fazer o commit final + `git push` e criar o PR no GitHub
   (`source: feature/014-table-avatar-evolution`, `target: develop`)
 - [ ] T052 Após o merge e com autorização, remover
   `worktrees/014-table-avatar-evolution` e atualizar `develop`
