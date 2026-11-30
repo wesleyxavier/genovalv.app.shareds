@@ -1666,7 +1666,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_entry_dto",
-      "community": 53,
+      "community": 30,
       "norm_label": "audit-log-entry.dto.ts"
     },
     {
@@ -1676,7 +1676,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_entry_dto_auditlogentry",
-      "community": 53,
+      "community": 30,
       "norm_label": "auditlogentry"
     },
     {
@@ -1686,7 +1686,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_input_dto",
-      "community": 53,
+      "community": 30,
       "norm_label": "audit-log-input.dto.ts"
     },
     {
@@ -1696,7 +1696,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_input_dto_auditloginput",
-      "community": 53,
+      "community": 30,
       "norm_label": "auditloginput"
     },
     {
@@ -1706,7 +1706,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_level_dto",
-      "community": 53,
+      "community": 30,
       "norm_label": "audit-log-level.dto.ts"
     },
     {
@@ -1716,7 +1716,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_level_dto_auditloglevel",
-      "community": 53,
+      "community": 30,
       "norm_label": "auditloglevel"
     },
     {
@@ -3076,7 +3076,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iaudit_logger",
-      "community": 53,
+      "community": 30,
       "norm_label": "iaudit-logger.ts"
     },
     {
@@ -3086,7 +3086,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iaudit_logger_auditlogger",
-      "community": 53,
+      "community": 30,
       "norm_label": "auditlogger"
     },
     {
@@ -3096,7 +3096,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iaudit_logger_auditlogger_log",
-      "community": 53,
+      "community": 30,
       "norm_label": ".log()"
     },
     {
@@ -3326,7 +3326,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_app_setup_context",
-      "community": 54,
+      "community": 30,
       "norm_label": "app-setup-context.ts"
     },
     {
@@ -3336,7 +3336,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_app_setup_context_appsetupcontext",
-      "community": 54,
+      "community": 30,
       "norm_label": "appsetupcontext"
     },
     {
@@ -3346,7 +3346,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_app_setup_context_auth0usermetadatasnapshot",
-      "community": 54,
+      "community": 30,
       "norm_label": "auth0usermetadatasnapshot"
     },
     {
@@ -3436,7 +3436,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iaudit_log_reader",
-      "community": 53,
+      "community": 30,
       "norm_label": "iaudit-log-reader.ts"
     },
     {
@@ -3446,7 +3446,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iaudit_log_reader_iauditlogreader",
-      "community": 53,
+      "community": 30,
       "norm_label": "iauditlogreader"
     },
     {
@@ -3456,7 +3456,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iaudit_log_reader_iauditlogreader_listrecent",
-      "community": 53,
+      "community": 30,
       "norm_label": ".listrecent()"
     },
     {
@@ -3586,7 +3586,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iauth0_gateway_iauth0gateway_getusermetadata",
-      "community": 54,
+      "community": 30,
       "norm_label": ".getusermetadata()"
     },
     {
@@ -3926,7 +3926,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_validate_app_setup_metadata",
-      "community": 54,
+      "community": 30,
       "norm_label": "validate-app-setup-metadata.ts"
     },
     {
@@ -3936,7 +3936,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_validate_app_setup_metadata_appsetupvalidationsuccess",
-      "community": 54,
+      "community": 30,
       "norm_label": "appsetupvalidationsuccess"
     },
     {
@@ -3946,7 +3946,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_validate_app_setup_metadata_appsetupvalidationfailure",
-      "community": 54,
+      "community": 30,
       "norm_label": "appsetupvalidationfailure"
     },
     {
@@ -3956,7 +3956,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_validate_app_setup_metadata_readstring",
-      "community": 54,
+      "community": 30,
       "norm_label": "readstring()"
     },
     {
@@ -3966,7 +3966,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_validate_app_setup_metadata_extractappsetupmetadata",
-      "community": 54,
+      "community": 30,
       "norm_label": "extractappsetupmetadata()"
     },
     {
@@ -3976,7 +3976,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_validate_app_setup_metadata_validateappsetupmetadata",
-      "community": 54,
+      "community": 30,
       "norm_label": "validateappsetupmetadata()"
     },
     {
@@ -4586,7 +4586,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_app_setup_validation_test",
-      "community": 54,
+      "community": 30,
       "norm_label": "app-setup-validation.test.ts"
     },
     {
@@ -4596,7 +4596,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_tests_app_setup_validation_test_basectx",
-      "community": 54,
+      "community": 30,
       "norm_label": "basectx"
     },
     {
@@ -6236,7 +6236,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_list_toolbar_styles",
-      "community": 190,
+      "community": 180,
       "norm_label": "genova-list-toolbar.styles.ts"
     },
     {
@@ -6246,7 +6246,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_list_toolbar_styles_listtoolbarstyles",
-      "community": 190,
+      "community": 180,
       "norm_label": "listtoolbarstyles"
     },
     {
@@ -6256,7 +6256,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_list_toolbar",
-      "community": 190,
+      "community": 180,
       "norm_label": "genova-list-toolbar.ts"
     },
     {
@@ -6386,7 +6386,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_pagination_genovapaginationelement",
-      "community": 213,
+      "community": 91,
       "norm_label": "genovapaginationelement"
     },
     {
@@ -6396,7 +6396,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_pagination_ts_property",
-      "community": 213,
+      "community": 91,
       "norm_label": "property"
     },
     {
@@ -6406,7 +6406,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_pagination_genovapaginationelement_goto",
-      "community": 213,
+      "community": 91,
       "norm_label": ".goto()"
     },
     {
@@ -6416,7 +6416,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_pagination_genovapaginationelement_renderpages",
-      "community": 213,
+      "community": 91,
       "norm_label": ".renderpages()"
     },
     {
@@ -6426,7 +6426,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_genova_pagination_genovapaginationelement_render",
-      "community": 213,
+      "community": 91,
       "norm_label": ".render()"
     },
     {
@@ -7176,7 +7176,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_loading_state",
-      "community": 173,
+      "community": 239,
       "norm_label": "genova-loading-state.ts"
     },
     {
@@ -7186,7 +7186,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_loading_state_genovaloadingstateelement",
-      "community": 173,
+      "community": 239,
       "norm_label": "genovaloadingstateelement"
     },
     {
@@ -7196,7 +7196,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_loading_state_ts_property",
-      "community": 173,
+      "community": 239,
       "norm_label": "property"
     },
     {
@@ -7206,7 +7206,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_loading_state_genovaloadingstateelement_render",
-      "community": 173,
+      "community": 239,
       "norm_label": ".render()"
     },
     {
@@ -7216,7 +7216,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_progress",
-      "community": 173,
+      "community": 243,
       "norm_label": "genova-progress.ts"
     },
     {
@@ -7226,7 +7226,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_progress_genovaprogresselement",
-      "community": 173,
+      "community": 243,
       "norm_label": "genovaprogresselement"
     },
     {
@@ -7236,7 +7236,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_progress_ts_property",
-      "community": 173,
+      "community": 243,
       "norm_label": "property"
     },
     {
@@ -7246,7 +7246,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "packages_elements_src_components_feedback_genova_progress_genovaprogresselement_render",
-      "community": 173,
+      "community": 243,
       "norm_label": ".render()"
     },
     {
@@ -7376,7 +7376,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_editable",
-      "community": 83,
+      "community": 82,
       "norm_label": "genova-editable.ts"
     },
     {
@@ -7386,7 +7386,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_editable_genovaeditableelement",
-      "community": 83,
+      "community": 82,
       "norm_label": "genovaeditableelement"
     },
     {
@@ -7396,7 +7396,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_editable_ts_property",
-      "community": 83,
+      "community": 82,
       "norm_label": "property"
     },
     {
@@ -7406,7 +7406,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_editable_ts_state",
-      "community": 83,
+      "community": 82,
       "norm_label": "state"
     },
     {
@@ -7416,7 +7416,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_editable_genovaeditableelement_commit",
-      "community": 83,
+      "community": 82,
       "norm_label": ".commit()"
     },
     {
@@ -7426,7 +7426,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_editable_genovaeditableelement_render",
-      "community": 83,
+      "community": 82,
       "norm_label": ".render()"
     },
     {
@@ -7836,7 +7836,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_auth_card_genovaauthcardelement",
-      "community": 91,
+      "community": 246,
       "norm_label": "genovaauthcardelement"
     },
     {
@@ -7846,7 +7846,7 @@
       "source_location": "L125",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_auth_card_genovaauthcardelement_handlesupportclick",
-      "community": 91,
+      "community": 246,
       "norm_label": ".handlesupportclick()"
     },
     {
@@ -7856,7 +7856,7 @@
       "source_location": "L138",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_auth_card_genovaauthcardelement_render",
-      "community": 91,
+      "community": 246,
       "norm_label": ".render()"
     },
     {
@@ -8796,7 +8796,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_accordion_genovaaccordionelement_render",
-      "community": 92,
+      "community": 173,
       "norm_label": ".render()"
     },
     {
@@ -9126,7 +9126,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_tooltip",
-      "community": 188,
+      "community": 173,
       "norm_label": "genova-tooltip.ts"
     },
     {
@@ -9136,7 +9136,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_tooltip_genovatooltipelement",
-      "community": 188,
+      "community": 173,
       "norm_label": "genovatooltipelement"
     },
     {
@@ -9146,7 +9146,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_tooltip_ts_property",
-      "community": 188,
+      "community": 173,
       "norm_label": "property"
     },
     {
@@ -9156,7 +9156,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_tooltip_ts_state",
-      "community": 188,
+      "community": 173,
       "norm_label": "state"
     },
     {
@@ -9166,7 +9166,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_tooltip_genovatooltipelement_render",
-      "community": 188,
+      "community": 173,
       "norm_label": ".render()"
     },
     {
@@ -9336,7 +9336,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_icon",
-      "community": 173,
+      "community": 202,
       "norm_label": "genova-icon.ts"
     },
     {
@@ -9346,7 +9346,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_icon_icon_paths",
-      "community": 173,
+      "community": 202,
       "norm_label": "icon_paths"
     },
     {
@@ -9776,7 +9776,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_element_registry",
-      "community": 202,
+      "community": 190,
       "norm_label": "element-registry.ts"
     },
     {
@@ -9786,7 +9786,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "packages_elements_src_element_registry_elements",
-      "community": 202,
+      "community": 190,
       "norm_label": "elements"
     },
     {
@@ -9846,7 +9846,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "packages_elements_src_registry_base_elements_base_elements",
-      "community": 202,
+      "community": 190,
       "norm_label": "base_elements"
     },
     {
@@ -9866,7 +9866,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "packages_elements_src_registry_data_elements_data_elements",
-      "community": 202,
+      "community": 190,
       "norm_label": "data_elements"
     },
     {
@@ -9876,7 +9876,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_registry_element_entry",
-      "community": 202,
+      "community": 190,
       "norm_label": "element-entry.ts"
     },
     {
@@ -9886,7 +9886,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_registry_element_entry_elemententry",
-      "community": 202,
+      "community": 190,
       "norm_label": "elemententry"
     },
     {
@@ -9906,7 +9906,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "packages_elements_src_registry_form_elements_form_elements",
-      "community": 202,
+      "community": 190,
       "norm_label": "form_elements"
     },
     {
@@ -9926,7 +9926,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "packages_elements_src_registry_navigation_elements_navigation_elements",
-      "community": 202,
+      "community": 190,
       "norm_label": "navigation_elements"
     },
     {
@@ -9936,7 +9936,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_styles_etapa1_base_css",
-      "community": 173,
+      "community": 202,
       "norm_label": "etapa1-base.css.ts"
     },
     {
@@ -10556,7 +10556,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_tests_pagination_test",
-      "community": 195,
+      "community": 11,
       "norm_label": "pagination.test.ts"
     },
     {
@@ -10566,7 +10566,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_elements_tests_pagination_test_paginationel",
-      "community": 195,
+      "community": 11,
       "norm_label": "paginationel"
     },
     {
@@ -10576,7 +10576,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "packages_elements_tests_pagination_test_mount",
-      "community": 195,
+      "community": 11,
       "norm_label": "mount()"
     },
     {
@@ -10586,7 +10586,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "packages_elements_tests_pagination_test_buttons",
-      "community": 195,
+      "community": 11,
       "norm_label": "buttons()"
     },
     {
@@ -10596,7 +10596,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "packages_elements_tests_pagination_test_summary",
-      "community": 195,
+      "community": 11,
       "norm_label": "summary()"
     },
     {
@@ -10606,7 +10606,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "packages_elements_tests_pagination_test_labels",
-      "community": 195,
+      "community": 11,
       "norm_label": "labels()"
     },
     {
@@ -11176,7 +11176,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_domain_constants_auth_cookie_constants",
-      "community": 199,
+      "community": 189,
       "norm_label": "auth-cookie.constants.ts"
     },
     {
@@ -11186,7 +11186,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_server_src_domain_constants_auth_cookie_constants_auth0_password_realm_grant",
-      "community": 199,
+      "community": 189,
       "norm_label": "auth0_password_realm_grant"
     },
     {
@@ -11233,7 +11233,7 @@
       "label": "Auth0Gateway",
       "file_type": "code",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L10",
+      "source_location": "L13",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway",
       "community": 193,
@@ -11243,7 +11243,7 @@
       "label": ".constructor()",
       "file_type": "code",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L13",
+      "source_location": "L17",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_constructor",
       "community": 199,
@@ -11253,7 +11253,7 @@
       "label": ".verifyJwt()",
       "file_type": "code",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L17",
+      "source_location": "L21",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_verifyjwt",
       "community": 193,
@@ -11263,7 +11263,7 @@
       "label": ".oauthCreds()",
       "file_type": "code",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L25",
+      "source_location": "L29",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_oauthcreds",
       "community": 193,
@@ -11273,7 +11273,7 @@
       "label": ".loginWithPassword()",
       "file_type": "code",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L29",
+      "source_location": "L33",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_loginwithpassword",
       "community": 193,
@@ -11283,7 +11283,7 @@
       "label": ".exchangeAuthorizationCode()",
       "file_type": "code",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L36",
+      "source_location": "L40",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_exchangeauthorizationcode",
       "community": 193,
@@ -11293,7 +11293,7 @@
       "label": ".buildAuthorizeUrl()",
       "file_type": "code",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L42",
+      "source_location": "L46",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_buildauthorizeurl",
       "community": 193,
@@ -11303,7 +11303,7 @@
       "label": ".buildLogoutUrl()",
       "file_type": "code",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L50",
+      "source_location": "L54",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_buildlogouturl",
       "community": 193,
@@ -11313,7 +11313,7 @@
       "label": ".obtainManagementToken()",
       "file_type": "code",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L54",
+      "source_location": "L58",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_obtainmanagementtoken",
       "community": 193,
@@ -11323,7 +11323,7 @@
       "label": ".createManagementUser()",
       "file_type": "code",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L65",
+      "source_location": "L60",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_createmanagementuser",
       "community": 199,
@@ -11333,7 +11333,7 @@
       "label": ".createPasswordChangeTicket()",
       "file_type": "code",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L70",
+      "source_location": "L65",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_createpasswordchangeticket",
       "community": 193,
@@ -11343,7 +11343,7 @@
       "label": ".signupDatabaseUser()",
       "file_type": "code",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L75",
+      "source_location": "L70",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_signupdatabaseuser",
       "community": 193,
@@ -11353,7 +11353,7 @@
       "label": ".getUserEmailVerified()",
       "file_type": "code",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L82",
+      "source_location": "L77",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_getuseremailverified",
       "community": 193,
@@ -11363,7 +11363,7 @@
       "label": ".getUserMetadata()",
       "file_type": "code",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L100",
+      "source_location": "L93",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_getusermetadata",
       "community": 193,
@@ -11410,6 +11410,96 @@
       "norm_label": "exchangeauth0token()"
     },
     {
+      "label": "fetch-management-user.ts",
+      "file_type": "code",
+      "source_file": "packages/server/src/infrastructure/auth0/fetch-management-user.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "packages_server_src_infrastructure_auth0_fetch_management_user",
+      "community": 199,
+      "norm_label": "fetch-management-user.ts"
+    },
+    {
+      "label": "fetchManagementUser()",
+      "file_type": "code",
+      "source_file": "packages/server/src/infrastructure/auth0/fetch-management-user.ts",
+      "source_location": "L2",
+      "_origin": "ast",
+      "id": "packages_server_src_infrastructure_auth0_fetch_management_user_fetchmanagementuser",
+      "community": 199,
+      "norm_label": "fetchmanagementuser()"
+    },
+    {
+      "label": "management-token-cache.ts",
+      "file_type": "code",
+      "source_file": "packages/server/src/infrastructure/auth0/management-token-cache.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "packages_server_src_infrastructure_auth0_management_token_cache",
+      "community": 199,
+      "norm_label": "management-token-cache.ts"
+    },
+    {
+      "label": "ManagementTokenResult",
+      "file_type": "code",
+      "source_file": "packages/server/src/infrastructure/auth0/management-token-cache.ts",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokenresult",
+      "community": 199,
+      "norm_label": "managementtokenresult"
+    },
+    {
+      "label": "ManagementTokenCache",
+      "file_type": "code",
+      "source_file": "packages/server/src/infrastructure/auth0/management-token-cache.ts",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache",
+      "community": 90,
+      "norm_label": "managementtokencache"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "packages/server/src/infrastructure/auth0/management-token-cache.ts",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache_constructor",
+      "community": 90,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": ".get()",
+      "file_type": "code",
+      "source_file": "packages/server/src/infrastructure/auth0/management-token-cache.ts",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache_get",
+      "community": 90,
+      "norm_label": ".get()"
+    },
+    {
+      "label": ".refresh()",
+      "file_type": "code",
+      "source_file": "packages/server/src/infrastructure/auth0/management-token-cache.ts",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache_refresh",
+      "community": 90,
+      "norm_label": ".refresh()"
+    },
+    {
+      "label": ".store()",
+      "file_type": "code",
+      "source_file": "packages/server/src/infrastructure/auth0/management-token-cache.ts",
+      "source_location": "L33",
+      "_origin": "ast",
+      "id": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache_store",
+      "community": 90,
+      "norm_label": ".store()"
+    },
+    {
       "label": "post-auth0-json.ts",
       "file_type": "code",
       "source_file": "packages/server/src/infrastructure/auth0/post-auth0-json.ts",
@@ -11428,6 +11518,36 @@
       "id": "packages_server_src_infrastructure_auth0_post_auth0_json_postauth0json",
       "community": 199,
       "norm_label": "postauth0json()"
+    },
+    {
+      "label": "request-management-token.ts",
+      "file_type": "code",
+      "source_file": "packages/server/src/infrastructure/auth0/request-management-token.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "packages_server_src_infrastructure_auth0_request_management_token",
+      "community": 199,
+      "norm_label": "request-management-token.ts"
+    },
+    {
+      "label": "IssuedManagementToken",
+      "file_type": "code",
+      "source_file": "packages/server/src/infrastructure/auth0/request-management-token.ts",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "packages_server_src_infrastructure_auth0_request_management_token_issuedmanagementtoken",
+      "community": 199,
+      "norm_label": "issuedmanagementtoken"
+    },
+    {
+      "label": "requestManagementToken()",
+      "file_type": "code",
+      "source_file": "packages/server/src/infrastructure/auth0/request-management-token.ts",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "packages_server_src_infrastructure_auth0_request_management_token_requestmanagementtoken",
+      "community": 199,
+      "norm_label": "requestmanagementtoken()"
     },
     {
       "label": "resolve-auth0-base-url.ts",
@@ -11586,7 +11706,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_security_node_hash_service",
-      "community": 189,
+      "community": 244,
       "norm_label": "node-hash.service.ts"
     },
     {
@@ -11596,7 +11716,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_security_node_hash_service_nodehashservice",
-      "community": 189,
+      "community": 244,
       "norm_label": "nodehashservice"
     },
     {
@@ -11606,7 +11726,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_security_node_hash_service_nodehashservice_sha256",
-      "community": 189,
+      "community": 244,
       "norm_label": ".sha256()"
     },
     {
@@ -11616,7 +11736,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_security_node_hash_service_nodehashservice_generatestrongpassword",
-      "community": 189,
+      "community": 244,
       "norm_label": ".generatestrongpassword()"
     },
     {
@@ -11638,6 +11758,76 @@
       "id": "packages_server_tests_auth0_and_security_test",
       "community": 189,
       "norm_label": "auth0-and-security.test.ts"
+    },
+    {
+      "label": "management-token-cache.test.ts",
+      "file_type": "code",
+      "source_file": "packages/server/tests/management-token-cache.test.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "packages_server_tests_management_token_cache_test",
+      "community": 195,
+      "norm_label": "management-token-cache.test.ts"
+    },
+    {
+      "label": "management-token-failures.test.ts",
+      "file_type": "code",
+      "source_file": "packages/server/tests/management-token-failures.test.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "packages_server_tests_management_token_failures_test",
+      "community": 195,
+      "norm_label": "management-token-failures.test.ts"
+    },
+    {
+      "label": "management-token-fixtures.ts",
+      "file_type": "code",
+      "source_file": "packages/server/tests/management-token-fixtures.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "packages_server_tests_management_token_fixtures",
+      "community": 195,
+      "norm_label": "management-token-fixtures.ts"
+    },
+    {
+      "label": "CONFIG",
+      "file_type": "code",
+      "source_file": "packages/server/tests/management-token-fixtures.ts",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "packages_server_tests_management_token_fixtures_config",
+      "community": 195,
+      "norm_label": "config"
+    },
+    {
+      "label": "ok()",
+      "file_type": "code",
+      "source_file": "packages/server/tests/management-token-fixtures.ts",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "packages_server_tests_management_token_fixtures_ok",
+      "community": 195,
+      "norm_label": "ok()"
+    },
+    {
+      "label": "issued()",
+      "file_type": "code",
+      "source_file": "packages/server/tests/management-token-fixtures.ts",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "packages_server_tests_management_token_fixtures_issued",
+      "community": 195,
+      "norm_label": "issued()"
+    },
+    {
+      "label": "setup()",
+      "file_type": "code",
+      "source_file": "packages/server/tests/management-token-fixtures.ts",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "packages_server_tests_management_token_fixtures_setup",
+      "community": 195,
+      "norm_label": "setup()"
     },
     {
       "label": "tsconfig.json",
@@ -18920,10 +19110,20 @@
       "norm_label": "pacotes (`v0.7.0`)"
     },
     {
-      "label": "Tabela, pagina\u00e7\u00e3o e avatar (v0.7.0)",
+      "label": "Reaproveitamento do Management token (`Auth0Gateway`)",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L13",
+      "_origin": "ast",
+      "id": "readme_reaproveitamento_do_management_token_auth0gateway",
+      "community": 157,
+      "norm_label": "reaproveitamento do management token (`auth0gateway`)"
+    },
+    {
+      "label": "Tabela, pagina\u00e7\u00e3o e avatar (v0.7.0)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L22",
       "_origin": "ast",
       "id": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
       "community": 157,
@@ -18933,7 +19133,7 @@
       "label": "`<genova-table>`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L22",
+      "source_location": "L31",
       "_origin": "ast",
       "id": "readme_genova_table",
       "community": 157,
@@ -18943,7 +19143,7 @@
       "label": "`<genova-pagination>`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L51",
+      "source_location": "L60",
       "_origin": "ast",
       "id": "readme_genova_pagination",
       "community": 157,
@@ -18953,7 +19153,7 @@
       "label": "`<genova-avatar>`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L61",
+      "source_location": "L70",
       "_origin": "ast",
       "id": "readme_genova_avatar",
       "community": 157,
@@ -18963,7 +19163,7 @@
       "label": "`<genova-app-header>`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L91",
+      "source_location": "L100",
       "_origin": "ast",
       "id": "readme_genova_app_header",
       "community": 157,
@@ -18973,7 +19173,7 @@
       "label": "Comandos",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L96",
+      "source_location": "L106",
       "_origin": "ast",
       "id": "readme_comandos",
       "community": 157,
@@ -18983,7 +19183,7 @@
       "label": "Proxy de borda local (simula\u00e7\u00e3o Cloudflare)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L112",
+      "source_location": "L122",
       "_origin": "ast",
       "id": "readme_proxy_de_borda_local_simula\u00e7\u00e3o_cloudflare",
       "community": 157,
@@ -23686,7 +23886,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_checklists_requirements",
-      "community": 60,
+      "community": 229,
       "norm_label": "requirements.md"
     },
     {
@@ -23696,7 +23896,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_checklists_requirements_specification_quality_checklist_evolu\u00e7\u00e3o_da_tabela_de_listagem_e_do_avatar_com_foto",
-      "community": 60,
+      "community": 241,
       "norm_label": "specification quality checklist: evolucao da tabela de listagem e do avatar com foto"
     },
     {
@@ -23706,7 +23906,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_checklists_requirements_content_quality",
-      "community": 60,
+      "community": 241,
       "norm_label": "content quality"
     },
     {
@@ -23716,7 +23916,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_checklists_requirements_requirement_completeness",
-      "community": 60,
+      "community": 241,
       "norm_label": "requirement completeness"
     },
     {
@@ -23726,7 +23926,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_checklists_requirements_feature_readiness",
-      "community": 60,
+      "community": 241,
       "norm_label": "feature readiness"
     },
     {
@@ -23736,7 +23936,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_checklists_requirements_notes",
-      "community": 60,
+      "community": 241,
       "norm_label": "notes"
     },
     {
@@ -23826,7 +24026,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_data_model_data_model_014_table_avatar_evolution",
-      "community": 229,
+      "community": 245,
       "norm_label": "data model: 014-table-avatar-evolution"
     },
     {
@@ -23836,7 +24036,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_data_model_tabela_dtos_data_table_dto_ts",
-      "community": 229,
+      "community": 245,
       "norm_label": "tabela (`dtos/data-table.dto.ts`)"
     },
     {
@@ -23846,7 +24046,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_data_model_foto_dtos_photo_dto_ts",
-      "community": 229,
+      "community": 245,
       "norm_label": "foto (`dtos/photo.dto.ts`)"
     },
     {
@@ -23856,7 +24056,7 @@
       "source_location": "L72",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_data_model_pagina\u00e7\u00e3o",
-      "community": 229,
+      "community": 245,
       "norm_label": "paginacao"
     },
     {
@@ -24186,7 +24386,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_spec",
-      "community": 60,
+      "community": 229,
       "norm_label": "spec.md"
     },
     {
@@ -24396,7 +24596,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_tasks_phase_3_us1_conte\u00fado_rico_a\u00e7\u00f5es_e_pagina\u00e7\u00e3o_compacta_p1_mvp",
-      "community": 242,
+      "community": 52,
       "norm_label": "phase 3: us1 - conteudo rico, acoes e paginacao compacta (p1) \ud83c\udfaf mvp"
     },
     {
@@ -24406,7 +24606,7 @@
       "source_location": "L64",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_tasks_testes_primeiro",
-      "community": 242,
+      "community": 52,
       "norm_label": "testes primeiro"
     },
     {
@@ -24416,7 +24616,7 @@
       "source_location": "L80",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_tasks_implementa\u00e7\u00e3o",
-      "community": 242,
+      "community": 52,
       "norm_label": "implementacao"
     },
     {
@@ -24426,7 +24626,7 @@
       "source_location": "L112",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_tasks_commit_do_grupo_us1",
-      "community": 242,
+      "community": 52,
       "norm_label": "commit do grupo us1"
     },
     {
@@ -24436,7 +24636,7 @@
       "source_location": "L118",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_tasks_phase_4_us2_troca_de_foto_com_recorte_p2",
-      "community": 243,
+      "community": 52,
       "norm_label": "phase 4: us2 - troca de foto com recorte (p2)"
     },
     {
@@ -24446,7 +24646,7 @@
       "source_location": "L125",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_tasks_testes_primeiro_125",
-      "community": 243,
+      "community": 52,
       "norm_label": "testes primeiro"
     },
     {
@@ -24456,7 +24656,7 @@
       "source_location": "L146",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_tasks_implementa\u00e7\u00e3o_146",
-      "community": 243,
+      "community": 52,
       "norm_label": "implementacao"
     },
     {
@@ -24466,7 +24666,7 @@
       "source_location": "L182",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_tasks_commit_do_grupo_us2",
-      "community": 243,
+      "community": 52,
       "norm_label": "commit do grupo us2"
     },
     {
@@ -24476,7 +24676,7 @@
       "source_location": "L188",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_tasks_phase_5_us3_ordena\u00e7\u00e3o_sele\u00e7\u00e3o_e_estados_p3",
-      "community": 244,
+      "community": 52,
       "norm_label": "phase 5: us3 - ordenacao, selecao e estados (p3)"
     },
     {
@@ -24486,7 +24686,7 @@
       "source_location": "L195",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_tasks_testes_primeiro_195",
-      "community": 244,
+      "community": 52,
       "norm_label": "testes primeiro"
     },
     {
@@ -24496,7 +24696,7 @@
       "source_location": "L206",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_tasks_implementa\u00e7\u00e3o_206",
-      "community": 244,
+      "community": 52,
       "norm_label": "implementacao"
     },
     {
@@ -24506,7 +24706,7 @@
       "source_location": "L220",
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_tasks_commit_do_grupo_us3",
-      "community": 244,
+      "community": 52,
       "norm_label": "commit do grupo us3"
     },
     {
@@ -24597,6 +24797,616 @@
       "_origin": "ast",
       "id": "specs_014_table_avatar_evolution_tasks_implementation_strategy",
       "community": 52,
+      "norm_label": "implementation strategy"
+    },
+    {
+      "label": "requirements.md",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/checklists/requirements.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_checklists_requirements",
+      "community": 240,
+      "norm_label": "requirements.md"
+    },
+    {
+      "label": "Specification Quality Checklist: Cache do token administrativo do Auth0",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/checklists/requirements.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_checklists_requirements_specification_quality_checklist_cache_do_token_administrativo_do_auth0",
+      "community": 240,
+      "norm_label": "specification quality checklist: cache do token administrativo do auth0"
+    },
+    {
+      "label": "Content Quality",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/checklists/requirements.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_checklists_requirements_content_quality",
+      "community": 240,
+      "norm_label": "content quality"
+    },
+    {
+      "label": "Requirement Completeness",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/checklists/requirements.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_checklists_requirements_requirement_completeness",
+      "community": 240,
+      "norm_label": "requirement completeness"
+    },
+    {
+      "label": "Feature Readiness",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/checklists/requirements.md",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_checklists_requirements_feature_readiness",
+      "community": 240,
+      "norm_label": "feature readiness"
+    },
+    {
+      "label": "Notes",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/checklists/requirements.md",
+      "source_location": "L32",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_checklists_requirements_notes",
+      "community": 240,
+      "norm_label": "notes"
+    },
+    {
+      "label": "management-token-contract.md",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/contracts/management-token-contract.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_contracts_management_token_contract",
+      "community": 188,
+      "norm_label": "management-token-contract.md"
+    },
+    {
+      "label": "Contrato: `IAuth0Gateway.obtainManagementToken`",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/contracts/management-token-contract.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_contracts_management_token_contract_contrato_iauth0gateway_obtainmanagementtoken",
+      "community": 188,
+      "norm_label": "contrato: `iauth0gateway.obtainmanagementtoken`"
+    },
+    {
+      "label": "data-model.md",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/data-model.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_data_model",
+      "community": 242,
+      "norm_label": "data-model.md"
+    },
+    {
+      "label": "Data Model: 015-auth0-mgmt-token-cache",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/data-model.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_data_model_data_model_015_auth0_mgmt_token_cache",
+      "community": 242,
+      "norm_label": "data model: 015-auth0-mgmt-token-cache"
+    },
+    {
+      "label": "Resultado da emiss\u00e3o (interno)",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/data-model.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_data_model_resultado_da_emiss\u00e3o_interno",
+      "community": 242,
+      "norm_label": "resultado da emissao (interno)"
+    },
+    {
+      "label": "Estado do `ManagementTokenCache`",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/data-model.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_data_model_estado_do_managementtokencache",
+      "community": 242,
+      "norm_label": "estado do `managementtokencache`"
+    },
+    {
+      "label": "Transi\u00e7\u00f5es",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/data-model.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_data_model_transi\u00e7\u00f5es",
+      "community": 242,
+      "norm_label": "transicoes"
+    },
+    {
+      "label": "plan.md",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_plan",
+      "community": 188,
+      "norm_label": "plan.md"
+    },
+    {
+      "label": "Implementation Plan: Cache do token administrativo do Auth0",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_plan_implementation_plan_cache_do_token_administrativo_do_auth0",
+      "community": 83,
+      "norm_label": "implementation plan: cache do token administrativo do auth0"
+    },
+    {
+      "label": "Summary",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_plan_summary",
+      "community": 83,
+      "norm_label": "summary"
+    },
+    {
+      "label": "Technical Context",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_plan_technical_context",
+      "community": 83,
+      "norm_label": "technical context"
+    },
+    {
+      "label": "Constitution Check",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_plan_constitution_check",
+      "community": 83,
+      "norm_label": "constitution check"
+    },
+    {
+      "label": "Project Structure",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L47",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_plan_project_structure",
+      "community": 83,
+      "norm_label": "project structure"
+    },
+    {
+      "label": "Documentation (this feature)",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L49",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_plan_documentation_this_feature",
+      "community": 83,
+      "norm_label": "documentation (this feature)"
+    },
+    {
+      "label": "Source Code (repository root)",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L63",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_plan_source_code_repository_root",
+      "community": 83,
+      "norm_label": "source code (repository root)"
+    },
+    {
+      "label": "Versionamento e entrega",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L81",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_plan_versionamento_e_entrega",
+      "community": 83,
+      "norm_label": "versionamento e entrega"
+    },
+    {
+      "label": "Complexity Tracking",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L88",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_plan_complexity_tracking",
+      "community": 83,
+      "norm_label": "complexity tracking"
+    },
+    {
+      "label": "quickstart.md",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/quickstart.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_quickstart",
+      "community": 188,
+      "norm_label": "quickstart.md"
+    },
+    {
+      "label": "Quickstart: valida\u00e7\u00e3o da 015",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/quickstart.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_quickstart_quickstart_valida\u00e7\u00e3o_da_015",
+      "community": 188,
+      "norm_label": "quickstart: validacao da 015"
+    },
+    {
+      "label": "research.md",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/research.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_research",
+      "community": 188,
+      "norm_label": "research.md"
+    },
+    {
+      "label": "Research: 015-auth0-mgmt-token-cache",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/research.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_research_research_015_auth0_mgmt_token_cache",
+      "community": 213,
+      "norm_label": "research: 015-auth0-mgmt-token-cache"
+    },
+    {
+      "label": "Onde guardar",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/research.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_research_onde_guardar",
+      "community": 213,
+      "norm_label": "onde guardar"
+    },
+    {
+      "label": "C\u00e1lculo da validade",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/research.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_research_c\u00e1lculo_da_validade",
+      "community": 213,
+      "norm_label": "calculo da validade"
+    },
+    {
+      "label": "Single-flight",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/research.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_research_single_flight",
+      "community": 213,
+      "norm_label": "single-flight"
+    },
+    {
+      "label": "Separa\u00e7\u00e3o em m\u00f3dulos",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/research.md",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_research_separa\u00e7\u00e3o_em_m\u00f3dulos",
+      "community": 213,
+      "norm_label": "separacao em modulos"
+    },
+    {
+      "label": "Resposta de sucesso fora do esperado",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/research.md",
+      "source_location": "L32",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_research_resposta_de_sucesso_fora_do_esperado",
+      "community": 213,
+      "norm_label": "resposta de sucesso fora do esperado"
+    },
+    {
+      "label": "Revoga\u00e7\u00e3o e mudan\u00e7a de scopes",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/research.md",
+      "source_location": "L38",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_research_revoga\u00e7\u00e3o_e_mudan\u00e7a_de_scopes",
+      "community": 213,
+      "norm_label": "revogacao e mudanca de scopes"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_spec",
+      "community": 188,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "Feature Specification: Cache do token administrativo do Auth0",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_spec_feature_specification_cache_do_token_administrativo_do_auth0",
+      "community": 53,
+      "norm_label": "feature specification: cache do token administrativo do auth0"
+    },
+    {
+      "label": "User Scenarios & Testing *(mandatory)*",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_spec_user_scenarios_testing_mandatory",
+      "community": 53,
+      "norm_label": "user scenarios & testing *(mandatory)*"
+    },
+    {
+      "label": "User Story 1 - Reaproveitar a credencial administrativa v\u00e1lida (Priority: P1)",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_spec_user_story_1_reaproveitar_a_credencial_administrativa_v\u00e1lida_priority_p1",
+      "community": 53,
+      "norm_label": "user story 1 - reaproveitar a credencial administrativa valida (priority: p1)"
+    },
+    {
+      "label": "User Story 2 - Pedidos simult\u00e2neos geram uma s\u00f3 emiss\u00e3o (Priority: P2)",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L29",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_spec_user_story_2_pedidos_simult\u00e2neos_geram_uma_s\u00f3_emiss\u00e3o_priority_p2",
+      "community": 53,
+      "norm_label": "user story 2 - pedidos simultaneos geram uma so emissao (priority: p2)"
+    },
+    {
+      "label": "User Story 3 - Falhas e respostas incompletas n\u00e3o ficam guardadas (Priority: P3)",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L44",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_spec_user_story_3_falhas_e_respostas_incompletas_n\u00e3o_ficam_guardadas_priority_p3",
+      "community": 53,
+      "norm_label": "user story 3 - falhas e respostas incompletas nao ficam guardadas (priority: p3)"
+    },
+    {
+      "label": "Edge Cases",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L60",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_spec_edge_cases",
+      "community": 53,
+      "norm_label": "edge cases"
+    },
+    {
+      "label": "Requirements *(mandatory)*",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L69",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_spec_requirements_mandatory",
+      "community": 53,
+      "norm_label": "requirements *(mandatory)*"
+    },
+    {
+      "label": "Functional Requirements",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L71",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_spec_functional_requirements",
+      "community": 53,
+      "norm_label": "functional requirements"
+    },
+    {
+      "label": "Key Entities",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L84",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_spec_key_entities",
+      "community": 53,
+      "norm_label": "key entities"
+    },
+    {
+      "label": "Success Criteria *(mandatory)*",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L89",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_spec_success_criteria_mandatory",
+      "community": 53,
+      "norm_label": "success criteria *(mandatory)*"
+    },
+    {
+      "label": "Measurable Outcomes",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L91",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_spec_measurable_outcomes",
+      "community": 53,
+      "norm_label": "measurable outcomes"
+    },
+    {
+      "label": "Assumptions",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L99",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_spec_assumptions",
+      "community": 53,
+      "norm_label": "assumptions"
+    },
+    {
+      "label": "Out of Scope",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L108",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_spec_out_of_scope",
+      "community": 53,
+      "norm_label": "out of scope"
+    },
+    {
+      "label": "tasks.md",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_tasks",
+      "community": 188,
+      "norm_label": "tasks.md"
+    },
+    {
+      "label": "Tasks: 015-auth0-mgmt-token-cache (v0.6.2, PATCH)",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
+      "community": 54,
+      "norm_label": "tasks: 015-auth0-mgmt-token-cache (v0.6.2, patch)"
+    },
+    {
+      "label": "Regras para todas as tarefas",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_tasks_regras_para_todas_as_tarefas",
+      "community": 54,
+      "norm_label": "regras para todas as tarefas"
+    },
+    {
+      "label": "0. Branch",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_tasks_0_branch",
+      "community": 54,
+      "norm_label": "0. branch"
+    },
+    {
+      "label": "Phase 1: Setup",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_tasks_phase_1_setup",
+      "community": 54,
+      "norm_label": "phase 1: setup"
+    },
+    {
+      "label": "Phase 2: US1 - Reaproveitar a credencial v\u00e1lida (P1) \ud83c\udfaf MVP",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L37",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_tasks_phase_2_us1_reaproveitar_a_credencial_v\u00e1lida_p1_mvp",
+      "community": 54,
+      "norm_label": "phase 2: us1 - reaproveitar a credencial valida (p1) \ud83c\udfaf mvp"
+    },
+    {
+      "label": "Phase 3: US2 - Pedidos simult\u00e2neos (P2)",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L62",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_tasks_phase_3_us2_pedidos_simult\u00e2neos_p2",
+      "community": 54,
+      "norm_label": "phase 3: us2 - pedidos simultaneos (p2)"
+    },
+    {
+      "label": "Phase 4: US3 - Falhas e respostas incompletas (P3)",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L73",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_tasks_phase_4_us3_falhas_e_respostas_incompletas_p3",
+      "community": 54,
+      "norm_label": "phase 4: us3 - falhas e respostas incompletas (p3)"
+    },
+    {
+      "label": "Commit do grupo de implementa\u00e7\u00e3o (US1 a US3)",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L88",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_tasks_commit_do_grupo_de_implementa\u00e7\u00e3o_us1_a_us3",
+      "community": 54,
+      "norm_label": "commit do grupo de implementacao (us1 a us3)"
+    },
+    {
+      "label": "Phase 5: Polish, pr\u00e9-PR e release",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L94",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_tasks_phase_5_polish_pr\u00e9_pr_e_release",
+      "community": 54,
+      "norm_label": "phase 5: polish, pre-pr e release"
+    },
+    {
+      "label": "Phase 6: Commit final e PR",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L114",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_tasks_phase_6_commit_final_e_pr",
+      "community": 54,
+      "norm_label": "phase 6: commit final e pr"
+    },
+    {
+      "label": "Dependencies & Execution Order",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L124",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_tasks_dependencies_execution_order",
+      "community": 54,
+      "norm_label": "dependencies & execution order"
+    },
+    {
+      "label": "Parallel Opportunities",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L132",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_tasks_parallel_opportunities",
+      "community": 54,
+      "norm_label": "parallel opportunities"
+    },
+    {
+      "label": "Implementation Strategy",
+      "file_type": "document",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L136",
+      "_origin": "ast",
+      "id": "specs_015_auth0_mgmt_token_cache_tasks_implementation_strategy",
+      "community": 54,
       "norm_label": "implementation strategy"
     }
   ],
@@ -48004,10 +48814,32 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/tests/management-token-failures.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_server_tests_management_token_failures_test",
+      "target": "packages_server_src_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/tests/management-token-fixtures.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_server_tests_management_token_fixtures",
+      "target": "packages_server_src_index",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L10",
+      "source_location": "L13",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway",
       "target": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway",
@@ -48065,7 +48897,7 @@
       "source_location": "L7",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway",
-      "target": "packages_server_src_infrastructure_auth0_post_auth0_json",
+      "target": "packages_server_src_infrastructure_auth0_fetch_management_user",
       "confidence_score": 1.0
     },
     {
@@ -48076,7 +48908,7 @@
       "source_location": "L7",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway",
-      "target": "packages_server_src_infrastructure_auth0_post_auth0_json_postauth0json",
+      "target": "packages_server_src_infrastructure_auth0_fetch_management_user_fetchmanagementuser",
       "confidence_score": 1.0
     },
     {
@@ -48087,7 +48919,7 @@
       "source_location": "L8",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway",
-      "target": "packages_server_src_infrastructure_auth0_resolve_auth0_base_url",
+      "target": "packages_server_src_infrastructure_auth0_management_token_cache",
       "confidence_score": 1.0
     },
     {
@@ -48096,6 +48928,72 @@
       "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
       "source_location": "L8",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_auth0_gateway",
+      "target": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_auth0_gateway",
+      "target": "packages_server_src_infrastructure_auth0_post_auth0_json",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_auth0_gateway",
+      "target": "packages_server_src_infrastructure_auth0_post_auth0_json_postauth0json",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_auth0_gateway",
+      "target": "packages_server_src_infrastructure_auth0_request_management_token",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_auth0_gateway",
+      "target": "packages_server_src_infrastructure_auth0_request_management_token_requestmanagementtoken",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_auth0_gateway",
+      "target": "packages_server_src_infrastructure_auth0_resolve_auth0_base_url",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
+      "source_location": "L11",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway",
       "target": "packages_server_src_infrastructure_auth0_resolve_auth0_base_url_resolveauth0baseurl",
@@ -48127,7 +49025,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L42",
+      "source_location": "L46",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway",
       "target": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_buildauthorizeurl",
@@ -48137,7 +49035,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L50",
+      "source_location": "L54",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway",
       "target": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_buildlogouturl",
@@ -48147,7 +49045,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L13",
+      "source_location": "L17",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway",
       "target": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_constructor",
@@ -48157,7 +49055,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L65",
+      "source_location": "L60",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway",
       "target": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_createmanagementuser",
@@ -48167,7 +49065,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L70",
+      "source_location": "L65",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway",
       "target": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_createpasswordchangeticket",
@@ -48177,7 +49075,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L36",
+      "source_location": "L40",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway",
       "target": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_exchangeauthorizationcode",
@@ -48187,7 +49085,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L82",
+      "source_location": "L77",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway",
       "target": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_getuseremailverified",
@@ -48197,7 +49095,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L100",
+      "source_location": "L93",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway",
       "target": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_getusermetadata",
@@ -48207,7 +49105,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L29",
+      "source_location": "L33",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway",
       "target": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_loginwithpassword",
@@ -48217,7 +49115,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L25",
+      "source_location": "L29",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway",
       "target": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_oauthcreds",
@@ -48227,7 +49125,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L54",
+      "source_location": "L58",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway",
       "target": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_obtainmanagementtoken",
@@ -48237,7 +49135,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L75",
+      "source_location": "L70",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway",
       "target": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_signupdatabaseuser",
@@ -48247,7 +49145,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L17",
+      "source_location": "L21",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway",
       "target": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_verifyjwt",
@@ -48265,12 +49163,34 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/tests/management-token-failures.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_server_tests_management_token_failures_test",
+      "target": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/tests/management-token-fixtures.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_server_tests_management_token_fixtures",
+      "target": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L14",
+      "source_location": "L18",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_constructor",
       "target": "packages_server_src_infrastructure_auth0_resolve_auth0_base_url_resolveauth0baseurl"
@@ -48280,7 +49200,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L13",
+      "source_location": "L17",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_constructor",
       "target": "packages_server_src_infrastructure_config_auth0_gateway_config_auth0gatewayconfig",
@@ -48291,7 +49211,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L38",
+      "source_location": "L42",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_exchangeauthorizationcode",
       "target": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_oauthcreds",
@@ -48302,7 +49222,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L32",
+      "source_location": "L36",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_loginwithpassword",
       "target": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_oauthcreds",
@@ -48314,7 +49234,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L30",
+      "source_location": "L34",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_loginwithpassword",
       "target": "packages_server_src_infrastructure_auth0_exchange_auth0_token_exchangeauth0token"
@@ -48325,7 +49245,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L37",
+      "source_location": "L41",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_exchangeauthorizationcode",
       "target": "packages_server_src_infrastructure_auth0_exchange_auth0_token_exchangeauth0token"
@@ -48335,7 +49255,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L92",
+      "source_location": "L87",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_getuseremailverified",
       "target": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_obtainmanagementtoken",
@@ -48346,7 +49266,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L101",
+      "source_location": "L94",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_getusermetadata",
       "target": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_obtainmanagementtoken",
@@ -48358,7 +49278,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "packages/server/src/infrastructure/auth0/auth0.gateway.ts",
-      "source_location": "L66",
+      "source_location": "L61",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_createmanagementuser",
       "target": "packages_server_src_infrastructure_auth0_build_management_user_body_buildmanagementuserbody"
@@ -48386,11 +49306,189 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/fetch-management-user.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_fetch_management_user",
+      "target": "packages_server_src_infrastructure_auth0_fetch_management_user_fetchmanagementuser",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/management-token-cache.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_management_token_cache",
+      "target": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/management-token-cache.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_management_token_cache",
+      "target": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokenresult",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/management-token-cache.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_management_token_cache",
+      "target": "packages_server_src_infrastructure_auth0_request_management_token",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/management-token-cache.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_management_token_cache",
+      "target": "packages_server_src_infrastructure_auth0_request_management_token_issuedmanagementtoken",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/management-token-cache.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache",
+      "target": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache_constructor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/management-token-cache.ts",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache",
+      "target": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache_get",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/management-token-cache.ts",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache",
+      "target": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache_refresh",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/management-token-cache.ts",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache",
+      "target": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache_store",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/management-token-cache.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache_constructor",
+      "target": "packages_server_src_infrastructure_auth0_request_management_token_issuedmanagementtoken",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/management-token-cache.ts",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache_get",
+      "target": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache_refresh",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/management-token-cache.ts",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache_refresh",
+      "target": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache_store",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "indirect_call",
+      "context": "collection",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "playground/e2e/table-and-avatar.spec.ts",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "playground_e2e_table_and_avatar_spec_record",
+      "target": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache_store"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "packages/server/src/infrastructure/auth0/post-auth0-json.ts",
       "source_location": "L1",
       "weight": 1.0,
       "source": "packages_server_src_infrastructure_auth0_post_auth0_json",
       "target": "packages_server_src_infrastructure_auth0_post_auth0_json_postauth0json",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/request-management-token.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_request_management_token",
+      "target": "packages_server_src_infrastructure_auth0_request_management_token_issuedmanagementtoken",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/request-management-token.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_request_management_token",
+      "target": "packages_server_src_infrastructure_auth0_request_management_token_requestmanagementtoken",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/request-management-token.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_request_management_token",
+      "target": "packages_server_src_infrastructure_config_auth0_gateway_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/src/infrastructure/auth0/request-management-token.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "packages_server_src_infrastructure_auth0_request_management_token",
+      "target": "packages_server_src_infrastructure_config_auth0_gateway_config_auth0gatewayconfig",
       "confidence_score": 1.0
     },
     {
@@ -48588,6 +49686,145 @@
       "weight": 1.0,
       "source": "packages_server_tests_auth0_and_security_test",
       "target": "packages_server_src_infrastructure_security_node_hash_service_nodehashservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/tests/management-token-cache.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_server_tests_management_token_cache_test",
+      "target": "packages_server_tests_management_token_fixtures",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/tests/management-token-cache.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_server_tests_management_token_cache_test",
+      "target": "packages_server_tests_management_token_fixtures_issued",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/tests/management-token-cache.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_server_tests_management_token_cache_test",
+      "target": "packages_server_tests_management_token_fixtures_ok",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/tests/management-token-cache.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_server_tests_management_token_cache_test",
+      "target": "packages_server_tests_management_token_fixtures_setup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/tests/management-token-failures.test.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "packages_server_tests_management_token_failures_test",
+      "target": "packages_server_tests_management_token_fixtures",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/tests/management-token-failures.test.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "packages_server_tests_management_token_failures_test",
+      "target": "packages_server_tests_management_token_fixtures_issued",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/tests/management-token-failures.test.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "packages_server_tests_management_token_failures_test",
+      "target": "packages_server_tests_management_token_fixtures_ok",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/tests/management-token-failures.test.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "packages_server_tests_management_token_failures_test",
+      "target": "packages_server_tests_management_token_fixtures_setup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/tests/management-token-fixtures.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "packages_server_tests_management_token_fixtures",
+      "target": "packages_server_tests_management_token_fixtures_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/tests/management-token-fixtures.ts",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "packages_server_tests_management_token_fixtures",
+      "target": "packages_server_tests_management_token_fixtures_issued",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/tests/management-token-fixtures.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "packages_server_tests_management_token_fixtures",
+      "target": "packages_server_tests_management_token_fixtures_ok",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/tests/management-token-fixtures.ts",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "packages_server_tests_management_token_fixtures",
+      "target": "packages_server_tests_management_token_fixtures_setup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/server/tests/management-token-fixtures.ts",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "packages_server_tests_management_token_fixtures_issued",
+      "target": "packages_server_tests_management_token_fixtures_ok",
       "confidence_score": 1.0
     },
     {
@@ -54918,7 +56155,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L96",
+      "source_location": "L106",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_comandos",
@@ -54938,7 +56175,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L112",
+      "source_location": "L122",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_proxy_de_borda_local_simula\u00e7\u00e3o_cloudflare",
@@ -54948,7 +56185,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L13",
+      "source_location": "L22",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
@@ -54958,7 +56195,17 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L91",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "readme_pacotes_v0_7_0",
+      "target": "readme_reaproveitamento_do_management_token_auth0gateway",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L100",
       "weight": 1.0,
       "source": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
       "target": "readme_genova_app_header",
@@ -54968,7 +56215,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L61",
+      "source_location": "L70",
       "weight": 1.0,
       "source": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
       "target": "readme_genova_avatar",
@@ -54978,7 +56225,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L51",
+      "source_location": "L60",
       "weight": 1.0,
       "source": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
       "target": "readme_genova_pagination",
@@ -54988,7 +56235,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L22",
+      "source_location": "L31",
       "weight": 1.0,
       "source": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
       "target": "readme_genova_table",
@@ -60393,8 +61640,628 @@
       "source": "specs_014_table_avatar_evolution_tasks_phase_6_us4_tela_estreita_tamanhos_e_menu_superior_p4",
       "target": "specs_014_table_avatar_evolution_tasks_testes_primeiro_233",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/checklists/requirements.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_checklists_requirements",
+      "target": "specs_015_auth0_mgmt_token_cache_checklists_requirements_specification_quality_checklist_cache_do_token_administrativo_do_auth0",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/checklists/requirements.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_checklists_requirements",
+      "target": "specs_015_auth0_mgmt_token_cache_spec",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/checklists/requirements.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_checklists_requirements_specification_quality_checklist_cache_do_token_administrativo_do_auth0",
+      "target": "specs_015_auth0_mgmt_token_cache_checklists_requirements_content_quality",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/checklists/requirements.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_checklists_requirements_specification_quality_checklist_cache_do_token_administrativo_do_auth0",
+      "target": "specs_015_auth0_mgmt_token_cache_checklists_requirements_feature_readiness",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/checklists/requirements.md",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_checklists_requirements_specification_quality_checklist_cache_do_token_administrativo_do_auth0",
+      "target": "specs_015_auth0_mgmt_token_cache_checklists_requirements_notes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/checklists/requirements.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_checklists_requirements_specification_quality_checklist_cache_do_token_administrativo_do_auth0",
+      "target": "specs_015_auth0_mgmt_token_cache_checklists_requirements_requirement_completeness",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/contracts/management-token-contract.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_contracts_management_token_contract",
+      "target": "specs_015_auth0_mgmt_token_cache_contracts_management_token_contract_contrato_iauth0gateway_obtainmanagementtoken",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_tasks",
+      "target": "specs_015_auth0_mgmt_token_cache_contracts_management_token_contract",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/data-model.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_data_model",
+      "target": "specs_015_auth0_mgmt_token_cache_data_model_data_model_015_auth0_mgmt_token_cache",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_tasks",
+      "target": "specs_015_auth0_mgmt_token_cache_data_model",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/data-model.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_data_model_data_model_015_auth0_mgmt_token_cache",
+      "target": "specs_015_auth0_mgmt_token_cache_data_model_estado_do_managementtokencache",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/data-model.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_data_model_data_model_015_auth0_mgmt_token_cache",
+      "target": "specs_015_auth0_mgmt_token_cache_data_model_resultado_da_emiss\u00e3o_interno",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/data-model.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_data_model_data_model_015_auth0_mgmt_token_cache",
+      "target": "specs_015_auth0_mgmt_token_cache_data_model_transi\u00e7\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_plan",
+      "target": "specs_015_auth0_mgmt_token_cache_plan_implementation_plan_cache_do_token_administrativo_do_auth0",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_plan",
+      "target": "specs_015_auth0_mgmt_token_cache_research",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_plan",
+      "target": "specs_015_auth0_mgmt_token_cache_spec",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_tasks",
+      "target": "specs_015_auth0_mgmt_token_cache_plan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_plan_implementation_plan_cache_do_token_administrativo_do_auth0",
+      "target": "specs_015_auth0_mgmt_token_cache_plan_complexity_tracking",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_plan_implementation_plan_cache_do_token_administrativo_do_auth0",
+      "target": "specs_015_auth0_mgmt_token_cache_plan_constitution_check",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_plan_implementation_plan_cache_do_token_administrativo_do_auth0",
+      "target": "specs_015_auth0_mgmt_token_cache_plan_project_structure",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_plan_implementation_plan_cache_do_token_administrativo_do_auth0",
+      "target": "specs_015_auth0_mgmt_token_cache_plan_summary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_plan_implementation_plan_cache_do_token_administrativo_do_auth0",
+      "target": "specs_015_auth0_mgmt_token_cache_plan_technical_context",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L81",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_plan_implementation_plan_cache_do_token_administrativo_do_auth0",
+      "target": "specs_015_auth0_mgmt_token_cache_plan_versionamento_e_entrega",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_plan_project_structure",
+      "target": "specs_015_auth0_mgmt_token_cache_plan_documentation_this_feature",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_plan_project_structure",
+      "target": "specs_015_auth0_mgmt_token_cache_plan_source_code_repository_root",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/quickstart.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_quickstart",
+      "target": "specs_015_auth0_mgmt_token_cache_quickstart_quickstart_valida\u00e7\u00e3o_da_015",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_tasks",
+      "target": "specs_015_auth0_mgmt_token_cache_quickstart",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/research.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_research",
+      "target": "specs_015_auth0_mgmt_token_cache_research_research_015_auth0_mgmt_token_cache",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_tasks",
+      "target": "specs_015_auth0_mgmt_token_cache_research",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/research.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_research_research_015_auth0_mgmt_token_cache",
+      "target": "specs_015_auth0_mgmt_token_cache_research_c\u00e1lculo_da_validade",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/research.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_research_research_015_auth0_mgmt_token_cache",
+      "target": "specs_015_auth0_mgmt_token_cache_research_onde_guardar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/research.md",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_research_research_015_auth0_mgmt_token_cache",
+      "target": "specs_015_auth0_mgmt_token_cache_research_resposta_de_sucesso_fora_do_esperado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/research.md",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_research_research_015_auth0_mgmt_token_cache",
+      "target": "specs_015_auth0_mgmt_token_cache_research_revoga\u00e7\u00e3o_e_mudan\u00e7a_de_scopes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/research.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_research_research_015_auth0_mgmt_token_cache",
+      "target": "specs_015_auth0_mgmt_token_cache_research_separa\u00e7\u00e3o_em_m\u00f3dulos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/research.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_research_research_015_auth0_mgmt_token_cache",
+      "target": "specs_015_auth0_mgmt_token_cache_research_single_flight",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_spec",
+      "target": "specs_015_auth0_mgmt_token_cache_spec_feature_specification_cache_do_token_administrativo_do_auth0",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_tasks",
+      "target": "specs_015_auth0_mgmt_token_cache_spec",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_spec_feature_specification_cache_do_token_administrativo_do_auth0",
+      "target": "specs_015_auth0_mgmt_token_cache_spec_assumptions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L108",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_spec_feature_specification_cache_do_token_administrativo_do_auth0",
+      "target": "specs_015_auth0_mgmt_token_cache_spec_out_of_scope",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L69",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_spec_feature_specification_cache_do_token_administrativo_do_auth0",
+      "target": "specs_015_auth0_mgmt_token_cache_spec_requirements_mandatory",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_spec_feature_specification_cache_do_token_administrativo_do_auth0",
+      "target": "specs_015_auth0_mgmt_token_cache_spec_success_criteria_mandatory",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_spec_feature_specification_cache_do_token_administrativo_do_auth0",
+      "target": "specs_015_auth0_mgmt_token_cache_spec_user_scenarios_testing_mandatory",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_spec_user_scenarios_testing_mandatory",
+      "target": "specs_015_auth0_mgmt_token_cache_spec_edge_cases",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_spec_user_scenarios_testing_mandatory",
+      "target": "specs_015_auth0_mgmt_token_cache_spec_user_story_1_reaproveitar_a_credencial_administrativa_v\u00e1lida_priority_p1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_spec_user_scenarios_testing_mandatory",
+      "target": "specs_015_auth0_mgmt_token_cache_spec_user_story_2_pedidos_simult\u00e2neos_geram_uma_s\u00f3_emiss\u00e3o_priority_p2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_spec_user_scenarios_testing_mandatory",
+      "target": "specs_015_auth0_mgmt_token_cache_spec_user_story_3_falhas_e_respostas_incompletas_n\u00e3o_ficam_guardadas_priority_p3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L71",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_spec_requirements_mandatory",
+      "target": "specs_015_auth0_mgmt_token_cache_spec_functional_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_spec_requirements_mandatory",
+      "target": "specs_015_auth0_mgmt_token_cache_spec_key_entities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_spec_success_criteria_mandatory",
+      "target": "specs_015_auth0_mgmt_token_cache_spec_measurable_outcomes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_tasks",
+      "target": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
+      "target": "specs_015_auth0_mgmt_token_cache_tasks_0_branch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L124",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
+      "target": "specs_015_auth0_mgmt_token_cache_tasks_dependencies_execution_order",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L136",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
+      "target": "specs_015_auth0_mgmt_token_cache_tasks_implementation_strategy",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L132",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
+      "target": "specs_015_auth0_mgmt_token_cache_tasks_parallel_opportunities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
+      "target": "specs_015_auth0_mgmt_token_cache_tasks_phase_1_setup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
+      "target": "specs_015_auth0_mgmt_token_cache_tasks_phase_2_us1_reaproveitar_a_credencial_v\u00e1lida_p1_mvp",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
+      "target": "specs_015_auth0_mgmt_token_cache_tasks_phase_3_us2_pedidos_simult\u00e2neos_p2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L73",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
+      "target": "specs_015_auth0_mgmt_token_cache_tasks_phase_4_us3_falhas_e_respostas_incompletas_p3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L94",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
+      "target": "specs_015_auth0_mgmt_token_cache_tasks_phase_5_polish_pr\u00e9_pr_e_release",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L114",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
+      "target": "specs_015_auth0_mgmt_token_cache_tasks_phase_6_commit_final_e_pr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
+      "target": "specs_015_auth0_mgmt_token_cache_tasks_regras_para_todas_as_tarefas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_phase_4_us3_falhas_e_respostas_incompletas_p3",
+      "target": "specs_015_auth0_mgmt_token_cache_tasks_commit_do_grupo_de_implementa\u00e7\u00e3o_us1_a_us3",
+      "confidence_score": 1.0
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "516e22bc2ef736f48c73972a1e8a7b2cd3d613f4"
+  "built_at_commit": "eef9818235b6b0575c30ca2a41c8574ae77e2346"
 }

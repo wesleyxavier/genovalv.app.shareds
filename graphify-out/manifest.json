@@ -60,12 +60,12 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1796060601.120242,
+    "mtime": 1796060741.6972675,
     "ast_hash": "40f33d8253ff48cc9b1d1d2f591306cc",
     "semantic_hash": ""
   },
   "packages/core/package.json": {
-    "mtime": 1796060601.1212423,
+    "mtime": 1796060741.7067733,
     "ast_hash": "a56c0a7be9521936b635cb1732f47159",
     "semantic_hash": ""
   },
@@ -105,7 +105,7 @@
     "semantic_hash": ""
   },
   "packages/elements/package.json": {
-    "mtime": 1796060601.1222436,
+    "mtime": 1796060741.7067733,
     "ast_hash": "4104f2e395f36e7cdb18a850f246dbd1",
     "semantic_hash": ""
   },
@@ -190,7 +190,7 @@
     "semantic_hash": ""
   },
   "packages/tokens/package.json": {
-    "mtime": 1796060601.1212423,
+    "mtime": 1796060741.7077763,
     "ast_hash": "04a05e2f32f7733a5cc94a813098c9b1",
     "semantic_hash": ""
   },
@@ -200,7 +200,7 @@
     "semantic_hash": ""
   },
   "playground/package.json": {
-    "mtime": 1796060601.1222436,
+    "mtime": 1796060741.70577,
     "ast_hash": "4fd7bc729df5b9b118c7fdccf6dc2b61",
     "semantic_hash": ""
   },
@@ -305,8 +305,8 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1796060590.8285737,
-    "ast_hash": "e7eb4893ca7f3a39b429808610b6e4e0",
+    "mtime": 1796060741.6952672,
+    "ast_hash": "0d83ec54d866be0455dc40622a4e8f74",
     "semantic_hash": ""
   },
   "docker-compose.yml": {
@@ -535,7 +535,7 @@
     "semantic_hash": ""
   },
   "packages/server/package.json": {
-    "mtime": 1796060601.1222436,
+    "mtime": 1796060741.7077763,
     "ast_hash": "11e9ecea32ebece39d5e79d3ed1a365a",
     "semantic_hash": ""
   },
@@ -575,8 +575,8 @@
     "semantic_hash": ""
   },
   "packages/server/src/infrastructure/auth0/auth0.gateway.ts": {
-    "mtime": 1795893132.6881454,
-    "ast_hash": "9458e84444c3d916d41e2c164afbcff0",
+    "mtime": 1796060728.2358725,
+    "ast_hash": "e1bc9cbdd068639cb311193325bce797",
     "semantic_hash": ""
   },
   "packages/server/src/infrastructure/auth0/exchange-auth0-token.ts": {
@@ -2597,6 +2597,76 @@
   "playground/e2e/fixtures/rotated-exif6.jpg": {
     "mtime": 1796060395.8354697,
     "ast_hash": "90bbee76728349d636977d09f73ab43a",
+    "semantic_hash": ""
+  },
+  "packages/server/src/infrastructure/auth0/fetch-management-user.ts": {
+    "mtime": 1796060728.2363856,
+    "ast_hash": "dd8fb367903df21ba452c076060ea9a7",
+    "semantic_hash": ""
+  },
+  "packages/server/src/infrastructure/auth0/management-token-cache.ts": {
+    "mtime": 1796060728.2369125,
+    "ast_hash": "5bb0d528998ef66b5bfc8037ee875b00",
+    "semantic_hash": ""
+  },
+  "packages/server/src/infrastructure/auth0/request-management-token.ts": {
+    "mtime": 1796060728.2379496,
+    "ast_hash": "7bbeb98d9808543e4455f285cf379a63",
+    "semantic_hash": ""
+  },
+  "packages/server/tests/management-token-cache.test.ts": {
+    "mtime": 1796060728.2389934,
+    "ast_hash": "0812ae8228ab125b742d047f77e90e3a",
+    "semantic_hash": ""
+  },
+  "packages/server/tests/management-token-failures.test.ts": {
+    "mtime": 1796060728.2389934,
+    "ast_hash": "8be354af42bb3e362493b7c809343ef0",
+    "semantic_hash": ""
+  },
+  "packages/server/tests/management-token-fixtures.ts": {
+    "mtime": 1796060728.2395177,
+    "ast_hash": "be5f3697484ba519339b1662441ca670",
+    "semantic_hash": ""
+  },
+  "specs/015-auth0-mgmt-token-cache/checklists/requirements.md": {
+    "mtime": 1796060728.242135,
+    "ast_hash": "71c8f8d277c7c2b1610c2a6aa41c568b",
+    "semantic_hash": ""
+  },
+  "specs/015-auth0-mgmt-token-cache/contracts/management-token-contract.md": {
+    "mtime": 1796060728.2426634,
+    "ast_hash": "69c69a184fce8f60f5bb2867384555b9",
+    "semantic_hash": ""
+  },
+  "specs/015-auth0-mgmt-token-cache/data-model.md": {
+    "mtime": 1796060728.2432451,
+    "ast_hash": "aeac863bf20f6a988e7bc4c7dc1148f3",
+    "semantic_hash": ""
+  },
+  "specs/015-auth0-mgmt-token-cache/plan.md": {
+    "mtime": 1796060728.2437656,
+    "ast_hash": "ba59e5c1acfc66a3f31da8571320b9a5",
+    "semantic_hash": ""
+  },
+  "specs/015-auth0-mgmt-token-cache/quickstart.md": {
+    "mtime": 1796060728.2442932,
+    "ast_hash": "b041cdc39b57a4cc656cc4c492f8170e",
+    "semantic_hash": ""
+  },
+  "specs/015-auth0-mgmt-token-cache/research.md": {
+    "mtime": 1796060728.2448242,
+    "ast_hash": "4231ba62078556145ddc0300b096d5cf",
+    "semantic_hash": ""
+  },
+  "specs/015-auth0-mgmt-token-cache/spec.md": {
+    "mtime": 1796060728.2453501,
+    "ast_hash": "7cef38c5c1e4720cecdd057c8d230d0b",
+    "semantic_hash": ""
+  },
+  "specs/015-auth0-mgmt-token-cache/tasks.md": {
+    "mtime": 1796060728.2458668,
+    "ast_hash": "fb56112f2e5ac030b29b31249a58db7f",
     "semantic_hash": ""
   }
 }

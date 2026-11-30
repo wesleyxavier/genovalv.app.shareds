@@ -60,13 +60,13 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1795893132.5473871,
-    "ast_hash": "bb6d711a5f6217afc6fea383746efe40",
+    "mtime": 1796060601.120242,
+    "ast_hash": "40f33d8253ff48cc9b1d1d2f591306cc",
     "semantic_hash": ""
   },
   "packages/core/package.json": {
-    "mtime": 1795893132.548386,
-    "ast_hash": "383bd22f62128eb6edd96987fc20d7dc",
+    "mtime": 1796060601.1212423,
+    "ast_hash": "a56c0a7be9521936b635cb1732f47159",
     "semantic_hash": ""
   },
   "packages/core/src/index.ts": {
@@ -105,8 +105,8 @@
     "semantic_hash": ""
   },
   "packages/elements/package.json": {
-    "mtime": 1795894400.7293894,
-    "ast_hash": "2b6580a3c6a3b7746fc6c599cc8005f0",
+    "mtime": 1796060601.1222436,
+    "ast_hash": "4104f2e395f36e7cdb18a850f246dbd1",
     "semantic_hash": ""
   },
   "packages/elements/src/components/genova-action-button.ts": {
@@ -190,8 +190,8 @@
     "semantic_hash": ""
   },
   "packages/tokens/package.json": {
-    "mtime": 1795893132.699145,
-    "ast_hash": "a3ce6e91ee2a5c16559f9c888d7cf10a",
+    "mtime": 1796060601.1212423,
+    "ast_hash": "04a05e2f32f7733a5cc94a813098c9b1",
     "semantic_hash": ""
   },
   "playground/e2e/login-foundation.spec.ts": {
@@ -200,8 +200,8 @@
     "semantic_hash": ""
   },
   "playground/package.json": {
-    "mtime": 1795893132.7168586,
-    "ast_hash": "b7442d611943697e641ca476c7529307",
+    "mtime": 1796060601.1222436,
+    "ast_hash": "4fd7bc729df5b9b118c7fdccf6dc2b61",
     "semantic_hash": ""
   },
   "playwright.config.ts": {
@@ -305,8 +305,8 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1795893132.3699188,
-    "ast_hash": "1f7219f7e671e11c7d7af2a1831eae0c",
+    "mtime": 1796060590.8285737,
+    "ast_hash": "e7eb4893ca7f3a39b429808610b6e4e0",
     "semantic_hash": ""
   },
   "docker-compose.yml": {
@@ -535,8 +535,8 @@
     "semantic_hash": ""
   },
   "packages/server/package.json": {
-    "mtime": 1795893132.6805332,
-    "ast_hash": "e71818b42d9ff8599750bd34e9eb18d0",
+    "mtime": 1796060601.1222436,
+    "ast_hash": "11e9ecea32ebece39d5e79d3ed1a365a",
     "semantic_hash": ""
   },
   "packages/server/src/application/use-cases/auth/backchannel-logout.usecase.ts": {
@@ -2255,8 +2255,8 @@
     "semantic_hash": ""
   },
   "specs/014-table-avatar-evolution/research.md": {
-    "mtime": 1795895485.0165431,
-    "ast_hash": "08197e2a67de05c48e0cc505436c9a41",
+    "mtime": 1796060590.8973644,
+    "ast_hash": "c9900b3d2ba209e15712d55ae83c4c6f",
     "semantic_hash": ""
   },
   "specs/014-table-avatar-evolution/spec.md": {
@@ -2265,8 +2265,8 @@
     "semantic_hash": ""
   },
   "specs/014-table-avatar-evolution/tasks.md": {
-    "mtime": 1796060498.7969596,
-    "ast_hash": "361c7ac913a48112ab7983de3e650541",
+    "mtime": 1796060699.7294595,
+    "ast_hash": "e0b24d9bf52c8382e29e62c86352d257",
     "semantic_hash": ""
   },
   "specs/014-table-avatar-evolution/design/ref-foto-perfil-estados.webp": {

@@ -10,6 +10,15 @@ Camada compartilhada multi-framework para os frontends **Admin** (`AnalogJS`), *
 - **`@genovalv/elements`** (`packages/elements/`): Catálogo UI/UX Etapa 1 com Web Components em Lit 3 (SSR-safe) com validação nativa de formulário (`formAssociated` + `ElementInternals` em `<genova-button>`, `<genova-input>`, `<genova-select>`, `<genova-textarea>`), `<genova-input type="search" inputmode="cpf|cnpj|cep">` (máscara em tempo real, bloqueio de não-dígitos/negativos e botão lupa `genova-search`), botões com `min-height: 34.5px; width: 100%;` e componentes de navegação/feedback/dados/auth.
 - **`@genovalv/playground`** (`playground/`): **Storybook (`@storybook/web-components-vite`)** para catálogo interativo, documentação de stories de `@genovalv/elements` / `@genovalv/tokens` e alvo dos testes E2E com Playwright.
 
+### Reaproveitamento do Management token (`Auth0Gateway`)
+
+`obtainManagementToken()` guarda o token apenas em memória, por instância do gateway (spec `015-auth0-mgmt-token-cache`). Assinatura e configuração não mudaram.
+
+- Reaproveita o token com 5 minutos ou mais de validade (`expires_in`); abaixo disso, emite outro. Chamadas simultâneas compartilham a mesma requisição.
+- Recusas, falhas de rede e respostas sem `expires_in` válido não são guardadas.
+- Em serverless (ex.: Vercel), cada instância ativa emite o próprio token. Crie o gateway uma vez por processo para aproveitar o cache.
+- Mudança de scopes ou revogação no Auth0 só vale após a renovação do token ou o reinício/redeploy do app. Não há invalidação em `401`/`403`.
+
 ## Tabela, paginação e avatar (v0.7.0)
 
 Todos os componentes abaixo aceitam `locale` (`pt-BR` padrão, `en-US`, `es-ES`). Eventos usam
@@ -92,6 +101,7 @@ avatar.addEventListener('genova-photo-crop', async (event) => {
 
 O botão do usuário agora usa o avatar de 36 px, com anéis para mouse em cima e menu aberto. Novo
 atributo `user-avatar-src` (vazio mostra as iniciais, que ainda respeitam `user-initials`).
+
 
 ## Comandos
 
