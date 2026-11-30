@@ -1700,13 +1700,13 @@
     "semantic_hash": ""
   },
   "packages/elements/src/components/navigation/app-header/genova-app-header-right.ts": {
-    "mtime": 1795893132.6515143,
-    "ast_hash": "9ff5704bdf43b9c923c8e7d6268af4f7",
+    "mtime": 1796060340.9239736,
+    "ast_hash": "ca333d6b0ce5dea07d0c6caddcaeb3a2",
     "semantic_hash": ""
   },
   "packages/elements/src/components/navigation/app-header/genova-app-header-user.ts": {
-    "mtime": 1795893132.6525135,
-    "ast_hash": "8c075e7ecc59ffd7031e34fa7f549606",
+    "mtime": 1796060340.9249732,
+    "ast_hash": "903f565d9c708f63252cdfc8fb688213",
     "semantic_hash": ""
   },
   "packages/elements/src/components/navigation/app-header/genova-app-header.icons.ts": {
@@ -1715,18 +1715,18 @@
     "semantic_hash": ""
   },
   "packages/elements/src/components/navigation/app-header/genova-app-header.styles.ts": {
-    "mtime": 1795893132.6535146,
-    "ast_hash": "6e96488949c76439ce41605366c94844",
+    "mtime": 1796060468.3915792,
+    "ast_hash": "8428363ebba916555295239c72781295",
     "semantic_hash": ""
   },
   "packages/elements/src/components/navigation/app-header/genova-app-header.ts": {
-    "mtime": 1795893132.654514,
-    "ast_hash": "404bbaba24aff273df579255dce654c7",
+    "mtime": 1796060340.9239736,
+    "ast_hash": "ca30d9b503866d4cce54b0a5d886cdff",
     "semantic_hash": ""
   },
   "packages/elements/tests/app-header.test.ts": {
-    "mtime": 1795893132.6696155,
-    "ast_hash": "11908f40b55a7fb40e275aa63355d179",
+    "mtime": 1796060266.375565,
+    "ast_hash": "4a741685ab046fe8abe737281269111a",
     "semantic_hash": ""
   },
   "playground/e2e/app-header.spec.ts": {
@@ -2265,8 +2265,8 @@
     "semantic_hash": ""
   },
   "specs/014-table-avatar-evolution/tasks.md": {
-    "mtime": 1796060221.6778774,
-    "ast_hash": "20c62849050ff7f62fa9606d3eee792c",
+    "mtime": 1796060498.7969596,
+    "ast_hash": "361c7ac913a48112ab7983de3e650541",
     "semantic_hash": ""
   },
   "specs/014-table-avatar-evolution/design/ref-foto-perfil-estados.webp": {
@@ -2375,8 +2375,8 @@
     "semantic_hash": ""
   },
   "packages/elements/src/components/data/table/genova-table.ts": {
-    "mtime": 1796059406.5451586,
-    "ast_hash": "263d513a4f58bfccd1f403693f994443",
+    "mtime": 1796060361.1218598,
+    "ast_hash": "5c68a967abf27d5948bb1f1ec2d6d13a",
     "semantic_hash": ""
   },
   "packages/elements/tests/data-table.cells.test.ts": {
@@ -2505,8 +2505,8 @@
     "semantic_hash": ""
   },
   "packages/elements/tests/avatar.test.ts": {
-    "mtime": 1795895365.1616013,
-    "ast_hash": "fe4fb109e504a76113335e1811acbf76",
+    "mtime": 1796060266.375565,
+    "ast_hash": "0cb2a75e04197c3fc16f009c89b58429",
     "semantic_hash": ""
   },
   "playground/src/stories/flows/profile-photo.helpers.ts": {
@@ -2515,28 +2515,28 @@
     "semantic_hash": ""
   },
   "playground/src/stories/flows/profile-photo.stories.ts": {
-    "mtime": 1795895308.7298148,
-    "ast_hash": "d0c833bcec2504f147bf49a170272cb8",
+    "mtime": 1796060361.1218598,
+    "ast_hash": "b4fe0a197e4b425e6887fdbeb3556e30",
     "semantic_hash": ""
   },
   "packages/elements/src/components/data/table/genova-table.body.ts": {
-    "mtime": 1796059406.1227765,
-    "ast_hash": "78d06c9f16e72febf3d30f153c0dd4c4",
+    "mtime": 1796060340.9239736,
+    "ast_hash": "f7827adaed23c0c1b8decad5dd0e7ee1",
     "semantic_hash": ""
   },
   "packages/elements/src/components/data/table/genova-table.header.ts": {
-    "mtime": 1796059388.8676257,
-    "ast_hash": "381cffc99f28a5dfa1e8e81649bd5305",
+    "mtime": 1796060340.9229736,
+    "ast_hash": "611324fda37b0c59f955bf627f68c7cd",
     "semantic_hash": ""
   },
   "packages/elements/src/components/data/table/genova-table.row.ts": {
-    "mtime": 1796059389.0519843,
-    "ast_hash": "22a60a91fe0731853a479919cd4ec73e",
+    "mtime": 1796060340.9229736,
+    "ast_hash": "067f423363984cac2291d061c5790fe9",
     "semantic_hash": ""
   },
   "packages/elements/src/components/data/table/genova-table.selection.ts": {
-    "mtime": 1796059388.806615,
-    "ast_hash": "1243759563e4d7486d6b5161805fe3c5",
+    "mtime": 1796060340.9239736,
+    "ast_hash": "b8e9cc597c8d4ed06d567a3a9f86d0d2",
     "semantic_hash": ""
   },
   "packages/elements/src/components/data/table/genova-table.states.styles.ts": {
@@ -2545,8 +2545,8 @@
     "semantic_hash": ""
   },
   "packages/elements/src/components/data/table/genova-table.states.ts": {
-    "mtime": 1796059388.9266584,
-    "ast_hash": "6eaab8d0908325b3c80c231365d6395a",
+    "mtime": 1796060340.9229736,
+    "ast_hash": "bf5d56242b76f58cb061c3411a96af54",
     "semantic_hash": ""
   },
   "packages/elements/tests/data-table.states.test.ts": {
@@ -2557,6 +2557,46 @@
   "playground/src/stories/flows/company-list.sort.ts": {
     "mtime": 1796059429.138592,
     "ast_hash": "568367a51aafea04ac888768d354bde6",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/table/genova-table.mobile-bar.ts": {
+    "mtime": 1796060307.5820012,
+    "ast_hash": "aeb73a4e9f30babefd04ac15aee54c65",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/table/genova-table.mobile.styles.ts": {
+    "mtime": 1796060307.6627903,
+    "ast_hash": "7308a07624d5eb136e4ccc83ddbf785e",
+    "semantic_hash": ""
+  },
+  "packages/elements/tests/app-header.standalone.test.ts": {
+    "mtime": 1796060266.4446757,
+    "ast_hash": "df473c0142d7d9c046ad2103db63183e",
+    "semantic_hash": ""
+  },
+  "packages/elements/tests/data-table.mobile.test.ts": {
+    "mtime": 1796060265.459648,
+    "ast_hash": "2da71cff8c677602ee246493077be21a",
+    "semantic_hash": ""
+  },
+  "playground/e2e/table-and-avatar.spec.ts": {
+    "mtime": 1796060394.2101479,
+    "ast_hash": "68ba332ff1797556b7310adf450bf2a8",
+    "semantic_hash": ""
+  },
+  "playground/e2e/top-menu-avatar.spec.ts": {
+    "mtime": 1796060458.1147408,
+    "ast_hash": "b2649ec796c628989ad40273df205556",
+    "semantic_hash": ""
+  },
+  "playground/e2e/fixtures/corrupted.png": {
+    "mtime": 1796060395.8359807,
+    "ast_hash": "1eb800e3c54b2962fc2b92778f73db35",
+    "semantic_hash": ""
+  },
+  "playground/e2e/fixtures/rotated-exif6.jpg": {
+    "mtime": 1796060395.8354697,
+    "ast_hash": "90bbee76728349d636977d09f73ab43a",
     "semantic_hash": ""
   }
 }

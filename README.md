@@ -2,13 +2,96 @@
 
 Camada compartilhada multi-framework para os frontends **Admin** (`AnalogJS`), **ERP** (`Next.js`) e **FactoryFloor** (`Nuxt.js`), além do proxy de borda local (simulação Cloudflare).
 
-## Pacotes (`v0.6.1`)
+## Pacotes (`v0.7.0`)
 
 - **`@genovalv/core`** (`packages/core/`): TypeScript puro (SSR-safe, zero dependências de DOM/Node/framework) com `GENOVA_BRAND_NAME` (`'Genova Cloud'`), contratos puros de sessão/auth/repositórios base (`AppSetupContext`, `CreateManagementUserPayload`, `validateAppSetupMetadata`), normalização/validação (`email`, `password`, `mfaCode`, CPF/CNPJ/CEP e máscaras `formatCpf`, `formatCnpj`, `formatCep`, `isValidCep`), catálogo/resolução de módulos, `Money`, idempotência, `onExecutePostLogin` e i18n padrão (`pt-BR`, `en-US`, `es-ES`).
 - **`@genovalv/server`** (`packages/server/`): Pacote BFF/Node compartilhado **agnóstico de framework** (zero dependência de `h3`, Next ou Nuxt) com `Auth0Gateway` (suporte a `app_setup_id`, `app_setup_secret`, `environment` em `app_metadata` e `genova_admin` em `user_metadata`, além de `getUserMetadata`), `JoseSessionTokenGateway`, `NodeHashService`, cookies `HttpOnly`, `loadEnvFile` e casos de uso de autenticação (`ResolvePostLoginUseCase`, `PasswordLoginUseCase`, `OAuthCallbackUseCase`, `BackchannelLogoutUseCase`, com validação opcional `expectedAppSetup`).
 - **`@genovalv/tokens`** (`packages/tokens/`): Variáveis CSS (`tokens.css`), mapeamento `@theme` para Tailwind CSS v4 (`tailwind.css`), paleta Etapa 1 (`#FAF7F0`, `#715faf`, `#E7E2D8`), fonte **`Plus Jakarta Sans`** e logos SVG da marca (`logo/*`).
 - **`@genovalv/elements`** (`packages/elements/`): Catálogo UI/UX Etapa 1 com Web Components em Lit 3 (SSR-safe) com validação nativa de formulário (`formAssociated` + `ElementInternals` em `<genova-button>`, `<genova-input>`, `<genova-select>`, `<genova-textarea>`), `<genova-input type="search" inputmode="cpf|cnpj|cep">` (máscara em tempo real, bloqueio de não-dígitos/negativos e botão lupa `genova-search`), botões com `min-height: 34.5px; width: 100%;` e componentes de navegação/feedback/dados/auth.
 - **`@genovalv/playground`** (`playground/`): **Storybook (`@storybook/web-components-vite`)** para catálogo interativo, documentação de stories de `@genovalv/elements` / `@genovalv/tokens` e alvo dos testes E2E com Playwright.
+
+## Tabela, paginação e avatar (v0.7.0)
+
+Todos os componentes abaixo aceitam `locale` (`pt-BR` padrão, `en-US`, `es-ES`). Eventos usam
+`bubbles: true, composed: true`. Contrato completo em
+`specs/014-table-avatar-evolution/contracts/elements-contract.md`.
+
+> **Atenção, mudança visual:** as iniciais do `<genova-avatar>` passaram de fundo lilás claro para
+> **roxo sólido com texto branco**, inclusive nos usos atuais. Não exige mudança de código.
+
+### `<genova-table>`
+
+```ts
+const table = document.querySelector('genova-table')!;
+table.columns = [{ id: 'company', label: 'Empresa', sortable: true }, { id: 'status', label: 'Situação' }];
+table.rows = [{
+  id: 'a',
+  label: 'Lavanderia A', // nome acessível da caixa de seleção
+  cells: {
+    company: { type: 'stacked', primary: 'Lavanderia A', secondary: 'exemplo-a' },
+    status: { type: 'badge', label: 'Ativa', variant: 'success' },
+  },
+  actions: [{ id: 'edit', label: 'Editar', icon: 'edit' }],
+}];
+table.addEventListener('genova-row-action', (event) => console.log(event.detail)); // { rowId, actionId }
+```
+
+- **Células** (`TableCell`): `text` (com `muted`), `stacked`, `mono`, `badge`
+  (`success | error | warning | neutral`), `buttons` ou uma `string`. Nunca há HTML arbitrário.
+- **Propriedades:** `columns`, `rows`, `selectable`, `selectedIds`, `sort`,
+  `state` (`ready | loading | error`), `empty-message`, `error-message`. Em Angular, React e Vue,
+  passe `columns`, `rows`, `sort` e `selectedIds` como **propriedades**.
+- **Eventos:** `genova-row-action`, `genova-sort-change` (`{ columnId, direction }`),
+  `genova-selection-change` (`{ selectedIds }`, também quando linhas somem) e `genova-retry`.
+- A tabela **não reordena** as linhas: o app ordena e devolve `rows`.
+- `slot="footer"` recebe a paginação. Abaixo de 768 px, cada linha vira um cartão com rótulos.
+- O formato antigo (`string[]` / `string[][]`) continua aceito. Células além do número de colunas
+  são ignoradas; células ausentes aparecem vazias.
+
+### `<genova-pagination>`
+
+```html
+<genova-pagination slot="footer" variant="compact" page="1" page-size="10" total-items="6">
+</genova-pagination>
+```
+
+`variant="numbered"` (padrão) ou `compact` ("1–6 de 6", anterior e próxima). Evento inalterado:
+`genova-page-change` (`{ page }`).
+
+### `<genova-avatar>`
+
+```ts
+import type { PhotoCropResult } from '@genovalv/core';
+
+// <genova-avatar editable size="72" name="Admin Demo"></genova-avatar>
+avatar.addEventListener('genova-photo-crop', async (event) => {
+  const { blob, fileName } = (event as CustomEvent<PhotoCropResult<Blob>>).detail;
+  avatar.uploadState = 'uploading';
+  try {
+    avatar.src = await uploadDoSeuApp(blob, fileName, (percent) => { avatar.uploadProgress = percent; });
+    avatar.uploadState = 'success';
+  } catch {
+    avatar.uploadState = 'error'; // a foto anterior é mantida
+  }
+});
+```
+
+- **Sem `editable`** o avatar é só de exibição, como antes.
+- **Propriedades:** `name`, `src`, `size` (72, 36, 32, 24 ou outro; padrão 40), `initials`,
+  `editable`, `loading`, `upload-state` (`idle | uploading | success | error`), `upload-progress`,
+  `max-size-bytes` (padrão 5242880), `decorative`.
+- **Eventos:** `genova-photo-crop`, `genova-photo-reject`
+  (`invalid-type | file-too-large | multiple-files | unreadable`) e `genova-upload-settled`
+  (3 s após o sucesso, quando o estado volta a `idle`).
+- Aceita JPG, PNG e WebP. A saída é quadrada, com no máximo 512 × 512 px, sem ampliar; JPEG sai em
+  JPEG e os demais em PNG.
+- **O componente não envia nem armazena a imagem. A validação dele é só de conveniência: o app e o
+  backend precisam validar o arquivo recebido** (tipo real, tamanho e conteúdo).
+
+### `<genova-app-header>`
+
+O botão do usuário agora usa o avatar de 36 px, com anéis para mouse em cima e menu aberto. Novo
+atributo `user-avatar-src` (vazio mostra as iniciais, que ainda respeitam `user-initials`).
 
 ## Comandos
 
@@ -23,6 +106,8 @@ npm run test:e2e        # Testes E2E (Playwright desktop + mobile) sobre o playg
 npm run test:edge       # Testes da borda local (Docker + Playwright): API, browser, resiliência
 npm run test:edge:hmr   # HMR/WebSocket via borda
 ```
+
+> Os testes que montam `<genova-table>` usam `jsdom` 31, que exige Node `^22.22.2`, `^24.15.0` ou `>=26`.
 
 ## Proxy de borda local (simulação Cloudflare)
 

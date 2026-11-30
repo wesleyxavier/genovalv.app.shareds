@@ -103,3 +103,27 @@
 - **Decision**: `PhotoCropResult<TBlob extends PhotoBlob = PhotoBlob>`, com `PhotoBlob`
   estrutural (`size`, `type`). Apps no navegador usam `PhotoCropResult<Blob>`, e é o que o
   avatar emite em `genova-photo-crop`.
+
+## R14. Validação do quickstart (T046) e diferenças para as referências
+
+Os 10 cenários foram executados no Storybook em Chromium, por script e pelo E2E. Comparação
+visual por captura de tela, sem medição pixel a pixel. Diferenças observadas:
+
+| Item | Referência | Implementado |
+| --- | --- | --- |
+| Tipografia | maior | proporcionalmente menor (`tokens.css` define raiz de 13 px) |
+| Setas da paginação compacta | ícones | caracteres `<` e `>`, claros quando desabilitados |
+| Botão "Nova empresa" (story) | roxo sólido | cinza; o `genova-button` não foi alterado (fora do escopo) |
+| Mouse em cima, foco e arraste (story de estados) | desenhos fixos | só aparecem com interação |
+| Cabeçalho "Ações" sem linhas | sem desenho | some, pois depende de linhas com ações |
+| Modo cartão e barra de ordenação/seleção | sem desenho | definidos em R3 |
+
+- O arraste foi simulado com eventos do navegador; não foi arrastado um arquivo do sistema.
+- Orientação EXIF: validada com imagem sintética (`Orientation=6`) no E2E.
+- Toque em aparelho real e leitores de tela não foram testados.
+
+## R15. Botão do menu superior em pixels
+
+- **Achado**: com a raiz em 13 px, `2.25rem` deixava o botão menor que o avatar de 36 px e a foto
+  cobria os anéis.
+- **Decision**: botão com `36px`; coberto por `playground/e2e/top-menu-avatar.spec.ts`.

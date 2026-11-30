@@ -1256,7 +1256,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_logout_auth_usecase",
-      "community": 3,
+      "community": 222,
       "norm_label": "base-logout-auth.usecase.ts"
     },
     {
@@ -1266,7 +1266,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_logout_auth_usecase_baselogoutauthusecase",
-      "community": 3,
+      "community": 222,
       "norm_label": "baselogoutauthusecase"
     },
     {
@@ -1276,7 +1276,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_logout_auth_usecase_baselogoutauthusecase_constructor",
-      "community": 3,
+      "community": 222,
       "norm_label": ".constructor()"
     },
     {
@@ -1286,7 +1286,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_logout_auth_usecase_baselogoutauthusecase_logout",
-      "community": 3,
+      "community": 222,
       "norm_label": ".logout()"
     },
     {
@@ -1296,7 +1296,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_refresh_session_usecase",
-      "community": 3,
+      "community": 226,
       "norm_label": "base-refresh-session.usecase.ts"
     },
     {
@@ -1306,7 +1306,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_refresh_session_usecase_baserefreshsessionusecase",
-      "community": 3,
+      "community": 226,
       "norm_label": "baserefreshsessionusecase"
     },
     {
@@ -1316,7 +1316,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_refresh_session_usecase_baserefreshsessionusecase_constructor",
-      "community": 3,
+      "community": 226,
       "norm_label": ".constructor()"
     },
     {
@@ -1326,7 +1326,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_refresh_session_usecase_baserefreshsessionusecase_refreshfromcookie",
-      "community": 3,
+      "community": 226,
       "norm_label": ".refreshfromcookie()"
     },
     {
@@ -1376,7 +1376,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_base_module_catalog",
-      "community": 3,
+      "community": 220,
       "norm_label": "base-module-catalog.ts"
     },
     {
@@ -1386,7 +1386,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_base_module_catalog_basemodulecatalogentry",
-      "community": 3,
+      "community": 220,
       "norm_label": "basemodulecatalogentry"
     },
     {
@@ -1396,7 +1396,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_base_module_catalog_base_module_catalog",
-      "community": 3,
+      "community": 220,
       "norm_label": "base_module_catalog"
     },
     {
@@ -1406,7 +1406,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_brand_name",
-      "community": 35,
+      "community": 86,
       "norm_label": "brand-name.ts"
     },
     {
@@ -1416,7 +1416,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_default_base_profiles",
-      "community": 35,
+      "community": 219,
       "norm_label": "default-base-profiles.ts"
     },
     {
@@ -1426,7 +1426,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_default_base_profiles_default_base_profiles",
-      "community": 35,
+      "community": 219,
       "norm_label": "default_base_profiles"
     },
     {
@@ -1436,7 +1436,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_default_base_seed_config",
-      "community": 35,
+      "community": 219,
       "norm_label": "default-base-seed-config.ts"
     },
     {
@@ -1446,7 +1446,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_default_base_seed_config_default_base_seed_config",
-      "community": 35,
+      "community": 219,
       "norm_label": "default_base_seed_config"
     },
     {
@@ -1466,7 +1466,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_default_login_context",
-      "community": 35,
+      "community": 86,
       "norm_label": "default-login-context.ts"
     },
     {
@@ -1476,7 +1476,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_default_login_context_default_login_context",
-      "community": 35,
+      "community": 223,
       "norm_label": "default_login_context"
     },
     {
@@ -1486,7 +1486,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_login_translations_en",
-      "community": 35,
+      "community": 225,
       "norm_label": "login-translations.en.ts"
     },
     {
@@ -1496,7 +1496,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_login_translations_en_login_translations_en",
-      "community": 35,
+      "community": 225,
       "norm_label": "login_translations_en"
     },
     {
@@ -1506,7 +1506,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_login_translations_es",
-      "community": 35,
+      "community": 225,
       "norm_label": "login-translations.es.ts"
     },
     {
@@ -1516,7 +1516,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_login_translations_es_login_translations_es",
-      "community": 35,
+      "community": 225,
       "norm_label": "login_translations_es"
     },
     {
@@ -1526,7 +1526,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_login_translations_pt",
-      "community": 35,
+      "community": 225,
       "norm_label": "login-translations.pt.ts"
     },
     {
@@ -1536,7 +1536,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_login_translations_pt_login_translations_pt",
-      "community": 35,
+      "community": 225,
       "norm_label": "login_translations_pt"
     },
     {
@@ -1546,7 +1546,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_login_translations",
-      "community": 35,
+      "community": 225,
       "norm_label": "login-translations.ts"
     },
     {
@@ -1556,7 +1556,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_login_translations_login_translations",
-      "community": 35,
+      "community": 223,
       "norm_label": "login_translations"
     },
     {
@@ -1566,7 +1566,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_mfa_guidance_map",
-      "community": 35,
+      "community": 86,
       "norm_label": "mfa-guidance-map.ts"
     },
     {
@@ -1586,7 +1586,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_admin_profile_role_dto",
-      "community": 35,
+      "community": 219,
       "norm_label": "admin-profile-role.dto.ts"
     },
     {
@@ -1596,7 +1596,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_admin_profile_role_dto_adminprofilerole",
-      "community": 35,
+      "community": 219,
       "norm_label": "adminprofilerole"
     },
     {
@@ -1606,7 +1606,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_app_header_dto",
-      "community": 35,
+      "community": 233,
       "norm_label": "app-header.dto.ts"
     },
     {
@@ -1616,7 +1616,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_app_header_dto_appheadernavsubitem",
-      "community": 35,
+      "community": 233,
       "norm_label": "appheadernavsubitem"
     },
     {
@@ -1626,7 +1626,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_app_header_dto_appheadernavitem",
-      "community": 35,
+      "community": 233,
       "norm_label": "appheadernavitem"
     },
     {
@@ -1636,7 +1636,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_app_header_dto_appheadersearchconfig",
-      "community": 35,
+      "community": 233,
       "norm_label": "appheadersearchconfig"
     },
     {
@@ -1646,7 +1646,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_app_header_dto_appheaderusermenuicon",
-      "community": 35,
+      "community": 233,
       "norm_label": "appheaderusermenuicon"
     },
     {
@@ -1656,7 +1656,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_app_header_dto_appheaderusermenuitem",
-      "community": 35,
+      "community": 233,
       "norm_label": "appheaderusermenuitem"
     },
     {
@@ -1746,7 +1746,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_auth0_token_claims_dto",
-      "community": 86,
+      "community": 194,
       "norm_label": "auth0-token-claims.dto.ts"
     },
     {
@@ -1756,7 +1756,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_auth0_token_claims_dto_auth0tokenclaims",
-      "community": 86,
+      "community": 194,
       "norm_label": "auth0tokenclaims"
     },
     {
@@ -1786,7 +1786,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_base_seed_config_dto",
-      "community": 35,
+      "community": 219,
       "norm_label": "base-seed-config.dto.ts"
     },
     {
@@ -1796,7 +1796,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_base_seed_config_dto_baseseedconfig",
-      "community": 35,
+      "community": 219,
       "norm_label": "baseseedconfig"
     },
     {
@@ -1806,7 +1806,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_base_seed_profile_dto",
-      "community": 35,
+      "community": 219,
       "norm_label": "base-seed-profile.dto.ts"
     },
     {
@@ -1816,7 +1816,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_base_seed_profile_dto_baseseedprofile",
-      "community": 35,
+      "community": 219,
       "norm_label": "baseseedprofile"
     },
     {
@@ -1846,7 +1846,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_branch_type_dto",
-      "community": 86,
+      "community": 194,
       "norm_label": "branch-type.dto.ts"
     },
     {
@@ -1856,7 +1856,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_branch_type_dto_branchtype",
-      "community": 86,
+      "community": 194,
       "norm_label": "branchtype"
     },
     {
@@ -1866,7 +1866,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_client_profile_role_dto",
-      "community": 35,
+      "community": 219,
       "norm_label": "client-profile-role.dto.ts"
     },
     {
@@ -1876,7 +1876,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_client_profile_role_dto_clientprofilerole",
-      "community": 35,
+      "community": 219,
       "norm_label": "clientprofilerole"
     },
     {
@@ -2036,7 +2036,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_file_upload_dto",
-      "community": 159,
+      "community": 221,
       "norm_label": "file-upload.dto.ts"
     },
     {
@@ -2046,7 +2046,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_file_upload_dto_uploadedfileitem",
-      "community": 159,
+      "community": 221,
       "norm_label": "uploadedfileitem"
     },
     {
@@ -2056,7 +2056,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_file_upload_dto_fileuploadvalidationconfig",
-      "community": 159,
+      "community": 221,
       "norm_label": "fileuploadvalidationconfig"
     },
     {
@@ -2066,7 +2066,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_file_upload_dto_fileuploadvalidationinput",
-      "community": 159,
+      "community": 221,
       "norm_label": "fileuploadvalidationinput"
     },
     {
@@ -2076,7 +2076,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_file_upload_dto_fileuploadrejectionreason",
-      "community": 159,
+      "community": 221,
       "norm_label": "fileuploadrejectionreason"
     },
     {
@@ -2086,7 +2086,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_file_upload_dto_fileuploadvalidationresult",
-      "community": 159,
+      "community": 221,
       "norm_label": "fileuploadvalidationresult"
     },
     {
@@ -2116,7 +2116,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_fetch_dto",
-      "community": 35,
+      "community": 234,
       "norm_label": "http-fetch.dto.ts"
     },
     {
@@ -2136,7 +2136,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_request_init_dto",
-      "community": 35,
+      "community": 234,
       "norm_label": "http-request-init.dto.ts"
     },
     {
@@ -2146,7 +2146,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_request_init_dto_httprequestinit",
-      "community": 35,
+      "community": 234,
       "norm_label": "httprequestinit"
     },
     {
@@ -2156,7 +2156,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_response_like_dto",
-      "community": 35,
+      "community": 234,
       "norm_label": "http-response-like.dto.ts"
     },
     {
@@ -2166,7 +2166,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_response_like_dto_httpresponselike",
-      "community": 35,
+      "community": 234,
       "norm_label": "httpresponselike"
     },
     {
@@ -2176,7 +2176,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_response_like_dto_httpresponselike_json",
-      "community": 35,
+      "community": 234,
       "norm_label": ".json()"
     },
     {
@@ -2246,7 +2246,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_context_configuration_dto",
-      "community": 35,
+      "community": 86,
       "norm_label": "login-context-configuration.dto.ts"
     },
     {
@@ -2256,7 +2256,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_context_configuration_dto_logincontextconfiguration",
-      "community": 35,
+      "community": 86,
       "norm_label": "logincontextconfiguration"
     },
     {
@@ -2266,7 +2266,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_dictionary_dto",
-      "community": 35,
+      "community": 225,
       "norm_label": "login-dictionary.dto.ts"
     },
     {
@@ -2276,7 +2276,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_dictionary_dto_logindictionary",
-      "community": 35,
+      "community": 225,
       "norm_label": "logindictionary"
     },
     {
@@ -2286,7 +2286,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_field_name_dto",
-      "community": 35,
+      "community": 232,
       "norm_label": "login-field-name.dto.ts"
     },
     {
@@ -2296,7 +2296,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_field_name_dto_loginfieldname",
-      "community": 35,
+      "community": 232,
       "norm_label": "loginfieldname"
     },
     {
@@ -2306,7 +2306,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_link_dto",
-      "community": 35,
+      "community": 86,
       "norm_label": "login-link.dto.ts"
     },
     {
@@ -2316,7 +2316,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_link_dto_loginlink",
-      "community": 35,
+      "community": 86,
       "norm_label": "loginlink"
     },
     {
@@ -2326,7 +2326,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_raw_input_dto",
-      "community": 35,
+      "community": 86,
       "norm_label": "login-raw-input.dto.ts"
     },
     {
@@ -2336,7 +2336,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_raw_input_dto_loginrawinput",
-      "community": 35,
+      "community": 86,
       "norm_label": "loginrawinput"
     },
     {
@@ -2346,7 +2346,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_submission_input_dto",
-      "community": 35,
+      "community": 86,
       "norm_label": "login-submission-input.dto.ts"
     },
     {
@@ -2356,7 +2356,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_submission_input_dto_loginsubmissioninput",
-      "community": 35,
+      "community": 86,
       "norm_label": "loginsubmissioninput"
     },
     {
@@ -2366,7 +2366,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_translation_key_dto",
-      "community": 35,
+      "community": 232,
       "norm_label": "login-translation-key.dto.ts"
     },
     {
@@ -2376,7 +2376,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_translation_key_dto_logintranslationkey",
-      "community": 35,
+      "community": 232,
       "norm_label": "logintranslationkey"
     },
     {
@@ -2386,7 +2386,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_validation_result_dto",
-      "community": 35,
+      "community": 232,
       "norm_label": "login-validation-result.dto.ts"
     },
     {
@@ -2396,7 +2396,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_validation_result_dto_loginvalidationresult",
-      "community": 35,
+      "community": 232,
       "norm_label": "loginvalidationresult"
     },
     {
@@ -2406,7 +2406,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_mfa_guidance_dto",
-      "community": 35,
+      "community": 86,
       "norm_label": "mfa-guidance.dto.ts"
     },
     {
@@ -2416,7 +2416,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_mfa_guidance_dto_mfaguidance",
-      "community": 35,
+      "community": 86,
       "norm_label": "mfaguidance"
     },
     {
@@ -2426,7 +2426,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_mfa_method_dto",
-      "community": 35,
+      "community": 86,
       "norm_label": "mfa-method.dto.ts"
     },
     {
@@ -2436,7 +2436,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_mfa_method_dto_mfamethod",
-      "community": 35,
+      "community": 86,
       "norm_label": "mfamethod"
     },
     {
@@ -2446,7 +2446,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_mfa_mode_dto",
-      "community": 35,
+      "community": 86,
       "norm_label": "mfa-mode.dto.ts"
     },
     {
@@ -2456,7 +2456,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_mfa_mode_dto_mfamode",
-      "community": 35,
+      "community": 86,
       "norm_label": "mfamode"
     },
     {
@@ -2546,7 +2546,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_profile_role_dto",
-      "community": 35,
+      "community": 219,
       "norm_label": "profile-role.dto.ts"
     },
     {
@@ -2556,7 +2556,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_profile_role_dto_profilerole",
-      "community": 35,
+      "community": 219,
       "norm_label": "profilerole"
     },
     {
@@ -2566,7 +2566,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_profile_scope_dto",
-      "community": 35,
+      "community": 219,
       "norm_label": "profile-scope.dto.ts"
     },
     {
@@ -2576,7 +2576,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_profile_scope_dto_profilescope",
-      "community": 35,
+      "community": 219,
       "norm_label": "profilescope"
     },
     {
@@ -2586,7 +2586,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_submission_state_dto",
-      "community": 35,
+      "community": 86,
       "norm_label": "submission-state.dto.ts"
     },
     {
@@ -2596,7 +2596,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_submission_state_dto_submissionstate",
-      "community": 35,
+      "community": 86,
       "norm_label": "submissionstate"
     },
     {
@@ -2626,7 +2626,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_entities_auth_session_entity",
-      "community": 3,
+      "community": 97,
       "norm_label": "auth-session.entity.ts"
     },
     {
@@ -2636,7 +2636,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_entities_auth_session_entity_authsession",
-      "community": 3,
+      "community": 97,
       "norm_label": "authsession"
     },
     {
@@ -2646,7 +2646,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_entities_company_binding_entity",
-      "community": 86,
+      "community": 194,
       "norm_label": "company-binding.entity.ts"
     },
     {
@@ -2656,7 +2656,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_entities_company_binding_entity_companybinding",
-      "community": 86,
+      "community": 194,
       "norm_label": "companybinding"
     },
     {
@@ -2686,7 +2686,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_entities_remembered_auth_session_entity",
-      "community": 3,
+      "community": 97,
       "norm_label": "remembered-auth-session.entity.ts"
     },
     {
@@ -2696,7 +2696,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_entities_remembered_auth_session_entity_rememberedauthsession",
-      "community": 3,
+      "community": 97,
       "norm_label": "rememberedauthsession"
     },
     {
@@ -2706,7 +2706,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_entities_session_user_entity",
-      "community": 3,
+      "community": 97,
       "norm_label": "session-user.entity.ts"
     },
     {
@@ -2716,7 +2716,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_entities_session_user_entity_sessionuser",
-      "community": 3,
+      "community": 97,
       "norm_label": "sessionuser"
     },
     {
@@ -2736,7 +2736,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_entities_user_model_entity_usermodel",
-      "community": 97,
+      "community": 58,
       "norm_label": "usermodel"
     },
     {
@@ -2746,7 +2746,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_app_header_helpers",
-      "community": 35,
+      "community": 223,
       "norm_label": "app-header.helpers.ts"
     },
     {
@@ -2756,7 +2756,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_app_header_helpers_hidden_env_values",
-      "community": 35,
+      "community": 223,
       "norm_label": "hidden_env_values"
     },
     {
@@ -2766,7 +2766,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_app_header_helpers_getuserinitials",
-      "community": 35,
+      "community": 223,
       "norm_label": "getuserinitials()"
     },
     {
@@ -2776,7 +2776,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_app_header_helpers_formatenvbadgelabel",
-      "community": 35,
+      "community": 223,
       "norm_label": "formatenvbadgelabel()"
     },
     {
@@ -2866,7 +2866,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_file_upload_helpers",
-      "community": 159,
+      "community": 221,
       "norm_label": "file-upload.helpers.ts"
     },
     {
@@ -2876,7 +2876,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_file_upload_helpers_default_document_upload_config",
-      "community": 159,
+      "community": 221,
       "norm_label": "default_document_upload_config"
     },
     {
@@ -2886,7 +2886,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_file_upload_helpers_formatfilesize",
-      "community": 159,
+      "community": 221,
       "norm_label": "formatfilesize()"
     },
     {
@@ -2896,7 +2896,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_file_upload_helpers_validateuploadfile",
-      "community": 159,
+      "community": 221,
       "norm_label": "validateuploadfile()"
     },
     {
@@ -3016,7 +3016,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_resolve_effective_modules",
-      "community": 3,
+      "community": 220,
       "norm_label": "resolve-effective-modules.ts"
     },
     {
@@ -3026,7 +3026,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_resolve_effective_modules_resolveeffectivemodules",
-      "community": 3,
+      "community": 220,
       "norm_label": "resolveeffectivemodules()"
     },
     {
@@ -3156,7 +3156,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iauth_session_writer",
-      "community": 3,
+      "community": 97,
       "norm_label": "iauth-session-writer.ts"
     },
     {
@@ -3166,7 +3166,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iauth_session_writer_iauthsessionwriter",
-      "community": 3,
+      "community": 222,
       "norm_label": "iauthsessionwriter"
     },
     {
@@ -3176,7 +3176,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iauth_session_writer_iauthsessionwriter_setsession",
-      "community": 3,
+      "community": 222,
       "norm_label": ".setsession()"
     },
     {
@@ -3186,7 +3186,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iauth_session_writer_iauthsessionwriter_clearsession",
-      "community": 3,
+      "community": 222,
       "norm_label": ".clearsession()"
     },
     {
@@ -3266,7 +3266,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_ilogout_auth_use_case",
-      "community": 3,
+      "community": 222,
       "norm_label": "ilogout-auth-use-case.ts"
     },
     {
@@ -3276,7 +3276,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_ilogout_auth_use_case_ilogoutauthusecase",
-      "community": 3,
+      "community": 222,
       "norm_label": "ilogoutauthusecase"
     },
     {
@@ -3286,7 +3286,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_ilogout_auth_use_case_ilogoutauthusecase_logout",
-      "community": 3,
+      "community": 222,
       "norm_label": ".logout()"
     },
     {
@@ -3296,7 +3296,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_irefresh_from_cookie_auth_use_case",
-      "community": 3,
+      "community": 226,
       "norm_label": "irefresh-from-cookie-auth-use-case.ts"
     },
     {
@@ -3306,7 +3306,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_irefresh_from_cookie_auth_use_case_irefreshfromcookieauthusecase",
-      "community": 3,
+      "community": 226,
       "norm_label": "irefreshfromcookieauthusecase"
     },
     {
@@ -3316,7 +3316,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_irefresh_from_cookie_auth_use_case_irefreshfromcookieauthusecase_refreshfromcookie",
-      "community": 3,
+      "community": 226,
       "norm_label": ".refreshfromcookie()"
     },
     {
@@ -3356,7 +3356,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_auth_cookie_config",
-      "community": 3,
+      "community": 97,
       "norm_label": "auth-cookie-config.ts"
     },
     {
@@ -3366,7 +3366,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_auth_cookie_config_authcookieconfig",
-      "community": 3,
+      "community": 97,
       "norm_label": "authcookieconfig"
     },
     {
@@ -3596,7 +3596,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository",
-      "community": 97,
+      "community": 58,
       "norm_label": "ibase-auth-user-repository.ts"
     },
     {
@@ -3606,7 +3606,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository_ibaseauthuserrepository",
-      "community": 97,
+      "community": 58,
       "norm_label": "ibaseauthuserrepository"
     },
     {
@@ -3616,7 +3616,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository_ibaseauthuserrepository_findbyid",
-      "community": 97,
+      "community": 58,
       "norm_label": ".findbyid()"
     },
     {
@@ -3626,7 +3626,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository_ibaseauthuserrepository_findbyemail",
-      "community": 97,
+      "community": 58,
       "norm_label": ".findbyemail()"
     },
     {
@@ -3636,7 +3636,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository_ibaseauthuserrepository_findbyauth0id",
-      "community": 97,
+      "community": 58,
       "norm_label": ".findbyauth0id()"
     },
     {
@@ -3646,7 +3646,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository_ibaseauthuserrepository_linkauth0id",
-      "community": 97,
+      "community": 58,
       "norm_label": ".linkauth0id()"
     },
     {
@@ -3656,7 +3656,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository_ibaseauthuserrepository_findbindingsbyuserid",
-      "community": 97,
+      "community": 58,
       "norm_label": ".findbindingsbyuserid()"
     },
     {
@@ -3666,7 +3666,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ihash_service",
-      "community": 3,
+      "community": 237,
       "norm_label": "ihash-service.ts"
     },
     {
@@ -3676,7 +3676,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ihash_service_ihashservice",
-      "community": 3,
+      "community": 237,
       "norm_label": "ihashservice"
     },
     {
@@ -3686,7 +3686,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ihash_service_ihashservice_sha256",
-      "community": 3,
+      "community": 237,
       "norm_label": ".sha256()"
     },
     {
@@ -3696,7 +3696,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ihash_service_ihashservice_generatestrongpassword",
-      "community": 3,
+      "community": 237,
       "norm_label": ".generatestrongpassword()"
     },
     {
@@ -3726,7 +3726,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ipost_login_event",
-      "community": 86,
+      "community": 194,
       "norm_label": "ipost-login-event.ts"
     },
     {
@@ -3736,7 +3736,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ipost_login_event_postloginevent",
-      "community": 86,
+      "community": 194,
       "norm_label": "postloginevent"
     },
     {
@@ -3786,7 +3786,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_oauth_callback_outcome",
-      "community": 3,
+      "community": 97,
       "norm_label": "oauth-callback-outcome.ts"
     },
     {
@@ -3796,7 +3796,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_oauth_callback_outcome_oauthcallbackoutcome",
-      "community": 3,
+      "community": 97,
       "norm_label": "oauthcallbackoutcome"
     },
     {
@@ -3806,7 +3806,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_password_login_input",
-      "community": 3,
+      "community": 97,
       "norm_label": "password-login-input.ts"
     },
     {
@@ -3816,7 +3816,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_password_login_input_passwordlogininput",
-      "community": 3,
+      "community": 97,
       "norm_label": "passwordlogininput"
     },
     {
@@ -3866,7 +3866,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_post_login_user_metadata",
-      "community": 86,
+      "community": 194,
       "norm_label": "post-login-user-metadata.ts"
     },
     {
@@ -3876,7 +3876,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_post_login_user_metadata_postloginusermetadata",
-      "community": 86,
+      "community": 194,
       "norm_label": "postloginusermetadata"
     },
     {
@@ -3986,7 +3986,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_catalog_validators",
-      "community": 3,
+      "community": 235,
       "norm_label": "catalog-validators.ts"
     },
     {
@@ -3996,7 +3996,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_catalog_validators_validatecatalogcode",
-      "community": 3,
+      "community": 235,
       "norm_label": "validatecatalogcode()"
     },
     {
@@ -4006,7 +4006,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_catalog_validators_validatecatalogname",
-      "community": 3,
+      "community": 235,
       "norm_label": "validatecatalogname()"
     },
     {
@@ -4016,7 +4016,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_catalog_validators_validatecatalogdescription",
-      "community": 3,
+      "community": 235,
       "norm_label": "validatecatalogdescription()"
     },
     {
@@ -4026,7 +4026,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_extract_cnpj_root",
-      "community": 194,
+      "community": 51,
       "norm_label": "extract-cnpj-root.ts"
     },
     {
@@ -4036,7 +4036,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_extract_cnpj_root_extractcnpjroot",
-      "community": 194,
+      "community": 51,
       "norm_label": "extractcnpjroot()"
     },
     {
@@ -4326,7 +4326,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_validate_login_submission",
-      "community": 35,
+      "community": 232,
       "norm_label": "validate-login-submission.ts"
     },
     {
@@ -4386,7 +4386,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_value_objects_create_unauthenticated_session_vo",
-      "community": 3,
+      "community": 97,
       "norm_label": "create-unauthenticated-session.vo.ts"
     },
     {
@@ -4396,7 +4396,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_value_objects_create_unauthenticated_session_vo_createunauthenticatedsession",
-      "community": 3,
+      "community": 97,
       "norm_label": "createunauthenticatedsession()"
     },
     {
@@ -4406,7 +4406,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_value_objects_money",
-      "community": 3,
+      "community": 220,
       "norm_label": "money.ts"
     },
     {
@@ -4416,7 +4416,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_value_objects_money_normalizemoneyinput",
-      "community": 3,
+      "community": 220,
       "norm_label": "normalizemoneyinput()"
     },
     {
@@ -4426,7 +4426,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "packages_core_src_domain_value_objects_money_money",
-      "community": 3,
+      "community": 220,
       "norm_label": "money"
     },
     {
@@ -4436,7 +4436,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_value_objects_unauthenticated_session_vo",
-      "community": 3,
+      "community": 97,
       "norm_label": "unauthenticated-session.vo.ts"
     },
     {
@@ -4446,7 +4446,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_value_objects_unauthenticated_session_vo_unauthenticated_session",
-      "community": 3,
+      "community": 97,
       "norm_label": "unauthenticated_session"
     },
     {
@@ -4456,7 +4456,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_exports_application_and_ui",
-      "community": 3,
+      "community": 220,
       "norm_label": "application-and-ui.ts"
     },
     {
@@ -4466,7 +4466,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_exports_auth_domain",
-      "community": 3,
+      "community": 97,
       "norm_label": "auth-domain.ts"
     },
     {
@@ -4476,7 +4476,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_exports_foundation",
-      "community": 35,
+      "community": 86,
       "norm_label": "foundation.ts"
     },
     {
@@ -4496,7 +4496,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_index",
-      "community": 35,
+      "community": 223,
       "norm_label": "index.ts"
     },
     {
@@ -4576,7 +4576,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_app_header_helpers_test",
-      "community": 35,
+      "community": 223,
       "norm_label": "app-header.helpers.test.ts"
     },
     {
@@ -4606,7 +4606,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_auth_architecture_test",
-      "community": 3,
+      "community": 97,
       "norm_label": "auth-architecture.test.ts"
     },
     {
@@ -4616,7 +4616,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_auth_context_test",
-      "community": 35,
+      "community": 223,
       "norm_label": "auth.context.test.ts"
     },
     {
@@ -4646,7 +4646,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_catalog_modules_test",
-      "community": 3,
+      "community": 220,
       "norm_label": "catalog-modules.test.ts"
     },
     {
@@ -4656,7 +4656,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_catalog_validators_test",
-      "community": 3,
+      "community": 235,
       "norm_label": "catalog-validators.test.ts"
     },
     {
@@ -4686,7 +4686,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_domain_and_idempotency_test",
-      "community": 215,
+      "community": 51,
       "norm_label": "domain-and-idempotency.test.ts"
     },
     {
@@ -4696,7 +4696,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_file_upload_test",
-      "community": 159,
+      "community": 221,
       "norm_label": "file-upload.test.ts"
     },
     {
@@ -4716,7 +4716,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_i18n_translator_test",
-      "community": 35,
+      "community": 223,
       "norm_label": "i18n.translator.test.ts"
     },
     {
@@ -4736,7 +4736,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_money_test",
-      "community": 3,
+      "community": 220,
       "norm_label": "money.test.ts"
     },
     {
@@ -11146,7 +11146,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_resolve_post_login_usecase_resolvepostloginusecase_execute",
-      "community": 97,
+      "community": 58,
       "norm_label": ".execute()"
     },
     {
@@ -18910,20 +18910,70 @@
       "norm_label": "genova shareds (`new/shareds`)"
     },
     {
-      "label": "Pacotes (`v0.6.1`)",
+      "label": "Pacotes (`v0.7.0`)",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "readme_pacotes_v0_6_1",
+      "id": "readme_pacotes_v0_7_0",
       "community": 157,
-      "norm_label": "pacotes (`v0.6.1`)"
+      "norm_label": "pacotes (`v0.7.0`)"
+    },
+    {
+      "label": "Tabela, pagina\u00e7\u00e3o e avatar (v0.7.0)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
+      "community": 157,
+      "norm_label": "tabela, paginacao e avatar (v0.7.0)"
+    },
+    {
+      "label": "`<genova-table>`",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "readme_genova_table",
+      "community": 157,
+      "norm_label": "`<genova-table>`"
+    },
+    {
+      "label": "`<genova-pagination>`",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L51",
+      "_origin": "ast",
+      "id": "readme_genova_pagination",
+      "community": 157,
+      "norm_label": "`<genova-pagination>`"
+    },
+    {
+      "label": "`<genova-avatar>`",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L61",
+      "_origin": "ast",
+      "id": "readme_genova_avatar",
+      "community": 157,
+      "norm_label": "`<genova-avatar>`"
+    },
+    {
+      "label": "`<genova-app-header>`",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L91",
+      "_origin": "ast",
+      "id": "readme_genova_app_header",
+      "community": 157,
+      "norm_label": "`<genova-app-header>`"
     },
     {
       "label": "Comandos",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L13",
+      "source_location": "L96",
       "_origin": "ast",
       "id": "readme_comandos",
       "community": 157,
@@ -18933,7 +18983,7 @@
       "label": "Proxy de borda local (simula\u00e7\u00e3o Cloudflare)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L27",
+      "source_location": "L112",
       "_origin": "ast",
       "id": "readme_proxy_de_borda_local_simula\u00e7\u00e3o_cloudflare",
       "community": 157,
@@ -24108,6 +24158,26 @@
       "id": "specs_014_table_avatar_evolution_research_r13_blob_no_core_sem_tipagem_de_dom",
       "community": 85,
       "norm_label": "r13. `blob` no core sem tipagem de dom"
+    },
+    {
+      "label": "R14. Valida\u00e7\u00e3o do quickstart (T046) e diferen\u00e7as para as refer\u00eancias",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L107",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_research_r14_valida\u00e7\u00e3o_do_quickstart_t046_e_diferen\u00e7as_para_as_refer\u00eancias",
+      "community": 85,
+      "norm_label": "r14. validacao do quickstart (t046) e diferencas para as referencias"
+    },
+    {
+      "label": "R15. Bot\u00e3o do menu superior em pixels",
+      "file_type": "document",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L125",
+      "_origin": "ast",
+      "id": "specs_014_table_avatar_evolution_research_r15_bot\u00e3o_do_menu_superior_em_pixels",
+      "community": 85,
+      "norm_label": "r15. botao do menu superior em pixels"
     },
     {
       "label": "spec.md",
@@ -54848,7 +54918,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L13",
+      "source_location": "L96",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_comandos",
@@ -54861,17 +54931,67 @@
       "source_location": "L5",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
-      "target": "readme_pacotes_v0_6_1",
+      "target": "readme_pacotes_v0_7_0",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L27",
+      "source_location": "L112",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_proxy_de_borda_local_simula\u00e7\u00e3o_cloudflare",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "readme_genova_shareds_new_shareds",
+      "target": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
+      "target": "readme_genova_app_header",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L61",
+      "weight": 1.0,
+      "source": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
+      "target": "readme_genova_avatar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
+      "target": "readme_genova_pagination",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
+      "target": "readme_genova_table",
       "confidence_score": 1.0
     },
     {
@@ -59758,6 +59878,26 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L107",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_research_research_014_table_avatar_evolution",
+      "target": "specs_014_table_avatar_evolution_research_r14_valida\u00e7\u00e3o_do_quickstart_t046_e_diferen\u00e7as_para_as_refer\u00eancias",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
+      "source_location": "L125",
+      "weight": 1.0,
+      "source": "specs_014_table_avatar_evolution_research_research_014_table_avatar_evolution",
+      "target": "specs_014_table_avatar_evolution_research_r15_bot\u00e3o_do_menu_superior_em_pixels",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/014-table-avatar-evolution/research.md",
       "source_location": "L3",
       "weight": 1.0,
       "source": "specs_014_table_avatar_evolution_research_research_014_table_avatar_evolution",
@@ -60256,5 +60396,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "a9d2cdac762db3538e6874d9f2422006a63e072a"
+  "built_at_commit": "516e22bc2ef736f48c73972a1e8a7b2cd3d613f4"
 }

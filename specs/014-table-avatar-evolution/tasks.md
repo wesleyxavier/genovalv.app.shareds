@@ -269,19 +269,19 @@ Depende de US1, US2 e US3.
 
 ## Phase 7: Polish, pré-PR e release 0.7.0
 
-- [ ] T046 Executar os 10 cenários de `quickstart.md` no Storybook, comparar com as imagens de
+- [X] T046 Executar os 10 cenários de `quickstart.md` no Storybook, comparar com as imagens de
   `design/` e registrar diferenças em `research.md`
-- [ ] T047 Verificar o limite de 100 linhas nos arquivos de código criados ou divididos, ausência
+- [X] T047 Verificar o limite de 100 linhas nos arquivos de código criados ou divididos, ausência
   de `any` e de textos fixos novos
-- [ ] T048 Atualizar `README.md`: cabeçalho de versão `v0.7.0`, propriedades, eventos e
+- [X] T048 Atualizar `README.md`: cabeçalho de versão `v0.7.0`, propriedades, eventos e
   exemplos de tabela, paginação, avatar e `user-avatar-src`; avisar a mudança visual das
   iniciais e que o app e o backend devem validar o arquivo recebido
-- [ ] T049 Nova versão SemVer **MINOR `0.6.1 → 0.7.0`** em `package.json`,
+- [X] T049 Nova versão SemVer **MINOR `0.6.1 → 0.7.0`** em `package.json`,
   `packages/{core,tokens,elements,server}/package.json`, `playground/package.json`,
   dependências internas `@genovalv/*` (inclusive `peerDependencies` `^0.7.0` em
   `packages/server/package.json`) e `package-lock.json` (via `npm install`); confirmar que não
   resta referência interna a `0.6.1`
-- [ ] T050 Rodar `npm run build`, `npm run test:coverage` e `npm run test:e2e`; empacotar com
+- [X] T050 Rodar `npm run build`, `npm run test:coverage` e `npm run test:e2e`; empacotar com
   `npm pack` em `dist/tarballs/*-0.7.0.tgz`; rodar `graphify update .`
 
 ## Phase 8: Commit final e PR
