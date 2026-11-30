@@ -14,3 +14,5 @@ export * from '../domain/dtos/file-upload.dto';
 export * from '../domain/helpers/file-upload.helpers';
 export * from '../domain/dtos/data-table.dto';
 export * from '../domain/helpers/data-table.helpers';
+export * from '../domain/dtos/photo.dto';
+export * from '../domain/helpers/photo-crop.helpers';

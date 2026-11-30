@@ -1,4 +1,4 @@
-import { GenovaAvatarElement } from '../components/data/genova-avatar';
+import { GenovaAvatarElement } from '../components/data/avatar/genova-avatar';
 import { GenovaBadgeElement } from '../components/data/genova-badge';
 import { GenovaListElement } from '../components/data/genova-list';
 import { GenovaStatsElement } from '../components/data/genova-stats';

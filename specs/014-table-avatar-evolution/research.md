@@ -96,3 +96,10 @@
 - **Alternatives**: atualizar o happy-dom (afeta todos os testes; correção não verificada);
   tabela com `div` e ARIA (perde a semântica nativa por causa da ferramenta de teste).
 - **Nota**: `jsdom` 31 exige Node `^22.22.2`, `^24.15.0` ou `>=26`.
+
+## R13. `Blob` no core sem tipagem de DOM
+
+- **Achado**: `packages/core` compila só com `lib: ES2022`; `Blob` não é tipo garantido ali.
+- **Decision**: `PhotoCropResult<TBlob extends PhotoBlob = PhotoBlob>`, com `PhotoBlob`
+  estrutural (`size`, `type`). Apps no navegador usam `PhotoCropResult<Blob>`, e é o que o
+  avatar emite em `genova-photo-crop`.

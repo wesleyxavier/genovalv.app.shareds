@@ -124,19 +124,19 @@ falha.
 
 ### Testes primeiro
 
-- [ ] T017 [P] [US2] Criar `core/tests/photo-crop.test.ts`: "`zoom` limitado a 1..4";
+- [X] T017 [P] [US2] Criar `core/tests/photo-crop.test.ts`: "`zoom` limitado a 1..4";
   "`sourceSize = min(imageWidth, imageHeight) / zoom`"; "O deslocamento é limitado para o
   recorte não sair da imagem"; "`outputSize = max(1, min(512, floor(sourceSize)))`: nunca
   amplia o original"; "`image/jpeg` mantém; os demais viram `image/png`";
   `AVATAR_UPLOAD_CONFIG` (JPG, PNG, WebP; aceita 5.242.880 bytes, recusa 5.242.881);
   progresso limitado a 0..100
-- [ ] T018 [P] [US2] Criar `el/tests/avatar.test.ts`: uso atual (`name`, `src`, `size = 40`) sem
+- [X] T018 [P] [US2] Criar `el/tests/avatar.test.ts`: uso atual (`name`, `src`, `size = 40`) sem
   edição; `initials`; nome vazio mostra "G"; `loading`; erro da imagem volta às iniciais e novo
   `src` é tentado; `decorative`; sem `editable` não há botão, selo, dica nem reação a arraste;
   Enter/Espaço/clique abrem o modal; selo de câmera a partir de 48 px; `uploading` mostra anel
   e percentual e ignora clique, teclado e drop; `success` volta a `idle` em 3 s (timers falsos),
   emite `genova-upload-settled` e cancela o timer ao desconectar; `error` mantém `src`
-- [ ] T019 [P] [US2] Criar `el/tests/avatar-crop.test.ts` (processamento de imagem simulado):
+- [X] T019 [P] [US2] Criar `el/tests/avatar-crop.test.ts` (processamento de imagem simulado):
   motivos `invalid-type`, `file-too-large`, `multiple-files`, `unreadable` (inclui 0 byte) com
   `genova-photo-reject` e mensagem no modal; `max-size-bytes` sobrescreve; arraste que não é
   arquivo é ignorado; drop válido abre o recorte; cancelar e Esc não emitem e devolvem o foco;
@@ -145,7 +145,7 @@ falha.
 
 ### Implementação
 
-- [ ] T020 [US2] Criar `core/src/domain/dtos/photo.dto.ts` (`PhotoUploadState`
+- [X] T020 [US2] Criar `core/src/domain/dtos/photo.dto.ts` (`PhotoUploadState`
   `'idle' | 'uploading' | 'success' | 'error'`, `PhotoRejectReason`
   `'invalid-type' | 'file-too-large' | 'multiple-files' | 'unreadable'`, `CropInput`
   `imageWidth, imageHeight, zoom, offsetX, offsetY`, `CropRect`
@@ -154,34 +154,34 @@ falha.
   `core/src/domain/helpers/photo-crop.helpers.ts` (`computeCropRect`, `resolveCropMimeType`,
   `clampUploadProgress`, `AVATAR_UPLOAD_CONFIG`); exportar pelos barrels. `Blob` é só tipo: não
   usar APIs de DOM no core; se a tipagem exigir DOM, declarar tipo estrutural mínimo
-- [ ] T021 [US2] Adicionar chaves `avatar.*` (dica "Alterar foto", nome acessível, título do
+- [X] T021 [US2] Adicionar chaves `avatar.*` (dica "Alterar foto", nome acessível, título do
   modal, escolher/soltar arquivo, formatos e limite, zoom, mover, confirmar, cancelar, fechar,
   4 mensagens de recusa, enviando `{progress}%`, sucesso, falha) no dto de chaves e nos três
   dicionários; se algum arquivo passar de 100 linhas, dividir por domínio
-- [ ] T022 [US2] Criar `el/src/components/data/avatar/image-processing.ts`: decodificar com
+- [X] T022 [US2] Criar `el/src/components/data/avatar/image-processing.ts`: decodificar com
   `createImageBitmap(file, { imageOrientation: 'from-image' })`, falha vira `unreadable`;
   recortar em canvas; JPEG com qualidade 0,9, demais PNG; animada usa o primeiro quadro
-- [ ] T023 [US2] Criar em `el/src/components/data/avatar/` o elemento interno
+- [X] T023 [US2] Criar em `el/src/components/data/avatar/` o elemento interno
   `genova-avatar-crop-dialog.ts`, com `crop-gestures.ts` e `crop-dialog.styles.ts`: `<dialog>`
   nativo com `showModal`; área de escolher/soltar quando sem arquivo; recorte quadrado com
   máscara circular; arraste por Pointer Events, setas movem, `+`/`-` e controle deslizante de
   zoom 1..4; comunica-se com o avatar por propriedades de callback (sem `CustomEvent`); libera
   `ImageBitmap` e URLs ao fechar
-- [ ] T024 [US2] Mover `el/src/components/data/genova-avatar.ts` para
+- [X] T024 [US2] Mover `el/src/components/data/genova-avatar.ts` para
   `el/src/components/data/avatar/` e implementar `genova-avatar.ts`, `avatar.template.ts`,
   `avatar-drag.ts`, `avatar-upload.ts` e `avatar.styles.ts` conforme contrato e
   `design/ref-foto-perfil-estados.webp` (11 estados; iniciais em roxo sólido com texto branco;
   `dragleave` sem piscar via `relatedTarget`; região `aria-live`; `progressbar`; sucesso e erro
   com ícone além da cor; a nova foto só aparece quando o app atualiza `src`); o módulo registra
   o diálogo com `registerCustomElement`; atualizar o import no registro
-- [ ] T025 [US2] Criar `playground/src/stories/flows/profile-photo.stories.ts` com os 11 estados
+- [X] T025 [US2] Criar `playground/src/stories/flows/profile-photo.stories.ts` com os 11 estados
   e controle de envio simulado em sucesso e falha
-- [ ] T026 [US2] Rodar `npm run build` e `npm run test:coverage`; ampliar
+- [X] T026 [US2] Rodar `npm run build` e `npm run test:coverage`; ampliar
   `el/tests/elements.ssr.test.ts` com `GenovaAvatarElement`
 
 ### Commit do grupo US2
 
-- [ ] T027 [US2] Pedir autorização e então `git commit` + `git push`
+- [X] T027 [US2] Pedir autorização e então `git commit` + `git push`
 
 ---
 
