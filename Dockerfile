@@ -1,4 +1,4 @@
-FROM node:22-alpine AS build
+FROM node:24-alpine AS build
 WORKDIR /app
 
 COPY package.json package-lock.json tsconfig.base.json ./
@@ -15,7 +15,7 @@ COPY playground ./playground
 
 RUN npm run build && npm run build --workspace=@genovalv/playground
 
-FROM node:22-alpine AS preview
+FROM node:24-alpine AS preview
 WORKDIR /app
 COPY --from=build /app /app
 EXPOSE 4173

@@ -239,7 +239,11 @@
   "237": "IHashService",
   "238": "avatarDragHandlers",
   "239": "GenovaCheckboxGroupElement",
+  "240": "Specification Quality Checklist: Cache do token administrativo do Auth0",
+  "241": "Specification Quality Checklist: Evolução da tabela de listagem e do avatar com foto",
   "242": "Phase 3: US1 - Conteúdo rico, ações e paginação compacta (P1) 🎯 MVP",
   "243": "Phase 4: US2 - Troca de foto com recorte (P2)",
-  "244": "Phase 5: US3 - Ordenação, seleção e estados (P3)"
+  "244": "Phase 5: US3 - Ordenação, seleção e estados (P3)",
+  "245": "Data Model: 014-table-avatar-evolution",
+  "246": "GenovaAuthCardElement"
 }

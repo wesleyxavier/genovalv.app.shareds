@@ -79,7 +79,7 @@ services:
       - genova-new-network
 
   edge-origin-echo:
-    image: node:22-alpine
+    image: node:24-alpine
     profiles: [ "test" ]
     restart: "no"
     command: [ "node", "/app/server.mjs" ]
