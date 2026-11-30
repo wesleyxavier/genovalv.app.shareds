@@ -2,7 +2,7 @@
 
 Camada compartilhada multi-framework para os frontends **Admin** (`AnalogJS`), **ERP** (`Next.js`) e **FactoryFloor** (`Nuxt.js`), além do proxy de borda local (simulação Cloudflare).
 
-## Pacotes (`v0.7.0`)
+## Pacotes (`v0.8.0`)
 
 - **`@genovalv/core`** (`packages/core/`): TypeScript puro (SSR-safe, zero dependências de DOM/Node/framework) com `GENOVA_BRAND_NAME` (`'Genova Cloud'`), contratos puros de sessão/auth/repositórios base (`AppSetupContext`, `CreateManagementUserPayload`, `validateAppSetupMetadata`), normalização/validação (`email`, `password`, `mfaCode`, CPF/CNPJ/CEP e máscaras `formatCpf`, `formatCnpj`, `formatCep`, `isValidCep`), catálogo/resolução de módulos, `Money`, idempotência, `onExecutePostLogin` e i18n padrão (`pt-BR`, `en-US`, `es-ES`).
 - **`@genovalv/server`** (`packages/server/`): Pacote BFF/Node compartilhado **agnóstico de framework** (zero dependência de `h3`, Next ou Nuxt) com `Auth0Gateway` (suporte a `app_setup_id`, `app_setup_secret`, `environment` em `app_metadata` e `genova_admin` em `user_metadata`, além de `getUserMetadata`), `JoseSessionTokenGateway`, `NodeHashService`, cookies `HttpOnly`, `loadEnvFile` e casos de uso de autenticação (`ResolvePostLoginUseCase`, `PasswordLoginUseCase`, `OAuthCallbackUseCase`, `BackchannelLogoutUseCase`, com validação opcional `expectedAppSetup`).
@@ -102,6 +102,50 @@ avatar.addEventListener('genova-photo-crop', async (event) => {
 O botão do usuário agora usa o avatar de 36 px, com anéis para mouse em cima e menu aberto. Novo
 atributo `user-avatar-src` (vazio mostra as iniciais, que ainda respeitam `user-initials`).
 
+
+## Ações de linha, ícones, recorte e aviso (v0.8.0)
+
+Mudança aditiva: tags, propriedades e eventos da 0.7.0 não mudam de nome. Contrato completo em
+`specs/016-shared-profile-and-admin-data-ui/contracts/shared-elements-0.8.md`.
+
+### Ações de linha do `<genova-table>`
+
+- `variant: 'danger'` destaca uma ação destrutiva (`data-variant="danger"`).
+- `disabled: true` usa `aria-disabled="true"` no lugar de `disabled`: o botão continua focável,
+  é anunciado com o sufixo "(indisponível)" no idioma escolhido e não emite `genova-row-action`.
+  Quem testava o atributo `disabled` nas ações de linha deve passar a testar `aria-disabled`.
+  Os botões de célula (`TableCellButton`) não mudaram.
+
+### `<genova-icon>`
+
+Nomes novos: `edit`, `block`, `enable`, `delete`, `lock`, `camera`, `upload` e `chevron-right`.
+Nome desconhecido desenha `info`. Com `label`, o SVG é uma imagem nomeada; sem `label`, fica
+oculto para leitores de tela.
+
+### `<genova-image-cropper>` (novo)
+
+```ts
+const cropper = document.querySelector('genova-image-cropper')!;
+input.addEventListener('change', () => cropper.load(Array.from(input.files ?? [])));
+cropper.addEventListener('genova-crop', (event) => {
+  const { blob, fileName } = (event as CustomEvent<{ result: PhotoCropResult<Blob> }>).detail.result;
+});
+```
+
+- **Propriedades:** `locale` (padrão `pt-BR`) e `maxSizeBytes` (padrão 5242880).
+- **Método:** `load(files)`. Aceita um arquivo JPG, PNG ou WebP. O componente não tem seletor de
+  arquivo: o app escolhe o arquivo e chama `load`.
+- **Eventos:** `genova-crop` (`{ result }`), `genova-crop-cancel` e `genova-crop-reject`
+  (`{ reason }`: `invalid-type`, `file-too-large`, `multiple-files` ou `unreadable`).
+- **Saída:** sempre JPEG de 512 × 512 px; áreas menores são ampliadas.
+- **Teclado:** setas movem a imagem em passos de 1/20 da área recortada; `+` ou `=` e `-` mudam o
+  zoom em 0,1 (de 1 a 4).
+- **A validação do componente é só de conveniência: o app e o backend precisam validar o arquivo.**
+
+### `<genova-toast>`
+
+Nova propriedade opcional `title`, exibida em destaque antes da mensagem, e `locale` para o rótulo
+do botão de fechar.
 
 ## Comandos
 

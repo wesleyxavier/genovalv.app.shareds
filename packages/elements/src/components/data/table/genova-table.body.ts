@@ -28,6 +28,7 @@ export function renderBody(t: Translate, body: TableBody): TemplateResult | unkn
     const selected = selectable && selectedIds.includes(row.id);
     return renderRow({
       row, columns, withActions, selected, actionsLabel: t('table.actionsColumn'),
+      unavailableLabel: t('table.unavailable'),
       onAction: (actionId) => body.onAction(row.id, actionId),
       selection: selectable ? renderSelectionBox({
         label: t('table.selectRow', { row: row.label ?? row.id }),

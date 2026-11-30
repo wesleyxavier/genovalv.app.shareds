@@ -12,6 +12,8 @@ export interface TableRowAction {
   label: string;
   icon: TableActionIcon;
   disabled?: boolean;
+  /** `danger` highlights a destructive action. */
+  variant?: 'default' | 'danger';
 }
 
 export interface TableCellButton {

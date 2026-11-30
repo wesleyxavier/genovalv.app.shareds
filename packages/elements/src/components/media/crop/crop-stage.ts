@@ -1,5 +1,5 @@
 import { keyView, panView, settleView, toCropRect } from './crop-gestures';
-import { renderStage, type Translate } from './crop-dialog.template';
+import { renderStage, type StageLabels } from './crop-stage.template';
 import type { CropSession } from './crop-session';
 
 /** Binds Pointer Events, keys and the zoom slider of the stage to the session. */
@@ -29,7 +29,7 @@ export function cropStage(session: CropSession, root: () => ShadowRoot | null) {
       if (session.bitmap) session.setView(settleView(session.bitmap, { ...session.view, zoom }));
     },
   };
-  return (t: Translate, zoom: number) => renderStage(t, zoom, handlers);
+  return (labels: StageLabels, zoom: number) => renderStage(labels, zoom, handlers);
 }
 
 export function drawPreview(session: CropSession, root: ShadowRoot | null): void {

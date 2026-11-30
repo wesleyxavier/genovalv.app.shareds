@@ -10,6 +10,7 @@ export interface TableBodyRow {
   selection: TemplateResult | null;
   selected: boolean;
   actionsLabel: string;
+  unavailableLabel: string;
   onAction: (actionId: string) => void;
 }
 
@@ -23,7 +24,7 @@ export function renderRow(data: TableBodyRow): TemplateResult {
         ${renderCell(row.cells[column.id], onAction)}
       </td>`)}
     ${data.withActions
-      ? html`<td role="cell" class="actions" data-label=${data.actionsLabel}>${renderRowActions(row.actions ?? [], onAction)}</td>`
+      ? html`<td role="cell" class="actions" data-label=${data.actionsLabel}>${renderRowActions(row.actions ?? [], data.unavailableLabel, onAction)}</td>`
       : nothing}
   </tr>`;
 }

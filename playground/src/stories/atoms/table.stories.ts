@@ -28,3 +28,19 @@ export const Default: Story = {
     </div>
   `,
 };
+
+export const RowActions: Story = {
+  render: () => html`
+    <div style="max-width:760px;">
+      <genova-table .columns=${[{ id: 'name', label: 'Cliente' }]} .rows=${[{
+        id: 'a',
+        cells: { name: 'Hotel Imperial' },
+        actions: [
+          { id: 'edit', label: 'Editar', icon: 'edit' },
+          { id: 'enable', label: 'Habilitar', icon: 'enable', disabled: true },
+          { id: 'delete', label: 'Excluir', icon: 'delete', variant: 'danger' },
+        ],
+      }]}></genova-table>
+    </div>
+  `,
+};

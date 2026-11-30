@@ -47,6 +47,18 @@ test.describe('Table and avatar (spec 014)', () => {
     ]);
   });
 
+  test('reaches an unavailable row action by Tab without triggering it', async ({ page }) => {
+    await page.goto(story('atoms-table--row-actions'));
+    const blocked = page.getByRole('button', { name: 'Habilitar (indisponível)' });
+    const events = await record(page, ['genova-row-action']);
+    await page.getByRole('button', { name: 'Editar' }).focus();
+    await page.keyboard.press('Tab');
+    await expect(blocked).toBeFocused();
+    await page.keyboard.press('Enter');
+    await page.keyboard.press('Space');
+    expect(await events()).toEqual([]);
+  });
+
   test('turns rows into cards at 390 px without horizontal scroll', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     for (const url of [LIST, SORTING, STATES]) {

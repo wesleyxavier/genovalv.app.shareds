@@ -31,6 +31,7 @@ export const Default: Story = {
 export const AllStatuses: Story = {
   render: () => html`
     <div style="max-width:420px;display:grid;gap:0.75rem;">
+      <genova-toast status="success" title="Senha alterada" message="Use a nova senha no próximo acesso."></genova-toast>
       <genova-toast status="info" message="Sincronização em segundo plano iniciada."></genova-toast>
       <genova-toast status="success" message="Certificado A1 validado com sucesso!"></genova-toast>
       <genova-toast status="error" message="Não foi possível conectar ao serviço fiscal."></genova-toast>

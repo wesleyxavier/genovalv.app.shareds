@@ -1,9 +1,9 @@
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import { registerGenovaElements } from '../src';
-import { cropImage, decodeImage } from '../src/components/data/avatar/image-processing';
+import { cropImage, decodeImage } from '../src/components/media/crop/image-processing';
 import { dropEvent, find, imageFile, mountAvatar, type AvatarEl } from './avatar.fixtures';
 
-vi.mock('../src/components/data/avatar/image-processing', () => ({
+vi.mock('../src/components/media/crop/image-processing', () => ({
   decodeImage: vi.fn(),
   cropImage: vi.fn(),
 }));

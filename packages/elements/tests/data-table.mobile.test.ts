@@ -51,6 +51,15 @@ describe('genova-table narrow layout', () => {
       .toEqual(['Empresa', 'Segmento', 'Ações']);
   });
 
+  it('keeps row actions, including unavailable ones, in the card layout', async () => {
+    const el = await mount({
+      rows: [{ id: 'a', cells: {}, actions: [{ id: 'enable', label: 'Habilitar', icon: 'enable', disabled: true }] }],
+    });
+    const button = find(el, 'td.actions button[data-action="enable"]');
+    expect(button?.getAttribute('aria-label')).toBe('Habilitar (indisponível)');
+    expect(button?.getAttribute('aria-disabled')).toBe('true');
+  });
+
   it('offers a card bar only when there is something to sort or select', async () => {
     const plain = await mount({ columns: [{ id: 'name', label: 'Empresa' }] });
     expect(find(plain, '.mobile-bar')).toBeNull();

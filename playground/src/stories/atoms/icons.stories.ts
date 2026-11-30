@@ -1,7 +1,13 @@
 import type { Meta, StoryObj } from '@storybook/web-components';
 import { html } from 'lit';
 
-const ICON_NAMES = ['check', 'close', 'plus', 'search', 'info', 'warning', 'chevron', 'user'] as const;
+const ICON_HINTS = {
+  check: 'Confirmar', close: 'Fechar', plus: 'Adicionar', search: 'Buscar', info: 'Informação',
+  warning: 'Atenção', chevron: 'Expandir', user: 'Usuário', edit: 'Editar', block: 'Desabilitar',
+  enable: 'Habilitar', delete: 'Excluir', lock: 'Bloqueado', camera: 'Trocar foto',
+  upload: 'Enviar arquivo', 'chevron-right': 'Avançar',
+} as const;
+const ICON_NAMES = Object.keys(ICON_HINTS) as Array<keyof typeof ICON_HINTS>;
 
 const meta: Meta = {
   title: 'Atoms/Icons',
@@ -32,7 +38,7 @@ export const AllIcons: Story = {
       ${ICON_NAMES.map(
         (iconName) => html`
           <div style="display:flex;flex-direction:column;align-items:center;gap:0.35rem;font-size:0.75rem;color:#475569;">
-            <genova-icon name=${iconName} size="22" label=${iconName}></genova-icon>
+            <genova-icon name=${iconName} size="22" label=${ICON_HINTS[iconName]}></genova-icon>
             <span>${iconName}</span>
           </div>
         `,

@@ -21,6 +21,7 @@ export const tableActionStyles = css`
     width: 2.25rem; height: 2.25rem; padding: 0; border: 0; background: transparent;
     border-radius: var(--gnv-radius-lg, 0.5rem); color: var(--gnv-on-surface, #0f172a);
   }
-  .icon-btn:hover:not(:disabled) { background: var(--gnv-surface-container, #eeebe4); }
-  button:disabled { opacity: 0.35; cursor: not-allowed; }
+  .icon-btn[data-variant='danger'] { color: var(--gnv-error, #bc3737); }
+  .icon-btn:hover:not([aria-disabled='true']) { background: var(--gnv-surface-container, #eeebe4); }
+  button:disabled, [aria-disabled='true'] { opacity: 0.35; cursor: not-allowed; }
 `;
