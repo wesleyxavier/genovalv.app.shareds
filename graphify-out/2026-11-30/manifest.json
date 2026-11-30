@@ -155,8 +155,8 @@
     "semantic_hash": ""
   },
   "packages/elements/tests/elements.ssr.test.ts": {
-    "mtime": 1795893132.670615,
-    "ast_hash": "9fd463070c296d20eeaeaaceed180ba0",
+    "mtime": 1795895309.6891956,
+    "ast_hash": "871d1e666d076b900962e4dd7cd7f279",
     "semantic_hash": ""
   },
   "packages/elements/tests/us1.shell.test.ts": {
@@ -845,8 +845,8 @@
     "semantic_hash": ""
   },
   "packages/core/src/domain/dtos/login-translation-key.dto.ts": {
-    "mtime": 1795894234.096916,
-    "ast_hash": "7b502ffe379fdc58c1723002da467a34",
+    "mtime": 1795895175.6464522,
+    "ast_hash": "60b3dbdfa4f59abcdd53886d72f8bb2e",
     "semantic_hash": ""
   },
   "packages/core/src/domain/dtos/login-validation-result.dto.ts": {
@@ -1127,11 +1127,6 @@
   "packages/elements/src/components/actions/genova-link.ts": {
     "mtime": 1795893132.628573,
     "ast_hash": "7dfb104d58dfd9dad4ffb296bca486d4",
-    "semantic_hash": ""
-  },
-  "packages/elements/src/components/data/genova-avatar.ts": {
-    "mtime": 1795893132.628573,
-    "ast_hash": "d9cc3c65a68d5b6c998f82d5c31d7950",
     "semantic_hash": ""
   },
   "packages/elements/src/components/data/genova-badge.ts": {
@@ -2100,18 +2095,18 @@
     "semantic_hash": ""
   },
   "packages/core/src/domain/constants/login-translations.en.ts": {
-    "mtime": 1795894234.097916,
-    "ast_hash": "1a2df614f2b884119e4c41a322a15a1a",
+    "mtime": 1795895175.6474528,
+    "ast_hash": "16b01ac732704c0a9718a20364e69be3",
     "semantic_hash": ""
   },
   "packages/core/src/domain/constants/login-translations.es.ts": {
-    "mtime": 1795894234.097916,
-    "ast_hash": "a1dbfbd47361bf18d64e05df5d08e93e",
+    "mtime": 1795895175.6474528,
+    "ast_hash": "5444299d308a5f03a1554ab8c37cad90",
     "semantic_hash": ""
   },
   "packages/core/src/domain/constants/login-translations.pt.ts": {
-    "mtime": 1795894234.096916,
-    "ast_hash": "c36d1e3bcb04fd9f8896621cd6764c37",
+    "mtime": 1795895175.6464522,
+    "ast_hash": "7660806c1f2f905f1eb701282b08db6f",
     "semantic_hash": ""
   },
   "packages/core/src/domain/validators/format-document-mask.ts": {
@@ -2260,8 +2255,8 @@
     "semantic_hash": ""
   },
   "specs/014-table-avatar-evolution/research.md": {
-    "mtime": 1795894433.1542022,
-    "ast_hash": "5bec54a31e67bd9ad1852cf7bb34f637",
+    "mtime": 1795895485.0165431,
+    "ast_hash": "08197e2a67de05c48e0cc505436c9a41",
     "semantic_hash": ""
   },
   "specs/014-table-avatar-evolution/spec.md": {
@@ -2270,8 +2265,8 @@
     "semantic_hash": ""
   },
   "specs/014-table-avatar-evolution/tasks.md": {
-    "mtime": 1795895041.0275352,
-    "ast_hash": "ba02c7188eb4f1e7cdd8fe78835c7cab",
+    "mtime": 1796059265.3460414,
+    "ast_hash": "ed8d38a1ea27ffb346030372c7ca778f",
     "semantic_hash": ""
   },
   "specs/014-table-avatar-evolution/design/ref-foto-perfil-estados.webp": {
@@ -2285,8 +2280,8 @@
     "semantic_hash": ""
   },
   "packages/core/src/exports/application-and-ui.ts": {
-    "mtime": 1795894234.020399,
-    "ast_hash": "8ae648a8bfd2ad82be7974da324bf80c",
+    "mtime": 1795895175.5715563,
+    "ast_hash": "ece734a483d97cdb4395ffeaecdbff92",
     "semantic_hash": ""
   },
   "packages/core/src/exports/auth-domain.ts": {
@@ -2315,8 +2310,8 @@
     "semantic_hash": ""
   },
   "packages/elements/src/registry/data-elements.ts": {
-    "mtime": 1795894279.3444679,
-    "ast_hash": "044892603a56b4c3889285fde471b601",
+    "mtime": 1795895270.7757246,
+    "ast_hash": "85f3b662fa0eb6ffde64f9583cfb1b66",
     "semantic_hash": ""
   },
   "packages/elements/src/registry/element-entry.ts": {
@@ -2402,6 +2397,126 @@
   "playground/src/stories/flows/company-list.stories.ts": {
     "mtime": 1795894454.6818023,
     "ast_hash": "2b0ef1f266674bdc315c5b48c6beb8d8",
+    "semantic_hash": ""
+  },
+  "packages/core/src/domain/dtos/photo.dto.ts": {
+    "mtime": 1795895175.1472447,
+    "ast_hash": "42b2e1e5f6da84f3a8c1a1464dece6da",
+    "semantic_hash": ""
+  },
+  "packages/core/src/domain/helpers/photo-crop.helpers.ts": {
+    "mtime": 1795895175.212284,
+    "ast_hash": "c46b65dbf798794e04d1e0fc98940532",
+    "semantic_hash": ""
+  },
+  "packages/core/tests/photo-crop.test.ts": {
+    "mtime": 1795895147.2144,
+    "ast_hash": "43d3a3e9bbef0e15c7c49ace000ec6fa",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/avatar/avatar-button.template.ts": {
+    "mtime": 1795895270.3158026,
+    "ast_hash": "8e6fabcc5cdcb7bfbdc3b26507fa52e4",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/avatar/avatar-drag.ts": {
+    "mtime": 1795895269.8976512,
+    "ast_hash": "37508b3fd884169fd0be3c0fe6872456",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/avatar/avatar-edit.styles.ts": {
+    "mtime": 1795895443.9174767,
+    "ast_hash": "b64b31fc93240f783db3ca3b5e105800",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/avatar/avatar-upload.ts": {
+    "mtime": 1795895269.9628716,
+    "ast_hash": "9d36cdab0524e3041bf3a1e32dcf25f2",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/avatar/avatar.icons.ts": {
+    "mtime": 1795895270.03401,
+    "ast_hash": "33a3beda06f777cd295361f821140094",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/avatar/avatar.styles.ts": {
+    "mtime": 1795895270.1909752,
+    "ast_hash": "4ae5c680a46eb3ad39991863fbe13f0f",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/avatar/avatar.template.ts": {
+    "mtime": 1795895270.1006348,
+    "ast_hash": "c877275e4fec019642f2fc2da472f6a5",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/avatar/crop-dialog.styles.ts": {
+    "mtime": 1795895269.6269622,
+    "ast_hash": "c60285a3e4851c737769599d303c5ce3",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/avatar/crop-dialog.template.ts": {
+    "mtime": 1795895269.5542567,
+    "ast_hash": "e747370d1e3eed19b96b95bf59f38c1d",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/avatar/crop-gestures.ts": {
+    "mtime": 1795895269.4890606,
+    "ast_hash": "fdf53c31f4d2c2fd2a82f0352e29cb15",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/avatar/crop-session.ts": {
+    "mtime": 1795895269.6928833,
+    "ast_hash": "118a5996a2e70fc070295440bedb097c",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/avatar/crop-stage.ts": {
+    "mtime": 1795895269.833898,
+    "ast_hash": "3c1a7c57466e0eb7b509911b85c1dbb7",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/avatar/genova-avatar-crop-dialog.ts": {
+    "mtime": 1795895269.7689102,
+    "ast_hash": "65c1b5d89060f92bce1b469ff8bf80dc",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/avatar/genova-avatar.ts": {
+    "mtime": 1795895369.758788,
+    "ast_hash": "42642825357755fdbb95b5959d4cd71d",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/avatar/image-processing.ts": {
+    "mtime": 1795895269.326193,
+    "ast_hash": "ec206c69056adf9975048370c55e6268",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/avatar/photo-intake.ts": {
+    "mtime": 1795895269.4073582,
+    "ast_hash": "acb2bb932dfdb07feef41a9e2c636fe7",
+    "semantic_hash": ""
+  },
+  "packages/elements/tests/avatar-crop.test.ts": {
+    "mtime": 1795895147.434595,
+    "ast_hash": "21ef4860506792f2c578b7dc68463ab8",
+    "semantic_hash": ""
+  },
+  "packages/elements/tests/avatar.fixtures.ts": {
+    "mtime": 1795895147.3597739,
+    "ast_hash": "b83fabebbcd46c9f51ecbfc0af05603a",
+    "semantic_hash": ""
+  },
+  "packages/elements/tests/avatar.test.ts": {
+    "mtime": 1795895365.1616013,
+    "ast_hash": "fe4fb109e504a76113335e1811acbf76",
+    "semantic_hash": ""
+  },
+  "playground/src/stories/flows/profile-photo.helpers.ts": {
+    "mtime": 1795895308.631657,
+    "ast_hash": "10b1ecabe231dbb75b90da18604a671e",
+    "semantic_hash": ""
+  },
+  "playground/src/stories/flows/profile-photo.stories.ts": {
+    "mtime": 1795895308.7298148,
+    "ast_hash": "d0c833bcec2504f147bf49a170272cb8",
     "semantic_hash": ""
   }
 }

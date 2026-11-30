@@ -194,10 +194,10 @@ Depende da US1.
 
 ### Testes primeiro
 
-- [ ] T028 [P] [US3] Ampliar `core/tests/data-table.test.ts`: `nextSort` ("outra coluna começa
+- [X] T028 [P] [US3] Ampliar `core/tests/data-table.test.ts`: `nextSort` ("outra coluna começa
   em `asc`; a mesma alterna `asc` e `desc`"), `headerSelectionState` (`none`, `some`, `all`;
   lista vazia é `none`), `pruneSelection` ("remove ids que não estão mais visíveis")
-- [ ] T029 [P] [US3] Criar `el/tests/data-table.states.test.ts`: cabeçalho ordenável é botão
+- [X] T029 [P] [US3] Criar `el/tests/data-table.states.test.ts`: cabeçalho ordenável é botão
   com `aria-sort`; `genova-sort-change`; `selectable` padrão `false`; caixas com nome acessível
   (usa `row.label` ou id); "selecionar todas" com estado parcial; `genova-selection-change`,
   inclusive após poda; `loading`, vazio (`ready` sem linhas) e `error` com `genova-retry`;
@@ -205,21 +205,21 @@ Depende da US1.
 
 ### Implementação
 
-- [ ] T030 [US3] Adicionar `nextSort`, `headerSelectionState` e `pruneSelection` em
+- [X] T030 [US3] Adicionar `nextSort`, `headerSelectionState` e `pruneSelection` em
   `core/src/domain/helpers/` (arquivo próprio se passar de 100 linhas) e exportar
-- [ ] T031 [US3] Adicionar chaves `table.*` (carregando, vazio, erro, tentar novamente,
+- [X] T031 [US3] Adicionar chaves `table.*` (carregando, vazio, erro, tentar novamente,
   selecionar todas, selecionar `{row}`, ordenar por, crescente, decrescente) nos dicionários
-- [ ] T032 [US3] Implementar `sort`, `selectable`, `selectedIds`, `state`, `emptyMessage`
+- [X] T032 [US3] Implementar `sort`, `selectable`, `selectedIds`, `state`, `emptyMessage`
   (`empty-message`), `errorMessage` (`error-message`) em
   `el/src/components/data/table/`, com `genova-table.header.ts`, `genova-table.states.ts` e
   `genova-table.selection.ts`; o componente não reordena as linhas
-- [ ] T033 [US3] Adicionar stories de ordenação, seleção e estados em
+- [X] T033 [US3] Adicionar stories de ordenação, seleção e estados em
   `playground/src/stories/flows/company-list.stories.ts`
-- [ ] T034 [US3] Rodar `npm run build` e `npm run test:coverage`
+- [X] T034 [US3] Rodar `npm run build` e `npm run test:coverage`
 
 ### Commit do grupo US3
 
-- [ ] T035 [US3] Pedir autorização e então `git commit` + `git push`
+- [X] T035 [US3] Pedir autorização e então `git commit` + `git push`
 
 ---
 

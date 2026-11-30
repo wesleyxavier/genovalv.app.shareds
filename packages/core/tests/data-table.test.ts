@@ -1,5 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { normalizeCell, normalizeColumns, normalizeRows, type TableRow } from '../src';
+import {
+  headerSelectionState, nextSort, normalizeCell, normalizeColumns, normalizeRows, pruneSelection,
+  type TableRow,
+} from '../src';
 
 describe('data table normalization', () => {
   it('turns string columns into { id: index, label }', () => {
@@ -40,5 +43,28 @@ describe('data table normalization', () => {
   it('keeps object cells unchanged', () => {
     const cell = { type: 'badge', label: 'Ativa', variant: 'success' } as const;
     expect(normalizeCell(cell)).toBe(cell);
+  });
+});
+
+describe('data table sorting and selection', () => {
+  it('starts another column ascending and toggles the same column', () => {
+    expect(nextSort(null, 'name')).toEqual({ columnId: 'name', direction: 'asc' });
+    expect(nextSort({ columnId: 'name', direction: 'asc' }, 'name').direction).toBe('desc');
+    expect(nextSort({ columnId: 'name', direction: 'desc' }, 'name').direction).toBe('asc');
+    expect(nextSort({ columnId: 'name', direction: 'desc' }, 'doc'))
+      .toEqual({ columnId: 'doc', direction: 'asc' });
+  });
+
+  it('reports none, some or all for the header, and none for an empty list', () => {
+    expect(headerSelectionState(['a', 'b'], [])).toBe('none');
+    expect(headerSelectionState(['a', 'b'], ['b'])).toBe('some');
+    expect(headerSelectionState(['a', 'b'], ['b', 'a'])).toBe('all');
+    expect(headerSelectionState(['a'], ['z'])).toBe('none');
+    expect(headerSelectionState([], ['a'])).toBe('none');
+  });
+
+  it('removes ids that are no longer visible', () => {
+    expect(pruneSelection(['a', 'c'], ['c', 'b', 'a'])).toEqual(['c', 'a']);
+    expect(pruneSelection([], ['a'])).toEqual([]);
   });
 });

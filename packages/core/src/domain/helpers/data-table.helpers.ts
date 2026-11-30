@@ -1,4 +1,6 @@
-import type { TableCell, TableCellObject, TableColumn, TableRow } from '../dtos/data-table.dto';
+import type {
+  TableCell, TableCellObject, TableColumn, TableRow, TableSort,
+} from '../dtos/data-table.dto';
 
 /** Accepts the legacy `string` column, using its index as id. */
 export function normalizeColumns(columns: readonly (string | TableColumn)[]): TableColumn[] {
@@ -36,4 +38,31 @@ export function normalizeCell(cell: TableCell | undefined): TableCellObject {
     return cell;
   }
   return { type: 'text', value: cell ?? '' };
+}
+
+export type HeaderSelectionState = 'none' | 'some' | 'all';
+
+/** Another column starts ascending; the same one alternates. */
+export function nextSort(current: TableSort | null, columnId: string): TableSort {
+  const ascending = current?.columnId === columnId && current.direction === 'asc';
+  return { columnId, direction: ascending ? 'desc' : 'asc' };
+}
+
+export function headerSelectionState(
+  visibleIds: readonly string[],
+  selectedIds: readonly string[],
+): HeaderSelectionState {
+  const count = visibleIds.filter((id) => selectedIds.includes(id)).length;
+  if (count === 0) {
+    return 'none';
+  }
+  return count === visibleIds.length ? 'all' : 'some';
+}
+
+/** Drops selected ids that are no longer visible. */
+export function pruneSelection(
+  visibleIds: readonly string[],
+  selectedIds: readonly string[],
+): string[] {
+  return selectedIds.filter((id) => visibleIds.includes(id));
 }

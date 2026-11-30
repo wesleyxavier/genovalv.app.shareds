@@ -221,5 +221,9 @@
   "219": "GenovaHeadingElement",
   "220": "genova-radio-button-group.ts",
   "221": "GenovaPseudoBoxElement",
+  "222": "GenovaPaginationElement",
+  "223": "genova-app-header.ts",
+  "224": "genova-loading-state.ts",
+  "225": "genova-tabs.ts",
   "229": "Data Model: 014-table-avatar-evolution"
 }
