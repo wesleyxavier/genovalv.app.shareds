@@ -2,13 +2,22 @@
 
 Camada compartilhada multi-framework para os frontends **Admin** (`AnalogJS`), **ERP** (`Next.js`) e **FactoryFloor** (`Nuxt.js`), além do proxy de borda local (simulação Cloudflare).
 
-## Pacotes (`v0.6.1`)
+## Pacotes (`v0.6.2`)
 
 - **`@genovalv/core`** (`packages/core/`): TypeScript puro (SSR-safe, zero dependências de DOM/Node/framework) com `GENOVA_BRAND_NAME` (`'Genova Cloud'`), contratos puros de sessão/auth/repositórios base (`AppSetupContext`, `CreateManagementUserPayload`, `validateAppSetupMetadata`), normalização/validação (`email`, `password`, `mfaCode`, CPF/CNPJ/CEP e máscaras `formatCpf`, `formatCnpj`, `formatCep`, `isValidCep`), catálogo/resolução de módulos, `Money`, idempotência, `onExecutePostLogin` e i18n padrão (`pt-BR`, `en-US`, `es-ES`).
 - **`@genovalv/server`** (`packages/server/`): Pacote BFF/Node compartilhado **agnóstico de framework** (zero dependência de `h3`, Next ou Nuxt) com `Auth0Gateway` (suporte a `app_setup_id`, `app_setup_secret`, `environment` em `app_metadata` e `genova_admin` em `user_metadata`, além de `getUserMetadata`), `JoseSessionTokenGateway`, `NodeHashService`, cookies `HttpOnly`, `loadEnvFile` e casos de uso de autenticação (`ResolvePostLoginUseCase`, `PasswordLoginUseCase`, `OAuthCallbackUseCase`, `BackchannelLogoutUseCase`, com validação opcional `expectedAppSetup`).
 - **`@genovalv/tokens`** (`packages/tokens/`): Variáveis CSS (`tokens.css`), mapeamento `@theme` para Tailwind CSS v4 (`tailwind.css`), paleta Etapa 1 (`#FAF7F0`, `#715faf`, `#E7E2D8`), fonte **`Plus Jakarta Sans`** e logos SVG da marca (`logo/*`).
 - **`@genovalv/elements`** (`packages/elements/`): Catálogo UI/UX Etapa 1 com Web Components em Lit 3 (SSR-safe) com validação nativa de formulário (`formAssociated` + `ElementInternals` em `<genova-button>`, `<genova-input>`, `<genova-select>`, `<genova-textarea>`), `<genova-input type="search" inputmode="cpf|cnpj|cep">` (máscara em tempo real, bloqueio de não-dígitos/negativos e botão lupa `genova-search`), botões com `min-height: 34.5px; width: 100%;` e componentes de navegação/feedback/dados/auth.
 - **`@genovalv/playground`** (`playground/`): **Storybook (`@storybook/web-components-vite`)** para catálogo interativo, documentação de stories de `@genovalv/elements` / `@genovalv/tokens` e alvo dos testes E2E com Playwright.
+
+### Reaproveitamento do Management token (`Auth0Gateway`)
+
+`obtainManagementToken()` guarda o token apenas em memória, por instância do gateway (spec `015-auth0-mgmt-token-cache`). Assinatura e configuração não mudaram.
+
+- Reaproveita o token com 5 minutos ou mais de validade (`expires_in`); abaixo disso, emite outro. Chamadas simultâneas compartilham a mesma requisição.
+- Recusas, falhas de rede e respostas sem `expires_in` válido não são guardadas.
+- Em serverless (ex.: Vercel), cada instância ativa emite o próprio token. Crie o gateway uma vez por processo para aproveitar o cache.
+- Mudança de scopes ou revogação no Auth0 só vale após a renovação do token ou o reinício/redeploy do app. Não há invalidação em `401`/`403`.
 
 ## Comandos
 
@@ -26,6 +35,8 @@ npm run test:edge:hmr   # HMR/WebSocket via borda
 
 ## Proxy de borda local (simulação Cloudflare)
 
+> **Cloudflare em produção é opcional** (decisão de 2026-11-28, ver `New/README.md` §2 "Domínio, roteamento e hospedagem"). Este proxy local continua útil para validar TLS e o roteamento por host e caminho.
+>
 > **Simulação de desenvolvimento.** Não é equivalente funcional ao Cloudflare real: não há rede global, DDoS, Bot Management nem WAF gerenciado. Serve para validar o contrato de borda (HTTPS, headers `CF-*`, cache, rate limit e bloqueios básicos) antes do deploy.
 
 Nginx em Docker (`edge/`, specs `002-cloudflare-edge-proxy` e `010-shared-cleanup-and-edge-proxy`), sem instalar Nginx/OpenSSL no host e sem serviço `postgres` no `docker-compose.yml`:

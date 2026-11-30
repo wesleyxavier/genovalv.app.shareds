@@ -4,11 +4,15 @@ import { AUTH0_PASSWORD_REALM_GRANT } from '../../domain/constants/auth-cookie.c
 import type { Auth0GatewayConfig } from '../config/auth0-gateway-config';
 import { buildManagementUserBody } from './build-management-user-body';
 import { exchangeAuth0Token } from './exchange-auth0-token';
+import { fetchManagementUser } from './fetch-management-user';
+import { ManagementTokenCache } from './management-token-cache';
 import { postAuth0Json } from './post-auth0-json';
+import { requestManagementToken } from './request-management-token';
 import { resolveAuth0BaseUrl } from './resolve-auth0-base-url';
 
 export class Auth0Gateway implements IAuth0Gateway {
   private readonly baseUrl: string;
+  private readonly mgmtToken = new ManagementTokenCache(() => requestManagementToken(this.baseUrl, this.env, this.fetchFn));
 
   constructor(private readonly env: Auth0GatewayConfig, private readonly fetchFn: typeof fetch = fetch) {
     this.baseUrl = resolveAuth0BaseUrl(env.auth0Domain);
@@ -51,16 +55,7 @@ export class Auth0Gateway implements IAuth0Gateway {
     return `${this.baseUrl}/v2/logout?${new URLSearchParams({ client_id: this.env.auth0ClientId, returnTo: this.env.auth0LogoutReturnUrl }).toString()}`;
   }
 
-  async obtainManagementToken() {
-    const body = {
-      grant_type: 'client_credentials', client_id: this.env.auth0MgmtClientId || this.env.auth0ClientId,
-      client_secret: this.env.auth0MgmtClientSecret || this.env.auth0ClientSecret, audience: `${this.baseUrl}/api/v2/`,
-    };
-    const res = await this.fetchFn(`${this.baseUrl}/oauth/token`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
-    if (!res.ok) return { ok: false as const, status: res.status, errorBody: await res.text().catch(() => '') };
-    const { access_token } = (await res.json()) as { access_token: string };
-    return { ok: true as const, token: access_token };
-  }
+  obtainManagementToken() { return this.mgmtToken.get(); }
 
   async createManagementUser(mgmtToken: string, payload: CreateManagementUserPayload) {
     const created = await postAuth0Json<{ user_id: string }>(`${this.baseUrl}/api/v2/users`, buildManagementUserBody(payload), this.fetchFn, mgmtToken);
@@ -91,18 +86,14 @@ export class Auth0Gateway implements IAuth0Gateway {
     }
     const mgmt = await this.obtainManagementToken();
     if (!mgmt.ok || !userId) return null;
-    const res = await this.fetchFn(`${this.baseUrl}/api/v2/users/${encodeURIComponent(userId)}?fields=email_verified`, { headers: { Authorization: `Bearer ${mgmt.token}` } });
-    if (!res.ok) return null;
-    const data = (await res.json()) as { email_verified?: boolean };
-    return typeof data.email_verified === 'boolean' ? data.email_verified : null;
+    const data = await fetchManagementUser<{ email_verified?: boolean }>(this.baseUrl, userId, 'email_verified', mgmt.token, this.fetchFn);
+    return typeof data?.email_verified === 'boolean' ? data.email_verified : null;
   }
 
   async getUserMetadata(userId: string): Promise<Auth0UserMetadataSnapshot | null> {
     const mgmt = await this.obtainManagementToken();
     if (!mgmt.ok || !userId) return null;
-    const res = await this.fetchFn(`${this.baseUrl}/api/v2/users/${encodeURIComponent(userId)}?fields=app_metadata,user_metadata`, { headers: { Authorization: `Bearer ${mgmt.token}` } });
-    if (!res.ok) return null;
-    const data = (await res.json()) as { app_metadata?: Record<string, unknown>; user_metadata?: Record<string, unknown> };
-    return { appMetadata: data.app_metadata, userMetadata: data.user_metadata };
+    const data = await fetchManagementUser<{ app_metadata?: Record<string, unknown>; user_metadata?: Record<string, unknown> }>(this.baseUrl, userId, 'app_metadata,user_metadata', mgmt.token, this.fetchFn);
+    return data ? { appMetadata: data.app_metadata, userMetadata: data.user_metadata } : null;
   }
 }
