@@ -266,9 +266,9 @@ Salvar entrega JPEG de 512×512. Cancelar não entrega resultado.
 - [X] T049 Gerar os `.tgz` 0.8.0 com `npm pack --workspace=@genovalv/<pacote> --pack-destination dist\pack`
   para `core`, `tokens`, `elements` e `server`. São para o Admin, na feature 019, tarefa T032.
 - [X] T050 Executar [quickstart.md](quickstart.md) de ponta a ponta e registrar o resultado.
-- [ ] T051 Após autorização explícita, para cada ação: commit com o trailer de co-autoria, push e PR
+- [X] T051 Após autorização explícita, para cada ação: commit com o trailer de co-autoria, push e PR
   para `develop`. Nada disso sem "sim" do usuário.
-- [ ] T052 Após o merge autorizado: abrir o gitflow `release/0.8.0` a partir de `develop`, como no
+- [X] T052 Após o merge autorizado: abrir o gitflow `release/0.8.0` a partir de `develop`, como no
   0.7.0, e remover a worktree com `git worktree remove`.
 
 ---

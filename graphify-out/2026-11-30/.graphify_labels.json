@@ -248,10 +248,5 @@
   "246": "GenovaAuthCardElement",
   "247": "Feature Specification: 009-shared-loading-and-i18n",
   "248": "codes.md",
-  "249": "plan.md",
-  "250": "tasks.md",
-  "251": "check-prerequisites.ps1",
-  "252": "resolve-template.ps1",
-  "253": "setup-plan.ps1",
-  "254": "setup-tasks.ps1"
+  "249": "plan.md"
 }
