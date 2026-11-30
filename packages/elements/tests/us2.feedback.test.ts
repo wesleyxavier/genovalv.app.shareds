@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from 'vitest';
-import '../src/index';
+import { registerGenovaElements } from '../src/index';
 
 describe('US2 Action Button & Alert Banner', () => {
   afterEach(() => {
@@ -56,5 +56,43 @@ describe('US2 Action Button & Alert Banner', () => {
     await alert.updateComplete;
     const banner = alert.shadowRoot?.querySelector('[role="alert"]');
     expect(banner?.textContent).toContain('Credenciais inválidas');
+  });
+});
+
+describe('US4 Toast with title', () => {
+  registerGenovaElements();
+  afterEach(() => { document.body.innerHTML = ''; });
+
+  type Toast = HTMLElement & { title: string; message: string; locale: string; updateComplete: Promise<boolean> };
+
+  async function toast(props: Partial<Toast> = {}): Promise<Toast> {
+    const el = document.createElement('genova-toast') as Toast;
+    Object.assign(el, { message: 'Use a nova senha no próximo acesso.', ...props });
+    document.body.appendChild(el);
+    await el.updateComplete;
+    return el;
+  }
+
+  const find = (el: Toast, selector: string) => el.shadowRoot?.querySelector<HTMLElement>(selector) ?? null;
+
+  it('shows the title before the message only when there is one', async () => {
+    const titled = await toast({ title: 'Senha alterada' });
+    expect(find(titled, 'strong.title')?.textContent).toBe('Senha alterada');
+    expect(find(titled, '[role="status"]')?.textContent?.indexOf('Senha alterada'))
+      .toBeLessThan(find(titled, '[role="status"]')!.textContent!.indexOf('Use a nova'));
+    expect(find(await toast(), 'strong')).toBeNull();
+  });
+
+  it.each([['pt-BR', 'Fechar'], ['en-US', 'Close']])('labels the close button in %s', async (locale, label) => {
+    const el = await toast({ locale });
+    expect(find(el, 'button')?.getAttribute('aria-label')).toBe(label);
+  });
+
+  it('keeps emitting genova-close', async () => {
+    const el = await toast({ title: 'Senha alterada' });
+    let closed = 0;
+    el.addEventListener('genova-close', () => { closed += 1; });
+    find(el, 'button')?.click();
+    expect(closed).toBe(1);
   });
 });

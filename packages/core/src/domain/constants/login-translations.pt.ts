@@ -67,4 +67,10 @@ export const LOGIN_TRANSLATIONS_PT: LoginDictionary = {
   'avatar.uploadSuccess': 'Foto atualizada',
   'avatar.uploadError': 'Falha no envio',
   'avatar.loading': 'Carregando',
+  'table.unavailable': 'indisponível',
+  'toast.close': 'Fechar',
+  'imageCrop.moveHint': 'Arraste a imagem ou use as setas para posicionar',
+  'imageCrop.zoom': 'Zoom',
+  'imageCrop.cancel': 'Cancelar',
+  'imageCrop.confirm': 'Salvar imagem',
 };

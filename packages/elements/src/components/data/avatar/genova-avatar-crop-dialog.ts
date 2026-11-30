@@ -7,8 +7,8 @@ import {
 import { etapa1BaseStyles } from '../../../styles/etapa1-base.css';
 import { cropDialogStyles } from './crop-dialog.styles';
 import { renderPicker } from './crop-dialog.template';
-import { cropStage, drawPreview } from './crop-stage';
-import { CropSession } from './crop-session';
+import { cropStage, drawPreview } from '../../media/crop/crop-stage';
+import { CropSession } from '../../media/crop/crop-session';
 
 const REJECT_KEYS = {
   'invalid-type': 'avatar.rejectInvalidType', 'file-too-large': 'avatar.rejectTooLarge',
@@ -87,7 +87,7 @@ export class GenovaAvatarCropDialogElement extends LitElement {
         <h2 id="title">${t('avatar.dialogTitle')}</h2>
         ${error ? html`<p class="dialog-error" role="alert">${t(REJECT_KEYS[error], { size })}</p>` : nothing}
         ${bitmap
-          ? this.stage(t, view.zoom)
+          ? this.stage({ moveHint: t('avatar.moveHint'), zoom: t('avatar.zoom') }, view.zoom)
           : renderPicker(t, size, { onFiles: (files) => { void this.acceptFiles(files); } })}
         <div class="footer">
           <button type="button" class="cancel" @click=${() => this.close()}>${t('avatar.cancel')}</button>

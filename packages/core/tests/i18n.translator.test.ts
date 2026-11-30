@@ -11,6 +11,18 @@ describe('i18n translator', () => {
     expect(Object.keys(LOGIN_TRANSLATIONS['es-ES']).sort()).toEqual(ptKeys);
   });
 
+  it('exposes the 0.8.0 keys in every locale and falls back to pt-BR', () => {
+    const keys = [
+      'table.unavailable', 'toast.close', 'imageCrop.moveHint',
+      'imageCrop.zoom', 'imageCrop.cancel', 'imageCrop.confirm',
+    ] as const;
+    for (const dictionary of Object.values(LOGIN_TRANSLATIONS)) {
+      for (const key of keys) expect(dictionary[key]).toBeTruthy();
+    }
+    expect(createTranslator('fr-FR')('toast.close')).toBe('Fechar');
+    expect(createTranslator('en-US')('table.unavailable')).toBe('unavailable');
+  });
+
   it('translates keys for supported locales and falls back to pt-BR for unknown locale', () => {
     const tEn = createTranslator('en-US');
     const tEs = createTranslator('es-ES');
