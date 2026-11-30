@@ -1,11 +1,14 @@
 {
   "name": "@genovalv/tokens",
-  "version": "0.1.0",
+  "version": "0.7.0",
   "private": true,
   "type": "module",
   "exports": {
     "./tokens.css": "./src/tokens.css",
-    "./tailwind.css": "./src/tailwind.css"
+    "./fonts.css": "./src/fonts.css",
+    "./tailwind.css": "./src/tailwind.css",
+    "./logo/*": "./src/assets/logo/*",
+    "./fonts/*": "./src/assets/fonts/*"
   },
   "files": [
     "src"

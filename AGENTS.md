@@ -12,28 +12,34 @@ Executar a partir de `New/Shareds/`:
 - **Gate de cobertura (100% obrigatório no `core`):** `npm run test:coverage`
 - **Playground visual (Vite):** `npm run preview` (`http://localhost:4173`)
 - **Testes E2E (Playwright desktop `1280x800` + mobile `390x844`):** `npm run test:e2e`
+- **Testes da borda local (Docker obrigatório; sobe/derruba `edge-proxy`, `edge-origin-echo`, `playground`):** `npm run test:edge` e `npm run test:edge:hmr`. `KEEP_EDGE=1` mantém os contêineres após a suíte.
 
 > No Windows PowerShell 5.1, encadeie comandos dependentes com `; if ($LASTEXITCODE -eq 0) { ... }` em vez de `&&`.
 
 ## Workflow & Governance
 
 - Este workspace usa **Spec Kit** (`.specify/` e `specs/{NNN-nome}/`). Leia `.specify/memory/constitution.md` antes de alterações arquiteturais.
+- **Branch & Worktree (`/openspec-worktree`):** toda nova feature/change deve seguir o fluxo da skill `/openspec-worktree` — iniciar o `tasks.md` com `## 0. Branch`, criar a worktree em `worktrees/{branch}` a partir da `develop`, validar a branch base antes de codificar e remover a worktree após o merge.
 - **Autorização obrigatória:** nunca execute `git commit`, `git push` ou crie PR sem confirmação explícita do usuário.
 - Toda nova feature ou mudança de contrato exige atualização de `spec.md`, `plan.md`, `tasks.md` e `README.md`.
+- **Versionamo versionamento deve seguir o padrão do gitflow, com branches de feature, develop, release e hotfix. skill referente devops-security-agent-skills-semantic-versioning finalizar a etapa de especificação. Ao criar as tasks de spec ao final incluir nova versão nas tarefas**
 
 ## Architecture & Package Boundaries
 
 Monorepo `npm workspaces` (`packages/*` e `playground`):
 
-- **`@genovalv/core` (`packages/core/`)**: TypeScript puro, zero dependências de DOM/browser/framework. Contém tipos, `DEFAULT_LOGIN_CONTEXT`, normalização/validação (`email`, `password`, `mfaCode`), e i18n (`pt-BR`, `en-US`, `es-ES` com fallback para `pt-BR`).
+- **`@genovalv/core` (`packages/core/`)**: TypeScript puro, zero dependências de DOM/browser/Node/framework. Contém tipos, contratos de auth/repositórios base, `DEFAULT_LOGIN_CONTEXT`, normalização/validação (`email`, `password`, `mfaCode`), `onExecutePostLogin` e i18n (`pt-BR`, `en-US`, `es-ES` com fallback para `pt-BR`).
 - **`@genovalv/tokens` (`packages/tokens/`)**: CSS Custom Properties (`src/tokens.css`), mapeamento `@theme` Tailwind v4 (`src/tailwind.css`) e classes utilitárias para `<input>` / `<label>` / checkbox nativos alinhados ao `DESIGN.md`.
-- **`@genovalv/elements` (`packages/elements/`)**: Web Components em **Lit 3** (`<genova-auth-shell>`, `<genova-header>`, `<genova-footer>`, `<genova-auth-card>`, `<genova-action-button>`, `<genova-alert-banner>`, `<genova-mfa-selector>`).
+- **`@genovalv/elements` (`packages/elements/`)**: Web Components em **Lit 3** (`<genova-auth-shell>`, `<genova-header>`, `<genova-footer>`, `<genova-auth-card>`, `<genova-action-button>`, `<genova-alert-banner>`, `<genova-mfa-selector>`, `<genova-locale-selector>`, `<genova-input>`, `<genova-checkbox>`).
+- **`@genovalv/server` (`packages/server/`)**: Camada BFF/Node compartilhada (Auth0 Gateway/HTTP helpers, `JoseSessionTokenGateway`, `NodeHashService`, cookies `HttpOnly`, `loadEnvFile` e casos de uso de auth). **Nunca** importar `@genovalv/server` em código client/browser nem incluir secrets hardcoded ou regras/migrations específicas de um único app (`Admin`, `ERP`, `FactoryFloor`).
+- **`edge/` (proxy de borda local, specs `002` & `010`):** Nginx em Docker simulando Cloudflare (`edge/nginx/templates/*.template` via `envsubst`, `edge/certs-init/`, `edge/origin-echo/`, testes em `edge/tests/` com `playwright.edge.config.ts`). Não há serviço `postgres` no `docker-compose.yml` de `New/Shareds`. Não é pacote npm. Em produção a Cloudflare é opcional (`New/README.md` §2 "Domínio, roteamento e hospedagem"); o proxy local segue valendo para TLS e roteamento por host e caminho.
 - **`@genovalv/playground` (`playground/`)**: Sandbox Vite e alvo dos testes E2E do Playwright. Na tela inicial (`/`), o MFA fica oculto por padrão (`mfaMode = 'hidden'`); use `?mfaMode=required` ou `?mfaMode=optional` para testá-lo.
 
 ## Conventions
 
-- **TypeScript:** `strict: true`, `ES2022`, named exports nos barrels (`src/index.ts`). Proibido `any`.
-- **Arquitetura Híbrida:** inputs de formulário (`<input>`, checkbox, toggle de senha) permanecem nativos em cada app consumidor para preservar SSR, autofill, `FormData` e acessibilidade; use `@genovalv/tokens` para estilização e `@genovalv/elements` para casca, botões, alertas e seletor MFA.
+- **TypeScript:** `strict: true`, `ES2022`, named exports nos barrels (`src/index.ts`), `<= 100` linhas/arquivo. Proibido `any`.
+- **Web Components de Formulário:** `<genova-input>` e `<genova-checkbox>` usam `static formAssociated = true` (`ElementInternals` com guarda segura para Node/jsdom/happy-dom) e emitem `genova-input` / `genova-change`. `<genova-locale-selector>` emite `genova-locale-change`.
+- **Empacotamento local:** `@genovalv/core`, `@genovalv/elements` e `@genovalv/server` compilam para bundle ESM único (`dist/index.js` + `.d.ts`) via Vite, podendo ser empacotados com `npm pack` para consumo em `.vendor/*.tgz` nos apps.
 - **SSR-Safety:** todo registro de custom element deve passar por `registerCustomElement()` (`typeof window !== 'undefined' && typeof customElements !== 'undefined'`). Imports de `@genovalv/core` e `@genovalv/elements` não podem falhar em Node puro.
 - **Web Components (Lit 3):**
   - Eventos customizados devem usar `{ bubbles: true, composed: true }` para atravessar Shadow DOM.
@@ -47,6 +53,7 @@ Monorepo `npm workspaces` (`packages/*` e `playground`):
 - **TDD obrigatório:** escreva/atualize testes antes da implementação.
 - **`@genovalv/core`:** `Vitest` em ambiente `node` com threshold estrito de **100%** (`lines`, `functions`, `branches`, `statements`).
 - **`@genovalv/elements`:** `Vitest` com `happy-dom` para Shadow DOM/eventos + teste SSR em Node (`@vitest-environment node`).
+- **`@genovalv/server`:** `Vitest` em ambiente `node` cobrindo gateways Auth0/Jose/NodeHash, cookies, guards H3, casos de uso e controllers H3.
 - **`playground/`:** testes E2E Playwright cobrindo `chromium-desktop` e `chromium-mobile` (incluindo overflow horizontal, navegação por teclado, i18n ao vivo e estados de erro/sucesso).
 
 ## Do NOT
@@ -54,5 +61,7 @@ Monorepo `npm workspaces` (`packages/*` e `playground`):
 - Não adicione dependências de React, Vue, Angular, Next.js, Nuxt ou AnalogJS dentro de `New/Shareds/`.
 - Não acesse `window`, `document` ou `customElements` no escopo top-level de módulos.
 - Não duplique regras de validação, sanitização ou dicionários i18n fora de `@genovalv/core`.
-- Não coloque chamadas HTTP, tokens Auth0, secrets ou regras de backend neste repositório.
+- Não coloque chamadas HTTP, tokens Auth0 ou módulos Node/H3 dentro de `@genovalv/core`, `@genovalv/elements` ou `@genovalv/tokens` (use `@genovalv/server` apenas para lógica BFF compartilhada, sem secrets hardcoded e sem schema/regras exclusivas de um app).
 - Não edite arquivos gerados em `dist/`, `test-results/` ou `playwright-report/`.
+- Não instale Nginx/OpenSSL/mkcert no host nem versione certificados/chaves (`*.pem`, `*.key`, `*.crt`) nem credenciais do Cloudflare.
+- Não monte o cache do Nginx em bind mount do Windows (sempre MISS); mantenha em `tmpfs`.

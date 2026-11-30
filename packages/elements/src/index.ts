@@ -1,28 +1,28 @@
-import { registerCustomElement } from './register';
-import { GenovaActionButtonElement } from './components/genova-action-button';
-import { GenovaAlertBannerElement } from './components/genova-alert-banner';
-import { GenovaAuthCardElement } from './components/genova-auth-card';
-import { GenovaAuthShellElement } from './components/genova-auth-shell';
-import { GenovaFooterElement } from './components/genova-footer';
-import { GenovaHeaderElement } from './components/genova-header';
-import { GenovaMfaSelectorElement } from './components/genova-mfa-selector';
-
 export {
-  GenovaActionButtonElement,
-  GenovaAlertBannerElement,
-  GenovaAuthCardElement,
-  GenovaAuthShellElement,
-  GenovaFooterElement,
-  GenovaHeaderElement,
-  GenovaMfaSelectorElement,
-};
-
-export function registerGenovaElements(): void {
-  registerCustomElement('genova-header', GenovaHeaderElement);
-  registerCustomElement('genova-footer', GenovaFooterElement);
-  registerCustomElement('genova-auth-card', GenovaAuthCardElement);
-  registerCustomElement('genova-auth-shell', GenovaAuthShellElement);
-  registerCustomElement('genova-action-button', GenovaActionButtonElement);
-  registerCustomElement('genova-alert-banner', GenovaAlertBannerElement);
-  registerCustomElement('genova-mfa-selector', GenovaMfaSelectorElement);
-}
+  GenovaActionButtonElement, GenovaAlertBannerElement, GenovaAuthCardElement, GenovaAuthShellElement,
+  GenovaCheckboxElement, GenovaFooterElement, GenovaHeaderElement, GenovaInputElement,
+  GenovaLocaleSelectorElement, GenovaMfaSelectorElement,
+  GenovaBoxElement, GenovaPseudoBoxElement, GenovaControlBoxElement, GenovaDividerElement,
+  GenovaHeadingElement, GenovaIconElement, GenovaImageElement,
+} from './registry/base-elements';
+export {
+  GenovaButtonElement, GenovaButtonGroupElement, GenovaCloseButtonElement,
+  GenovaIconButtonElement, GenovaLinkElement,
+  GenovaInputGroupElement, GenovaNumberInputElement, GenovaTextareaElement,
+  GenovaEditableElement, GenovaFormControlElement,
+  GenovaCheckboxGroupElement, GenovaRadioElement, GenovaRadioButtonGroupElement,
+  GenovaSelectElement, GenovaSwitchElement, GenovaSliderElement,
+} from './registry/form-elements';
+export {
+  GenovaBreadcrumbElement, GenovaTabsElement, GenovaMenuElement, GenovaAccordionElement,
+  GenovaCollapseElement, GenovaAppHeaderElement,
+  GenovaAlertElement, GenovaCircularProgressElement, GenovaProgressElement, GenovaSkeletonElement,
+  GenovaSpinnerElement, GenovaLoadingStateElement, GenovaToastElement,
+  GenovaAlertDialogElement, GenovaDrawerElement, GenovaModalElement, GenovaTooltipElement,
+} from './registry/navigation-elements';
+export {
+  GenovaAvatarElement, GenovaBadgeElement, GenovaListElement, GenovaStatsElement,
+  GenovaTableElement, GenovaTagElement,
+  GenovaListToolbarElement, GenovaPaginationElement, GenovaFileDropzoneElement,
+} from './registry/data-elements';
+export { registerGenovaElements } from './element-registry';
