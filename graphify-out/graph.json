@@ -1456,7 +1456,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_default_locale",
-      "community": 0,
+      "community": 35,
       "norm_label": "default-locale.ts"
     },
     {
@@ -1556,7 +1556,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_login_translations_login_translations",
-      "community": 0,
+      "community": 91,
       "norm_label": "login_translations"
     },
     {
@@ -2006,7 +2006,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_fetch_dto",
-      "community": 3,
+      "community": 10,
       "norm_label": "http-fetch.dto.ts"
     },
     {
@@ -2026,7 +2026,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_request_init_dto",
-      "community": 3,
+      "community": 10,
       "norm_label": "http-request-init.dto.ts"
     },
     {
@@ -2036,7 +2036,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_request_init_dto_httprequestinit",
-      "community": 3,
+      "community": 10,
       "norm_label": "httprequestinit"
     },
     {
@@ -2046,7 +2046,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_response_like_dto",
-      "community": 3,
+      "community": 10,
       "norm_label": "http-response-like.dto.ts"
     },
     {
@@ -2056,7 +2056,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_response_like_dto_httpresponselike",
-      "community": 3,
+      "community": 10,
       "norm_label": "httpresponselike"
     },
     {
@@ -2066,7 +2066,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_response_like_dto_httpresponselike_json",
-      "community": 3,
+      "community": 10,
       "norm_label": ".json()"
     },
     {
@@ -2176,7 +2176,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_field_name_dto",
-      "community": 35,
+      "community": 0,
       "norm_label": "login-field-name.dto.ts"
     },
     {
@@ -2186,7 +2186,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_field_name_dto_loginfieldname",
-      "community": 35,
+      "community": 0,
       "norm_label": "loginfieldname"
     },
     {
@@ -2236,7 +2236,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_submission_input_dto",
-      "community": 81,
+      "community": 0,
       "norm_label": "login-submission-input.dto.ts"
     },
     {
@@ -2246,7 +2246,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_submission_input_dto_loginsubmissioninput",
-      "community": 81,
+      "community": 0,
       "norm_label": "loginsubmissioninput"
     },
     {
@@ -2256,7 +2256,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_translation_key_dto",
-      "community": 35,
+      "community": 0,
       "norm_label": "login-translation-key.dto.ts"
     },
     {
@@ -2266,7 +2266,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_translation_key_dto_logintranslationkey",
-      "community": 35,
+      "community": 0,
       "norm_label": "logintranslationkey"
     },
     {
@@ -2276,7 +2276,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_validation_result_dto",
-      "community": 35,
+      "community": 0,
       "norm_label": "login-validation-result.dto.ts"
     },
     {
@@ -2286,7 +2286,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_validation_result_dto_loginvalidationresult",
-      "community": 35,
+      "community": 0,
       "norm_label": "loginvalidationresult"
     },
     {
@@ -2416,7 +2416,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_supported_locale_dto",
-      "community": 0,
+      "community": 35,
       "norm_label": "supported-locale.dto.ts"
     },
     {
@@ -2426,7 +2426,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_supported_locale_dto_supportedlocale",
-      "community": 0,
+      "community": 35,
       "norm_label": "supportedlocale"
     },
     {
@@ -2686,7 +2686,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_i18n_create_translator",
-      "community": 0,
+      "community": 35,
       "norm_label": "create-translator.ts"
     },
     {
@@ -2696,7 +2696,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_core_src_domain_i18n_create_translator_createtranslator",
-      "community": 0,
+      "community": 35,
       "norm_label": "createtranslator()"
     },
     {
@@ -2706,7 +2706,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_i18n_resolve_supported_locale",
-      "community": 0,
+      "community": 35,
       "norm_label": "resolve-supported-locale.ts"
     },
     {
@@ -2716,7 +2716,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_i18n_resolve_supported_locale_resolvesupportedlocale",
-      "community": 0,
+      "community": 35,
       "norm_label": "resolvesupportedlocale()"
     },
     {
@@ -3956,7 +3956,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_validate_email",
-      "community": 0,
+      "community": 35,
       "norm_label": "validate-email.ts"
     },
     {
@@ -3996,7 +3996,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_validate_mfa_code",
-      "community": 0,
+      "community": 35,
       "norm_label": "validate-mfa-code.ts"
     },
     {
@@ -4016,7 +4016,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_validate_password",
-      "community": 0,
+      "community": 35,
       "norm_label": "validate-password.ts"
     },
     {
@@ -4316,7 +4316,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_i18n_translator_test",
-      "community": 0,
+      "community": 91,
       "norm_label": "i18n.translator.test.ts"
     },
     {
@@ -16140,20 +16140,30 @@
       "norm_label": "genova shareds (`new/shareds`)"
     },
     {
-      "label": "Pacotes (`v0.6.1`)",
+      "label": "Pacotes (`v0.6.2`)",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "readme_pacotes_v0_6_1",
+      "id": "readme_pacotes_v0_6_2",
       "community": 157,
-      "norm_label": "pacotes (`v0.6.1`)"
+      "norm_label": "pacotes (`v0.6.2`)"
+    },
+    {
+      "label": "Reaproveitamento do Management token (`Auth0Gateway`)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "readme_reaproveitamento_do_management_token_auth0gateway",
+      "community": 157,
+      "norm_label": "reaproveitamento do management token (`auth0gateway`)"
     },
     {
       "label": "Comandos",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L13",
+      "source_location": "L22",
       "_origin": "ast",
       "id": "readme_comandos",
       "community": 157,
@@ -16163,7 +16173,7 @@
       "label": "Proxy de borda local (simula\u00e7\u00e3o Cloudflare)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L27",
+      "source_location": "L36",
       "_origin": "ast",
       "id": "readme_proxy_de_borda_local_simula\u00e7\u00e3o_cloudflare",
       "community": 157,
@@ -21963,7 +21973,7 @@
       "label": "Complexity Tracking",
       "file_type": "document",
       "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
-      "source_location": "L89",
+      "source_location": "L88",
       "_origin": "ast",
       "id": "specs_015_auth0_mgmt_token_cache_plan_complexity_tracking",
       "community": 124,
@@ -22203,7 +22213,7 @@
       "label": "Out of Scope",
       "file_type": "document",
       "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
-      "source_location": "L107",
+      "source_location": "L108",
       "_origin": "ast",
       "id": "specs_015_auth0_mgmt_token_cache_spec_out_of_scope",
       "community": 58,
@@ -22220,14 +22230,14 @@
       "norm_label": "tasks.md"
     },
     {
-      "label": "Tasks: 015-auth0-mgmt-token-cache (PATCH)",
+      "label": "Tasks: 015-auth0-mgmt-token-cache (v0.6.2, PATCH)",
       "file_type": "document",
       "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_patch",
+      "id": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
       "community": 69,
-      "norm_label": "tasks: 015-auth0-mgmt-token-cache (patch)"
+      "norm_label": "tasks: 015-auth0-mgmt-token-cache (v0.6.2, patch)"
     },
     {
       "label": "Regras para todas as tarefas",
@@ -47147,7 +47157,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L13",
+      "source_location": "L22",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_comandos",
@@ -47160,17 +47170,27 @@
       "source_location": "L5",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
-      "target": "readme_pacotes_v0_6_1",
+      "target": "readme_pacotes_v0_6_2",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L27",
+      "source_location": "L36",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_proxy_de_borda_local_simula\u00e7\u00e3o_cloudflare",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "readme_pacotes_v0_6_2",
+      "target": "readme_reaproveitamento_do_management_token_auth0gateway",
       "confidence_score": 1.0
     },
     {
@@ -52707,7 +52727,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "specs/015-auth0-mgmt-token-cache/plan.md",
-      "source_location": "L89",
+      "source_location": "L88",
       "weight": 1.0,
       "source": "specs_015_auth0_mgmt_token_cache_plan_implementation_plan_cache_do_token_administrativo_do_auth0",
       "target": "specs_015_auth0_mgmt_token_cache_plan_complexity_tracking",
@@ -52917,7 +52937,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "specs/015-auth0-mgmt-token-cache/spec.md",
-      "source_location": "L107",
+      "source_location": "L108",
       "weight": 1.0,
       "source": "specs_015_auth0_mgmt_token_cache_spec_feature_specification_cache_do_token_administrativo_do_auth0",
       "target": "specs_015_auth0_mgmt_token_cache_spec_out_of_scope",
@@ -53030,7 +53050,7 @@
       "source_location": "L1",
       "weight": 1.0,
       "source": "specs_015_auth0_mgmt_token_cache_tasks",
-      "target": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_patch",
+      "target": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
       "confidence_score": 1.0
     },
     {
@@ -53039,7 +53059,7 @@
       "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
       "source_location": "L20",
       "weight": 1.0,
-      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_patch",
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
       "target": "specs_015_auth0_mgmt_token_cache_tasks_0_branch",
       "confidence_score": 1.0
     },
@@ -53049,7 +53069,7 @@
       "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
       "source_location": "L124",
       "weight": 1.0,
-      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_patch",
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
       "target": "specs_015_auth0_mgmt_token_cache_tasks_dependencies_execution_order",
       "confidence_score": 1.0
     },
@@ -53059,7 +53079,7 @@
       "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
       "source_location": "L136",
       "weight": 1.0,
-      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_patch",
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
       "target": "specs_015_auth0_mgmt_token_cache_tasks_implementation_strategy",
       "confidence_score": 1.0
     },
@@ -53069,7 +53089,7 @@
       "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
       "source_location": "L132",
       "weight": 1.0,
-      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_patch",
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
       "target": "specs_015_auth0_mgmt_token_cache_tasks_parallel_opportunities",
       "confidence_score": 1.0
     },
@@ -53079,7 +53099,7 @@
       "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
       "source_location": "L30",
       "weight": 1.0,
-      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_patch",
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
       "target": "specs_015_auth0_mgmt_token_cache_tasks_phase_1_setup",
       "confidence_score": 1.0
     },
@@ -53089,7 +53109,7 @@
       "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
       "source_location": "L37",
       "weight": 1.0,
-      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_patch",
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
       "target": "specs_015_auth0_mgmt_token_cache_tasks_phase_2_us1_reaproveitar_a_credencial_v\u00e1lida_p1_mvp",
       "confidence_score": 1.0
     },
@@ -53099,7 +53119,7 @@
       "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
       "source_location": "L62",
       "weight": 1.0,
-      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_patch",
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
       "target": "specs_015_auth0_mgmt_token_cache_tasks_phase_3_us2_pedidos_simult\u00e2neos_p2",
       "confidence_score": 1.0
     },
@@ -53109,7 +53129,7 @@
       "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
       "source_location": "L73",
       "weight": 1.0,
-      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_patch",
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
       "target": "specs_015_auth0_mgmt_token_cache_tasks_phase_4_us3_falhas_e_respostas_incompletas_p3",
       "confidence_score": 1.0
     },
@@ -53119,7 +53139,7 @@
       "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
       "source_location": "L94",
       "weight": 1.0,
-      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_patch",
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
       "target": "specs_015_auth0_mgmt_token_cache_tasks_phase_5_polish_pr\u00e9_pr_e_release",
       "confidence_score": 1.0
     },
@@ -53129,7 +53149,7 @@
       "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
       "source_location": "L114",
       "weight": 1.0,
-      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_patch",
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
       "target": "specs_015_auth0_mgmt_token_cache_tasks_phase_6_commit_final_e_pr",
       "confidence_score": 1.0
     },
@@ -53139,7 +53159,7 @@
       "source_file": "specs/015-auth0-mgmt-token-cache/tasks.md",
       "source_location": "L10",
       "weight": 1.0,
-      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_patch",
+      "source": "specs_015_auth0_mgmt_token_cache_tasks_tasks_015_auth0_mgmt_token_cache_v0_6_2_patch",
       "target": "specs_015_auth0_mgmt_token_cache_tasks_regras_para_todas_as_tarefas",
       "confidence_score": 1.0
     },
@@ -53155,5 +53175,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "9be1c439965ed949bf809de75cfcadef5c4eea51"
+  "built_at_commit": "1fe45b06b18187afeb2edb331007fba4038fc285"
 }

@@ -1,4 +1,4 @@
-# Tasks: 015-auth0-mgmt-token-cache (PATCH)
+# Tasks: 015-auth0-mgmt-token-cache (v0.6.2, PATCH)
 
 **Input**: [spec.md](spec.md), [plan.md](plan.md), [research.md](research.md),
 [data-model.md](data-model.md), [contrato](contracts/management-token-contract.md),
@@ -93,19 +93,19 @@ testes de US3 passaram sem mudar o código. Testes divididos em `management-toke
 
 ## Phase 5: Polish, pré-PR e release
 
-- [ ] T012 Verificar o limite de 100 linhas nos arquivos de código criados ou alterados,
+- [X] T012 Verificar o limite de 100 linhas nos arquivos de código criados ou alterados,
   ausência de `any`, ausência de log do token e nenhum export novo em `server/src/index.ts`
-- [ ] T013 Atualizar `README.md`: cabeçalho de versão e descrição do reaproveitamento do
+- [X] T013 Atualizar `README.md`: cabeçalho de versão e descrição do reaproveitamento do
   Management token (memória por instância, margem de 5 minutos, efeito em serverless; mudança de
   scopes ou revogação só vale após renovação ou reinício)
-- [ ] T014 Atualizar a branch a partir da `develop` e definir a versão **SemVer PATCH** sobre a
+- [X] T014 Atualizar a branch a partir da `develop` e definir a versão **SemVer PATCH** sobre a
   versão dela (`0.7.0 → 0.7.1` se a `014` já estiver mergeada, senão `0.6.1 → 0.6.2`; qualquer
   outra versão: perguntar ao usuário). Aplicar com `/devops-security-agent-skills-semantic-versioning`
   em `package.json`, `packages/{core,tokens,elements,server}/package.json`,
   `playground/package.json`, dependências internas `@genovalv/*` (inclusive `peerDependencies`),
   cabeçalho do `README.md` e `package-lock.json` (via `npm install`); confirmar que não resta
   referência interna à versão anterior. Alinhar o número no título e no texto desta spec
-- [ ] T015 Rodar `npm run build`, `npm run test:coverage` e `npm run test:e2e`; empacotar
+- [X] T015 Rodar `npm run build`, `npm run test:coverage` e `npm run test:e2e`; empacotar
   `@genovalv/core` e `@genovalv/server` com `npm pack` em `dist/tarballs/`; rodar
   `graphify update .`
 

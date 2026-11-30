@@ -1,16 +1,16 @@
-# Graph Report - 015-auth0-mgmt-token-cache  (2026-11-28)
+# Graph Report - 015-auth0-mgmt-token-cache  (2026-11-30)
 
 ## Corpus Check
-- 459 files · ~183,837 words
+- 459 files · ~183,924 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 2233 nodes · 2963 edges · 239 communities (198 shown, 41 thin omitted)
+- 2234 nodes · 2964 edges · 239 communities (198 shown, 41 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 10 edges (avg confidence: 0.5)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `9be1c439`
+- Built from commit: `1fe45b06`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -268,8 +268,8 @@
 ## Communities (239 total, 41 thin omitted)
 
 ### Community 0 - "types.ts"
-Cohesion: 0.42
-Nodes (4): LOGIN_TRANSLATIONS, SupportedLocale, createTranslator(), resolveSupportedLocale()
+Cohesion: 0.46
+Nodes (4): LoginFieldName, LoginSubmissionInput, LoginTranslationKey, LoginValidationResult
 
 ### Community 1 - "index.ts"
 Cohesion: 0.10
@@ -280,8 +280,8 @@ Cohesion: 0.05
 Nodes (38): 0. Branch, 1.1 Commit Group — Setup, 2.1 Commit Group — Foundational, 3.1 Commit Group — US1, 4.1 Commit Group — US2, 5.1 Commit Group — US3, 6.1 Commit Group — US4, 7.1 Commit Group — Resiliência (+30 more)
 
 ### Community 3 - "Custom Elements Catalog"
-Cohesion: 0.07
-Nodes (21): BaseLoginAuthUseCase, BaseLogoutAuthUseCase, BaseRefreshSessionUseCase, AuthResult, AuthenticatedMeResponse, HttpAuthRoutes, HttpFetch, HttpRequestInit (+13 more)
+Cohesion: 0.08
+Nodes (19): BaseLoginAuthUseCase, BaseLogoutAuthUseCase, BaseRefreshSessionUseCase, AuthResult, AuthenticatedMeResponse, HttpAuthRoutes, HttpFetch, AuthSession (+11 more)
 
 ### Community 4 - "main.ts"
 Cohesion: 0.08
@@ -308,8 +308,8 @@ Cohesion: 0.07
 Nodes (25): Constitution Check, Documentation (this feature), Implementation Plan: Shared Cleanup, GENOVA_BRAND_NAME & Cloudflare Edge Proxy (v0.4.0), Migration Strategy (`worktrees/feature-cloudflare-edge-proxy` → `feature/010-shared-cleanup-and-edge-proxy`), Project Structure, Source Code Affected (`New/Shareds/`), Summary, Technical Context (+17 more)
 
 ### Community 10 - "package.json"
-Cohesion: 0.10
-Nodes (9): BASE_MODULE_CATALOG, BaseModuleCatalogEntry, SubmissionState, resolveEffectiveModules(), AuthCookieConfig, IHashService, OAuthCallbackOutcome, PasswordLoginInput (+1 more)
+Cohesion: 0.09
+Nodes (11): BASE_MODULE_CATALOG, BaseModuleCatalogEntry, HttpRequestInit, HttpResponseLike, SubmissionState, resolveEffectiveModules(), AuthCookieConfig, IHashService (+3 more)
 
 ### Community 11 - "compilerOptions"
 Cohesion: 0.07
@@ -408,8 +408,8 @@ Cohesion: 0.12
 Nodes (15): 1. Initialize Convergence Context, 2. Load Artifacts (Progressive Disclosure), 3. Build the Intent Inventory, 4. Assess the Codebase and Classify Findings, 5. Assign Severity, 6. Present the In-Session Findings Summary, 7. Append Convergence Tasks (or report converged), 8. Provide Next Actions (Handoff) (+7 more)
 
 ### Community 35 - "[CHECKLIST TYPE] Checklist: [FEATURE NAME]"
-Cohesion: 0.22
-Nodes (12): MFA_GUIDANCE_MAP, LoginFieldName, LoginTranslationKey, LoginValidationResult, formatMfaCodeDisplay(), getMfaGuidance(), normalizeEmail(), sanitizeMfaCode() (+4 more)
+Cohesion: 0.24
+Nodes (12): MFA_GUIDANCE_MAP, SupportedLocale, createTranslator(), resolveSupportedLocale(), formatMfaCodeDisplay(), getMfaGuidance(), normalizeEmail(), sanitizeMfaCode() (+4 more)
 
 ### Community 41 - "check-prerequisites.ps1"
 Cohesion: 0.33
@@ -548,8 +548,8 @@ Cohesion: 0.31
 Nodes (4): DEFAULT_LOGIN_CONTEXT, LoginContextConfiguration, LoginLink, MfaMode
 
 ### Community 81 - "Quickstart: validar a borda local"
-Cohesion: 0.47
-Nodes (4): LoginRawInput, LoginSubmissionInput, MfaGuidance, MfaMethod
+Cohesion: 0.61
+Nodes (3): LoginRawInput, MfaGuidance, MfaMethod
 
 ### Community 82 - "GenovaAvatarElement"
 Cohesion: 0.06
@@ -580,8 +580,8 @@ Cohesion: 0.19
 Nodes (7): Data Model: 014-table-avatar-evolution, Foto (`dtos/photo.dto.ts`), Paginação, Tabela (`dtos/data-table.dto.ts`), Cenários no Storybook, Comandos (a partir de `New/Shareds/`, na worktree), Quickstart: validação da 014-table-avatar-evolution
 
 ### Community 91 - "genova-badge.ts"
-Cohesion: 0.50
-Nodes (4): LOGIN_TRANSLATIONS_EN, LOGIN_TRANSLATIONS_ES, LOGIN_TRANSLATIONS_PT, LoginDictionary
+Cohesion: 0.36
+Nodes (5): LOGIN_TRANSLATIONS_EN, LOGIN_TRANSLATIONS_ES, LOGIN_TRANSLATIONS, LOGIN_TRANSLATIONS_PT, LoginDictionary
 
 ### Community 92 - "genova-list.ts"
 Cohesion: 0.18
@@ -828,8 +828,8 @@ Cohesion: 0.29
 Nodes (6): Completion Report, Done When, Mandatory Post-Execution Hooks, Outline, Pre-Execution Checks, User Input
 
 ### Community 157 - "Genova Shareds (`New/Shareds`)"
-Cohesion: 0.40
-Nodes (4): Comandos, Genova Shareds (`New/Shareds`), Pacotes (`v0.6.1`), Proxy de borda local (simulação Cloudflare)
+Cohesion: 0.33
+Nodes (5): Comandos, Genova Shareds (`New/Shareds`), Pacotes (`v0.6.2`), Proxy de borda local (simulação Cloudflare), Reaproveitamento do Management token (`Auth0Gateway`)
 
 ### Community 159 - "genova-radio.ts"
 Cohesion: 0.25
@@ -1010,6 +1010,6 @@ _Questions this graph is uniquely positioned to answer:_
 - **Should `Tasks: Shared Login Foundation & Base Components` be split into smaller, more focused modules?**
   _Cohesion score 0.05263157894736842 - nodes in this community are weakly interconnected._
 - **Should `Custom Elements Catalog` be split into smaller, more focused modules?**
-  _Cohesion score 0.07192460317460317 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0822746521476104 - nodes in this community are weakly interconnected._
 - **Should `main.ts` be split into smaller, more focused modules?**
   _Cohesion score 0.08115942028985507 - nodes in this community are weakly interconnected._

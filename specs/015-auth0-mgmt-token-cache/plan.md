@@ -80,8 +80,7 @@ privado de `Auth0Gateway`; o construtor não muda.
 
 ## Versionamento e entrega
 
-- PATCH sobre a versão da `develop` no início da implementação (`0.7.1` se a `014` já estiver
-  mergeada, senão `0.6.2`).
+- PATCH `0.6.1 → 0.6.2` (a `014` não estava na `develop` na implementação).
 - Se a `014` for mergeada depois da criação desta branch, atualizar a branch a partir da
   `develop` e refazer o cálculo da versão antes do PR.
 - O Admin consome o novo `.tgz` em change própria no repositório dele.

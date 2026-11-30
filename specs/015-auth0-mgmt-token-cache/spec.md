@@ -102,7 +102,8 @@ Como mantenedor, quero que o comportamento de erro continue igual ao atual, para
 - A margem de 5 minutos é fixa, não configurável.
 - Não há operação manual para limpar a credencial guardada, nem nova tentativa automática quando uma chamada administrativa a recusa. Reiniciar ou publicar de novo o app descarta a credencial.
 - Pelo código atual, a verificação de login do Admin pode pedir a credencial quando o JWT não traz os dados de setup, ou quando o e-mail verificado não é obtido por outro meio. A frequência real no ambiente publicado não foi medida.
-- A versão é um incremento **PATCH** sobre a versão presente na `develop` no momento da implementação: `0.7.1` se a `014` (que prevê `0.7.0`) já tiver sido mergeada, senão `0.6.2`.
+- Versão **PATCH** `0.6.1 → 0.6.2`: a `014` (que prevê `0.7.0`) não estava na `develop` no momento
+  da implementação.
 
 ## Out of Scope
 
