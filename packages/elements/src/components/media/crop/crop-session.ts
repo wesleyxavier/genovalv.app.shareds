@@ -1,10 +1,17 @@
 import type { ReactiveController, ReactiveControllerHost } from 'lit';
 import {
-  buildCropFileName, resolveCropMimeType, type PhotoCropResult, type PhotoRejectReason,
+  buildCropFileName, resolveCropMimeType, type PhotoCropResult, type PhotoOutputMimeType,
+  type PhotoRejectReason,
 } from '@genovalv/core';
 import { INITIAL_VIEW, toCropRect, type CropView } from './crop-gestures';
 import { cropImage } from './image-processing';
 import { intakePhoto } from './photo-intake';
+
+export interface CropOutput {
+  resolveMimeType: (inputMimeType: string) => PhotoOutputMimeType;
+  /** Fixed side of the exported square; when absent the crop is never upscaled. */
+  size?: number;
+}
 
 /** State of one photo choice: the decoded bitmap, its framing and the last rejection. */
 export class CropSession implements ReactiveController {
@@ -16,7 +23,10 @@ export class CropSession implements ReactiveController {
   private mimeType = '';
   private token = 0;
 
-  constructor(private readonly host: ReactiveControllerHost) {
+  constructor(
+    private readonly host: ReactiveControllerHost,
+    private readonly output: CropOutput = { resolveMimeType: resolveCropMimeType },
+  ) {
     host.addController(this);
   }
 
@@ -63,8 +73,9 @@ export class CropSession implements ReactiveController {
     const { bitmap, token } = this;
     if (!bitmap || this.busy) return null;
     this.busy = true;
-    const rect = toCropRect(bitmap, this.view);
-    const mimeType = resolveCropMimeType(this.mimeType);
+    const framed = toCropRect(bitmap, this.view);
+    const rect = { ...framed, outputSize: this.output.size ?? framed.outputSize };
+    const mimeType = this.output.resolveMimeType(this.mimeType);
     const blob = await cropImage(bitmap, rect, mimeType);
     if (token !== this.token) return null;
     return {

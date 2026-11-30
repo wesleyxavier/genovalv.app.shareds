@@ -89,7 +89,7 @@ describe('genova-table rich cells', () => {
   it('gives icon actions an accessible name', async () => {
     const el = await mount({ columns, rows: [row] });
     expect(findAll(el, 'button.icon-btn').map((b) => b.getAttribute('aria-label')))
-      .toEqual(['Editar', 'Excluir']);
+      .toEqual(['Editar', 'Excluir (indisponível)']);
   });
 
   it('emits genova-row-action from icons and cell buttons, never from disabled ones', async () => {

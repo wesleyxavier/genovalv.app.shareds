@@ -64,4 +64,10 @@ export type LoginTranslationKey =
   | 'avatar.uploading'
   | 'avatar.uploadSuccess'
   | 'avatar.uploadError'
-  | 'avatar.loading';
+  | 'avatar.loading'
+  | 'table.unavailable'
+  | 'toast.close'
+  | 'imageCrop.moveHint'
+  | 'imageCrop.zoom'
+  | 'imageCrop.cancel'
+  | 'imageCrop.confirm';

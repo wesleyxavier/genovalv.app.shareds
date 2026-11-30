@@ -1,5 +1,6 @@
-import { LitElement, css, html } from 'lit';
+import { LitElement, css, html, nothing } from 'lit';
 import { property } from 'lit/decorators.js';
+import { createTranslator } from '@genovalv/core';
 import { etapa1BaseStyles } from '../../styles/etapa1-base.css';
 
 export class GenovaToastElement extends LitElement {
@@ -14,10 +15,13 @@ export class GenovaToastElement extends LitElement {
       }
       .toast[data-status='success'] { background: var(--gnv-status-success-text, #1f5c4a); }
       .toast[data-status='error'] { background: var(--gnv-error, #bc3737); }
+      .title { display: block; }
       button { border: 0; background: transparent; color: inherit; cursor: pointer; font-size: 0.875rem; }
     `,
   ];
 
+  @property({ type: String }) override title = '';
+  @property({ type: String }) locale = 'pt-BR';
   @property({ type: String }) message = '';
   @property({ type: String }) status: 'info' | 'success' | 'error' = 'info';
   @property({ type: Boolean }) open = true;
@@ -26,8 +30,11 @@ export class GenovaToastElement extends LitElement {
     if (!this.open) return html``;
     return html`
       <div class="toast" role="status" data-status=${this.status}>
-        <span>${this.message}<slot></slot></span>
-        <button type="button" aria-label="Fechar" @click=${() => {
+        <div>
+          ${this.title ? html`<strong class="title">${this.title}</strong>` : nothing}
+          <span>${this.message}<slot></slot></span>
+        </div>
+        <button type="button" aria-label=${createTranslator(this.locale)('toast.close')} @click=${() => {
           this.open = false;
           this.dispatchEvent(new CustomEvent('genova-close', { bubbles: true, composed: true }));
         }}>✕</button>

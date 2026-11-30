@@ -24,5 +24,7 @@ export {
   GenovaAvatarElement, GenovaBadgeElement, GenovaListElement, GenovaStatsElement,
   GenovaTableElement, GenovaTagElement,
   GenovaListToolbarElement, GenovaPaginationElement, GenovaFileDropzoneElement,
+  GenovaImageCropperElement,
 } from './registry/data-elements';
+export type { PhotoCropResult, PhotoRejectReason } from '@genovalv/core';
 export { registerGenovaElements } from './element-registry';
