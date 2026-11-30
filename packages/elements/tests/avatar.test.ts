@@ -1,5 +1,5 @@
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest';
-import { registerGenovaElements } from '../src';
+import { GenovaAvatarElement, registerGenovaElements } from '../src';
 import { all, dropEvent, find, imageFile, mountAvatar, text } from './avatar.fixtures';
 
 const dialogOf = (el: Awaited<ReturnType<typeof mountAvatar>>) =>
@@ -71,6 +71,16 @@ describe('genova-avatar display and upload states', () => {
   it('exposes the size to the badges and marks, not only to the circle', async () => {
     const el = await mountAvatar({ editable: true, size: 72 });
     expect(find(el, '.root')?.getAttribute('style')).toContain('--gnv-avatar-size:72px');
+  });
+
+  it.each([72, 36, 32, 24])('stays circular and readable at %i px', async (size) => {
+    for (const src of ['', 'a.png']) {
+      const el = await mountAvatar({ name: 'Admin Demo', size, src });
+      expect(find(el, '.avatar')?.getAttribute('style')).toContain(`width:${size}px;height:${size}px`);
+      expect(find(el, '.root')?.getAttribute('style')).toContain(`--gnv-avatar-size:${size}px`);
+    }
+    const css = (GenovaAvatarElement.styles as Array<{ cssText: string }>).map((s) => s.cssText).join('');
+    expect(css).toContain('max(0.5625rem, calc(var(--gnv-avatar-size, 40px) * 0.35))');
   });
 
   it('shows the camera badge only from 48 px', async () => {

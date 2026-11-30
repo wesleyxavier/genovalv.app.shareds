@@ -62,10 +62,16 @@ export const appHeaderLayoutStyles = css`
     font-size: 0.625rem; font-weight: 700; display: inline-flex; align-items: center; justify-content: center;
   }
   .avatar-btn {
-    width: 2.25rem; height: 2.25rem; border-radius: 9999px; border: 0; cursor: pointer;
-    background: var(--gnv-primary, #715faf); color: #ffffff;
-    font-family: inherit; font-size: 0.75rem; font-weight: 700;
+    width: 36px; height: 36px; padding: 0; border-radius: 9999px; border: 0;
+    cursor: pointer; background: transparent;
     display: inline-flex; align-items: center; justify-content: center;
+  }
+  /* No ring at rest, light on hover, strong while the menu is open. */
+  .avatar-btn:hover {
+    box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px var(--gnv-primary-border, #cfc4f5);
+  }
+  .avatar-btn[aria-expanded='true'] {
+    box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px var(--gnv-primary, #715faf);
   }
   .mobile-toggle {
     display: none; width: 2.25rem; height: 2.25rem; border-radius: 0.5rem;

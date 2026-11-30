@@ -44,3 +44,34 @@ const simulated = (outcome: 'success' | 'error'): Story => ({
 
 export const SimulatedSuccess: Story = simulated('success');
 export const SimulatedFailure: Story = simulated('error');
+
+const pair = (size: number) => html`
+  <span style="display:inline-flex;gap:0.75rem;align-items:center;">
+    <genova-avatar size=${size} name="Admin Demo" src=${SAMPLE_PHOTO}></genova-avatar>
+    <genova-avatar size=${size} name="Admin Demo"></genova-avatar>
+  </span>`;
+
+export const Sizes: Story = {
+  render: () => frame([
+    stateCard("72 px", "Meu perfil", pair(72)), stateCard("36 px", "Menu superior", pair(36)),
+    stateCard("32 px", "Listas", pair(32)), stateCard("24 px", "Compacto", pair(24)),
+  ]),
+};
+
+const menuHeader = (title: string, open: boolean) => html`
+  <figure data-state=${title} style="margin:0;">
+    <figcaption><strong>${title}</strong></figcaption>
+    <div style="min-height:${open ? "14rem" : "auto"};">
+      <genova-app-header user-name="Admin Demo" user-avatar-src=${SAMPLE_PHOTO}
+        .userMenuOpen=${open} .userMenuItems=${[{ id: "logout", label: "Sair", icon: "logout" }]}>
+      </genova-app-header>
+    </div>
+  </figure>`;
+
+export const TopMenu: Story = {
+  render: () => frame(html`<div style="display:grid;gap:1.5rem;width:100%;">
+    ${menuHeader("Normal", false)}
+    ${menuHeader("Mouse em cima (passe o mouse no avatar)", false)}
+    ${menuHeader("Menu aberto", true)}
+  </div>`),
+};

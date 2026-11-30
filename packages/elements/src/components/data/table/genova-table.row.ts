@@ -9,19 +9,21 @@ export interface TableBodyRow {
   withActions: boolean;
   selection: TemplateResult | null;
   selected: boolean;
+  actionsLabel: string;
   onAction: (actionId: string) => void;
 }
 
 export function renderRow(data: TableBodyRow): TemplateResult {
   const { row, onAction } = data;
-  return html`<tr data-row=${row.id} data-selected=${data.selected}>
-    ${data.selection ? html`<td class="select">${data.selection}</td>` : nothing}
+  return html`<tr role="row" data-row=${row.id} data-selected=${data.selected}>
+    ${data.selection ? html`<td class="select" role="cell">${data.selection}</td>` : nothing}
     ${data.columns.map((column) => html`
-      <td data-column=${column.id} data-align=${column.align ?? 'start'}>
+      <td role="cell" data-column=${column.id} data-label=${column.label}
+        data-align=${column.align ?? 'start'}>
         ${renderCell(row.cells[column.id], onAction)}
       </td>`)}
     ${data.withActions
-      ? html`<td class="actions">${renderRowActions(row.actions ?? [], onAction)}</td>`
+      ? html`<td role="cell" class="actions" data-label=${data.actionsLabel}>${renderRowActions(row.actions ?? [], onAction)}</td>`
       : nothing}
   </tr>`;
 }

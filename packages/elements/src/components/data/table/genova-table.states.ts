@@ -24,7 +24,7 @@ function renderContent(t: Translate, row: TableStateRow): TemplateResult {
 
 /** One row spanning the table: loading, error, or ready without rows. */
 export function renderStateRow(t: Translate, row: TableStateRow): TemplateResult {
-  return html`<tr class="state-row" data-state=${row.state}>
-    <td colspan=${row.columnCount}><div class="state">${renderContent(t, row)}</div></td>
+  return html`<tr class="state-row" role="row" data-state=${row.state}>
+    <td role="cell" colspan=${row.columnCount}><div class="state">${renderContent(t, row)}</div></td>
   </tr>`;
 }

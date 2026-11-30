@@ -232,38 +232,38 @@ Depende de US1, US2 e US3.
 
 ### Testes primeiro
 
-- [ ] T036 [P] [US4] Criar `el/tests/data-table.mobile.test.ts`: papéis ARIA explícitos de
+- [X] T036 [P] [US4] Criar `el/tests/data-table.mobile.test.ts`: papéis ARIA explícitos de
   tabela, linha, cabeçalho e célula; `data-label` por célula; barra do modo cartão com
   ordenação e "selecionar todas" que emite os mesmos eventos
-- [ ] T037 [P] [US4] Ampliar `el/tests/app-header.test.ts`: o botão `user-avatar-btn` contém
+- [X] T037 [P] [US4] Ampliar `el/tests/app-header.test.ts`: o botão `user-avatar-btn` contém
   `genova-avatar` com `size` 36, `decorative` e `initials` (respeita `userInitials`);
   `user-avatar-src` repassa `src`; funciona registrando só o header; contratos atuais mantidos
-- [ ] T038 [P] [US4] Ampliar `el/tests/avatar.test.ts` para 72, 36, 32 e 24 px, com foto e
+- [X] T038 [P] [US4] Ampliar `el/tests/avatar.test.ts` para 72, 36, 32 e 24 px, com foto e
   iniciais, com fonte proporcional e legível
 
 ### Implementação
 
-- [ ] T039 [US4] Criar `el/src/components/data/table/genova-table.mobile.styles.ts` com
+- [X] T039 [US4] Criar `el/src/components/data/table/genova-table.mobile.styles.ts` com
   `@media (max-width: 767.98px)` (cartões com rótulo) e `genova-table.mobile-bar.ts`
-- [ ] T040 [US4] Ajustar a proporção das iniciais por tamanho em
+- [X] T040 [US4] Ajustar a proporção das iniciais por tamanho em
   `el/src/components/data/avatar/avatar.styles.ts` e `avatar.template.ts`
-- [ ] T041 [US4] Adicionar `userAvatarSrc` (`user-avatar-src`, `string`, vazio) em
+- [X] T041 [US4] Adicionar `userAvatarSrc` (`user-avatar-src`, `string`, vazio) em
   `el/src/components/navigation/app-header/genova-app-header.ts`, repassar por
   `genova-app-header-right.ts`, renderizar `genova-avatar` em `genova-app-header-user.ts`
   (garantindo o registro) e, em `genova-app-header.styles.ts`, anéis: sem anel em repouso,
   claro em `:hover`, forte em `[aria-expanded="true"]`, sem selo de câmera
-- [ ] T042 [US4] Adicionar stories dos 4 tamanhos e dos 3 estados de menu em
+- [X] T042 [US4] Adicionar stories dos 4 tamanhos e dos 3 estados de menu em
   `playground/src/stories/flows/profile-photo.stories.ts`
-- [ ] T043 [US4] Criar `playground/e2e/table-and-avatar.spec.ts` (desktop e mobile): listagem e
+- [X] T043 [US4] Criar `playground/e2e/table-and-avatar.spec.ts` (desktop e mobile): listagem e
   eventos; 390 px sem rolagem horizontal da página; histórias 1 a 3 só por teclado; troca de
   foto com recorte real em canvas, Esc e retorno do foco; imagem JPEG com EXIF rotacionado e
   arquivo corrompido (fixtures sintéticas em `playground/e2e/fixtures/`); textos em en-US e
   es-ES
-- [ ] T044 [US4] Rodar `npm run build`, `npm run test:coverage` e `npm run test:e2e`
+- [X] T044 [US4] Rodar `npm run build`, `npm run test:coverage` e `npm run test:e2e`
 
 ### Commit do grupo US4
 
-- [ ] T045 [US4] Pedir autorização e então `git commit` + `git push`
+- [X] T045 [US4] Pedir autorização e então `git commit` + `git push`
 
 ---
 

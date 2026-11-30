@@ -2,21 +2,22 @@ import { LitElement, html, type PropertyValues } from 'lit';
 import { property } from 'lit/decorators.js';
 import {
   createTranslator, headerSelectionState, nextSort, normalizeColumns, normalizeRows,
-  pruneSelection, type TableColumn, type TableRow, type TableSort, type TableViewState,
+  type TableColumn, type TableRow, type TableSort, type TableViewState,
 } from '@genovalv/core';
 import { etapa1BaseStyles } from '../../../styles/etapa1-base.css';
 import { tableActionStyles } from './genova-table.actions.styles';
 import { renderBody } from './genova-table.body';
 import { tableCellStyles } from './genova-table.cells.styles';
-import { renderHeader } from './genova-table.header';
-import { renderSelectionBox, toggleAll } from './genova-table.selection';
+import { renderHeader, type TableHeader } from './genova-table.header';
+import { renderMobileBar } from './genova-table.mobile-bar';
+import { tableMobileStyles } from './genova-table.mobile.styles';
+import { prunedOnRowsChange, renderSelectionBox, toggleAll } from './genova-table.selection';
 import { tableStateStyles } from './genova-table.states.styles';
 import { tableStyles } from './genova-table.styles';
 
 export class GenovaTableElement extends LitElement {
-  static override styles = [
-    etapa1BaseStyles, tableStyles, tableCellStyles, tableActionStyles, tableStateStyles,
-  ];
+  static override styles = [etapa1BaseStyles, tableStyles, tableCellStyles, tableActionStyles,
+    tableStateStyles, tableMobileStyles];
 
   @property({ type: Array }) columns: Array<string | TableColumn> = [];
   @property({ type: Array }) rows: Array<string[] | TableRow> = [];
@@ -38,14 +39,16 @@ export class GenovaTableElement extends LitElement {
     this.emit('genova-selection-change', { selectedIds });
   }
 
+  private sortBy(columnId: string): void {
+    this.sort = nextSort(this.sort, columnId);
+    this.emit('genova-sort-change', { ...this.sort });
+  }
+
   protected override willUpdate(changed: PropertyValues<this>): void {
     if (!changed.has('rows')) return;
-    // The first empty `rows` must not wipe a selection preset before the data arrives.
-    const previous = changed.get('rows') as unknown[] | undefined;
-    if (this.rows.length === 0 && !previous?.length) return;
-    const ids = normalizeRows(this.rows, normalizeColumns(this.columns)).map((row) => row.id);
-    const selectedIds = pruneSelection(ids, this.selectedIds);
-    if (selectedIds.length === this.selectedIds.length) return;
+    const previous = (changed.get('rows') as unknown[] | undefined)?.length ?? 0;
+    const selectedIds = prunedOnRowsChange(this.rows, this.columns, previous, this.selectedIds);
+    if (!selectedIds) return;
     this.selectedIds = selectedIds;
     this.pruned = true;
   }
@@ -68,24 +71,22 @@ export class GenovaTableElement extends LitElement {
       state: headerSelectionState(ids, this.selectedIds),
       onToggle: () => this.select(toggleAll(ids, this.selectedIds)),
     }) : null;
+    const header: TableHeader = {
+      columns, withActions, sort: this.sort, selection: selectAll,
+      onSort: (columnId) => this.sortBy(columnId),
+    };
     return html`
       <div class="card">
+        ${renderMobileBar(t, header)}
         <div class="scroll">
-          <table aria-busy=${this.state === 'loading' ? 'true' : 'false'}>
-            ${renderHeader(t, {
-              columns, withActions, sort: this.sort, selection: selectAll,
-              onSort: (columnId) => {
-                this.sort = nextSort(this.sort, columnId);
-                this.emit('genova-sort-change', { ...this.sort });
-              },
-            })}
-            <tbody>
+          <table role="table" aria-busy=${this.state === 'loading' ? 'true' : 'false'}>
+            ${renderHeader(t, header)}
+            <tbody role="rowgroup">
               ${renderBody(t, {
                 rows: visible, columns, withActions,
                 selectable: this.selectable, selectedIds: this.selectedIds,
                 state: this.state, emptyMessage: this.emptyMessage, errorMessage: this.errorMessage,
-                onRetry: () => this.emit('genova-retry', {}),
-                onSelect: (selectedIds) => this.select(selectedIds),
+                onRetry: () => this.emit('genova-retry', {}), onSelect: (ids) => this.select(ids),
                 onAction: (rowId, actionId) => this.emit('genova-row-action', { rowId, actionId }),
               })}
             </tbody>

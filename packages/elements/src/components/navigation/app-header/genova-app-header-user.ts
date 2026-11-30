@@ -1,10 +1,16 @@
 import { html, type TemplateResult } from 'lit';
 import type { AppHeaderUserMenuItem } from '@genovalv/core';
+import { registerCustomElement } from '../../../register';
+import { GenovaAvatarElement } from '../../data/avatar/genova-avatar';
 import { renderChevronRightIcon, renderUserMenuIcon } from './genova-app-header.icons';
+
+// The header must work when registered on its own.
+registerCustomElement('genova-avatar', GenovaAvatarElement);
 
 export interface UserPopoverProps {
   open: boolean;
   initials: string;
+  avatarSrc: string;
   userName: string;
   userEmail: string;
   menuItems: readonly AppHeaderUserMenuItem[];
@@ -51,7 +57,8 @@ export function renderUserPopover(
     <div class="user-wrap user-desktop">
       <button type="button" class="avatar-btn" data-testid="user-avatar-btn"
         aria-label="Menu do usuário" aria-haspopup="menu" aria-expanded=${String(props.open)}
-        @click=${onToggle}>${props.initials}</button>
+        @click=${onToggle}><genova-avatar size="36" decorative name=${props.userName || 'Usuário'}
+          .src=${props.avatarSrc} .initials=${props.initials}></genova-avatar></button>
       ${props.open
         ? html`
             <div class="popover" role="menu" aria-label="Opções da conta">

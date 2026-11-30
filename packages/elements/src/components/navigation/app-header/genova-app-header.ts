@@ -25,6 +25,7 @@ export class GenovaAppHeaderElement extends LitElement {
     userName: { type: String, attribute: 'user-name' },
     userEmail: { type: String, attribute: 'user-email' },
     userInitials: { type: String, attribute: 'user-initials' },
+    userAvatarSrc: { type: String, attribute: 'user-avatar-src' },
     userMenuItems: { type: Array, attribute: 'user-menu-items' },
     openDropdownId: { state: true },
     userMenuOpen: { state: true },
@@ -42,6 +43,7 @@ export class GenovaAppHeaderElement extends LitElement {
   userName = '';
   userEmail = '';
   userInitials = '';
+  userAvatarSrc = '';
   userMenuItems: readonly AppHeaderUserMenuItem[] = [];
   openDropdownId: string | null = null;
   userMenuOpen = false;
@@ -84,7 +86,7 @@ export class GenovaAppHeaderElement extends LitElement {
     const env = formatEnvBadgeLabel(this.environmentLabel);
     const initials = this.userInitials.trim() || getUserInitials(this.userName, this.userEmail);
     const search = this.searchConfig ?? {};
-    const rightProps = { search, envLabel: env, notificationsVisible: this.notificationsVisible, notificationsDisabled: this.notificationsDisabled, notificationCount: this.notificationCount, userMenuOpen: this.userMenuOpen, mobileOpen: this.mobileOpen, initials, userName: this.userName, userEmail: this.userEmail, userMenuItems: this.userMenuItems };
+    const rightProps = { search, envLabel: env, notificationsVisible: this.notificationsVisible, notificationsDisabled: this.notificationsDisabled, notificationCount: this.notificationCount, userMenuOpen: this.userMenuOpen, mobileOpen: this.mobileOpen, initials, avatarSrc: this.userAvatarSrc, userName: this.userName, userEmail: this.userEmail, userMenuItems: this.userMenuItems };
     const rightHandlers = { onSearchKey: this.onSearchKey, onBellClick: () => !this.notificationsDisabled && this.dispatchEvent(new CustomEvent('genova-notifications-click', { bubbles: true, composed: true })), onToggleUser: () => { this.openDropdownId = null; this.userMenuOpen = !this.userMenuOpen; }, onSelectUser: this.emitUser, onToggleMobile: () => { this.mobileOpen = !this.mobileOpen; } };
     const navHandlers = { onToggleDropdown: (id: string) => { this.userMenuOpen = false; this.openDropdownId = this.openDropdownId === id ? null : id; }, onSelectItem: this.emitNav };
     return html`
