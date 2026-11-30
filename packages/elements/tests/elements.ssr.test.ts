@@ -13,6 +13,7 @@ import {
   GenovaListToolbarElement,
   GenovaPaginationElement,
   GenovaFileDropzoneElement,
+  GenovaAvatarElement,
   registerGenovaElements,
 } from '../src/index';
 
@@ -30,6 +31,7 @@ describe('SSR-safety', () => {
     expect(GenovaListToolbarElement).toBeDefined();
     expect(GenovaPaginationElement).toBeDefined();
     expect(GenovaFileDropzoneElement).toBeDefined();
+    expect(GenovaAvatarElement).toBeDefined();
     expect(() => registerGenovaElements()).not.toThrow();
     expect(registerCustomElement('genova-dummy-ssr', class {} as unknown as CustomElementConstructor)).toBe(false);
   });

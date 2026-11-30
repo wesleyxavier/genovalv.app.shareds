@@ -12,6 +12,7 @@ export interface RightBarProps {
   userMenuOpen: boolean;
   mobileOpen: boolean;
   initials: string;
+  avatarSrc: string;
   userName: string;
   userEmail: string;
   userMenuItems: readonly AppHeaderUserMenuItem[];
@@ -46,7 +47,7 @@ export function renderHeaderRightBar(p: RightBarProps, h: RightBarHandlers): Tem
           </button>`
         : ''}
       ${renderUserPopover(
-        { open: p.userMenuOpen, initials: p.initials, userName: p.userName, userEmail: p.userEmail, menuItems: p.userMenuItems },
+        { open: p.userMenuOpen, initials: p.initials, avatarSrc: p.avatarSrc, userName: p.userName, userEmail: p.userEmail, menuItems: p.userMenuItems },
         h.onToggleUser,
         h.onSelectUser,
       )}

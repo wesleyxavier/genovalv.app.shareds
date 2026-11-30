@@ -85,3 +85,45 @@
   [design/](design/) como referência de layout.
 - **Mudança visível**: as iniciais passam de fundo lilás claro para roxo sólido com texto branco,
   como na imagem; isso altera a aparência dos avatares já em uso, sem exigir mudança de código.
+
+## R12. DOM de teste da tabela
+
+- **Achado**: o happy-dom 17.6.3 descarta `<tr>`, `<th>` e `<td>` com atributos dinâmicos em
+  templates do Lit (`Detected duplicate attribute bindings`). Reproduzido em teste mínimo.
+- **Decision** (aprovada pelo usuário durante a implementação): `jsdom` como `devDependency` de
+  `packages/elements`, só nos testes que montam a tabela (`// @vitest-environment jsdom`). Os
+  demais seguem em `happy-dom`. A tabela continua usando `<table>` nativa.
+- **Alternatives**: atualizar o happy-dom (afeta todos os testes; correção não verificada);
+  tabela com `div` e ARIA (perde a semântica nativa por causa da ferramenta de teste).
+- **Nota**: `jsdom` 31 exige Node `^22.22.2`, `^24.15.0` ou `>=26`.
+
+## R13. `Blob` no core sem tipagem de DOM
+
+- **Achado**: `packages/core` compila só com `lib: ES2022`; `Blob` não é tipo garantido ali.
+- **Decision**: `PhotoCropResult<TBlob extends PhotoBlob = PhotoBlob>`, com `PhotoBlob`
+  estrutural (`size`, `type`). Apps no navegador usam `PhotoCropResult<Blob>`, e é o que o
+  avatar emite em `genova-photo-crop`.
+
+## R14. Validação do quickstart (T046) e diferenças para as referências
+
+Os 10 cenários foram executados no Storybook em Chromium, por script e pelo E2E. Comparação
+visual por captura de tela, sem medição pixel a pixel. Diferenças observadas:
+
+| Item | Referência | Implementado |
+| --- | --- | --- |
+| Tipografia | maior | proporcionalmente menor (`tokens.css` define raiz de 13 px) |
+| Setas da paginação compacta | ícones | caracteres `<` e `>`, claros quando desabilitados |
+| Botão "Nova empresa" (story) | roxo sólido | cinza; o `genova-button` não foi alterado (fora do escopo) |
+| Mouse em cima, foco e arraste (story de estados) | desenhos fixos | só aparecem com interação |
+| Cabeçalho "Ações" sem linhas | sem desenho | some, pois depende de linhas com ações |
+| Modo cartão e barra de ordenação/seleção | sem desenho | definidos em R3 |
+
+- O arraste foi simulado com eventos do navegador; não foi arrastado um arquivo do sistema.
+- Orientação EXIF: validada com imagem sintética (`Orientation=6`) no E2E.
+- Toque em aparelho real e leitores de tela não foram testados.
+
+## R15. Botão do menu superior em pixels
+
+- **Achado**: com a raiz em 13 px, `2.25rem` deixava o botão menor que o avatar de 36 px e a foto
+  cobria os anéis.
+- **Decision**: botão com `36px`; coberto por `playground/e2e/top-menu-avatar.spec.ts`.

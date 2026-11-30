@@ -130,4 +130,25 @@ describe('<genova-app-header>', () => {
     expect(`${sheetCss}\n${styleCss}\n${ctorCss}`).toContain('box-sizing: border-box');
     el.remove();
   });
+
+  it('renders a decorative 36 px genova-avatar inside the user button', async () => {
+    const el = mountHeader({ userInitials: 'ZZ' });
+    await el.updateComplete;
+    const avatar = el.shadowRoot!.querySelector('[data-testid="user-avatar-btn"] genova-avatar') as
+      HTMLElement & { size: number; decorative: boolean; initials: string; src: string; editable: boolean };
+    expect([avatar.size, avatar.decorative, avatar.initials, avatar.src, avatar.editable])
+      .toEqual([36, true, 'ZZ', '', false]);
+    el.remove();
+  });
+
+  it('forwards user-avatar-src to the avatar and keeps derived initials', async () => {
+    const el = mountHeader();
+    el.setAttribute('user-avatar-src', 'me.png');
+    await el.updateComplete;
+    const avatar = el.shadowRoot!.querySelector('[data-testid="user-avatar-btn"] genova-avatar') as
+      HTMLElement & { src: string; initials: string };
+    expect(avatar.src).toBe('me.png');
+    expect(avatar.initials).toBe('AD');
+    el.remove();
+  });
 });

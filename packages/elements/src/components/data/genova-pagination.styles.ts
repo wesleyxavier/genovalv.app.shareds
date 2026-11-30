@@ -19,4 +19,6 @@ export const paginationStyles = css`
     color: var(--gnv-primary, #715faf);
   }
   button:disabled { opacity: 0.45; cursor: not-allowed; }
+  :host([variant='compact']) button { min-width: 2.5rem; height: 2.5rem; }
+  :host([hidden]) { display: none; }
 `;

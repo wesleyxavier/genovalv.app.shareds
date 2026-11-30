@@ -15,7 +15,7 @@ e versão 0.7.0. Decisões em [research.md](research.md).
 
 **Language/Version**: TypeScript `strict`, ES2022
 
-**Primary Dependencies**: Lit 3; nenhuma dependência nova
+**Primary Dependencies**: Lit 3; nenhuma dependência nova de execução (`jsdom` só para testes, R12)
 
 **Storage**: N/A
 
