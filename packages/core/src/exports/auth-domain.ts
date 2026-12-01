@@ -33,3 +33,5 @@ export * from '../domain/server-auth/ibase-auth-user-repository';
 export * from '../domain/server-auth/isession-token-gateway';
 export * from '../domain/server-auth/iaudit-log-reader';
 export * from '../domain/server-auth/ihash-service';
+export * from '../domain/server-auth/iemail-verification-repository';
+export * from '../domain/server-auth/iresend-counter';
