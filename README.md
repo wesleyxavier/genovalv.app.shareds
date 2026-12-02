@@ -2,10 +2,10 @@
 
 Camada compartilhada multi-framework para os frontends **Admin** (`AnalogJS`), **ERP** (`Next.js`) e **FactoryFloor** (`Nuxt.js`), além do proxy de borda local (simulação Cloudflare).
 
-## Pacotes (`v0.8.0`)
+## Pacotes (`v0.9.0`)
 
-- **`@genovalv/core`** (`packages/core/`): TypeScript puro (SSR-safe, zero dependências de DOM/Node/framework) com `GENOVA_BRAND_NAME` (`'Genova Cloud'`), contratos puros de sessão/auth/repositórios base (`AppSetupContext`, `CreateManagementUserPayload`, `validateAppSetupMetadata`), normalização/validação (`email`, `password`, `mfaCode`, CPF/CNPJ/CEP e máscaras `formatCpf`, `formatCnpj`, `formatCep`, `isValidCep`), catálogo/resolução de módulos, `Money`, idempotência, `onExecutePostLogin` e i18n padrão (`pt-BR`, `en-US`, `es-ES`).
-- **`@genovalv/server`** (`packages/server/`): Pacote BFF/Node compartilhado **agnóstico de framework** (zero dependência de `h3`, Next ou Nuxt) com `Auth0Gateway` (suporte a `app_setup_id`, `app_setup_secret`, `environment` em `app_metadata` e `genova_admin` em `user_metadata`, além de `getUserMetadata`), `JoseSessionTokenGateway`, `NodeHashService`, cookies `HttpOnly`, `loadEnvFile` e casos de uso de autenticação (`ResolvePostLoginUseCase`, `PasswordLoginUseCase`, `OAuthCallbackUseCase`, `BackchannelLogoutUseCase`, com validação opcional `expectedAppSetup`).
+- **`@genovalv/core`** (`packages/core/`): TypeScript puro (SSR-safe, zero dependências de DOM/Node/framework) com `GENOVA_BRAND_NAME` (`'Genova Cloud'`), contratos puros de sessão/auth/repositórios base (`AppSetupContext`, `CreateManagementUserPayload`, `validateAppSetupMetadata`), normalização/validação (`email`, `password`, `mfaCode`, CPF/CNPJ/CEP e máscaras `formatCpf`, `formatCnpj`, `formatCep`, `isValidCep`), catálogo/resolução de módulos, `Money`, idempotência, `onExecutePostLogin`, `isTrustedVerifyUrl`, `IEmailVerificationRepository`, `IResendCounter`, `ClockPort`/`systemClock` e i18n padrão (`pt-BR`, `en-US`, `es-ES`).
+- **`@genovalv/server`** (`packages/server/`): Pacote BFF/Node compartilhado **agnóstico de framework** (zero dependência de `h3`, Next ou Nuxt) com `Auth0Gateway` (suporte a `app_setup_id`, `app_setup_secret`, `environment` em `app_metadata` e `genova_admin` em `user_metadata`, além de `getUserMetadata`), `JoseSessionTokenGateway`, `NodeHashService`, cookies `HttpOnly`, `loadEnvFile`, casos de uso de autenticação (`ResolvePostLoginUseCase`, `PasswordLoginUseCase`, `OAuthCallbackUseCase`, `BackchannelLogoutUseCase`, com validação opcional `expectedAppSetup`) e novos casos de uso de verificação de email e sessão (`VerifyEmailUseCase`, `ResendVerificationEmailUseCase`, `RefreshSessionUseCase`, `evaluateEmailVerified`, `buildVerifyResponse`, `JweTokenCookieGateway`, `buildTokenCookieHeaders`, `TokenSet`).
 - **`@genovalv/tokens`** (`packages/tokens/`): Variáveis CSS (`tokens.css`), mapeamento `@theme` para Tailwind CSS v4 (`tailwind.css`), paleta Etapa 1 (`#FAF7F0`, `#715faf`, `#E7E2D8`), fonte **`Plus Jakarta Sans`** e logos SVG da marca (`logo/*`).
 - **`@genovalv/elements`** (`packages/elements/`): Catálogo UI/UX Etapa 1 com Web Components em Lit 3 (SSR-safe) com validação nativa de formulário (`formAssociated` + `ElementInternals` em `<genova-button>`, `<genova-input>`, `<genova-select>`, `<genova-textarea>`), `<genova-input type="search" inputmode="cpf|cnpj|cep">` (máscara em tempo real, bloqueio de não-dígitos/negativos e botão lupa `genova-search`), botões com `min-height: 34.5px; width: 100%;` e componentes de navegação/feedback/dados/auth.
 - **`@genovalv/playground`** (`playground/`): **Storybook (`@storybook/web-components-vite`)** para catálogo interativo, documentação de stories de `@genovalv/elements` / `@genovalv/tokens` e alvo dos testes E2E com Playwright.
@@ -146,6 +146,80 @@ cropper.addEventListener('genova-crop', (event) => {
 
 Nova propriedade opcional `title`, exibida em destaque antes da mensagem, e `locale` para o rótulo
 do botão de fechar.
+
+## Verificação de email e sessão (v0.9.0)
+
+Novo fluxo de verificação de email, reenvio limitado, renovação de sessão com cookie JWE e avatar padrão SVG. Contrato completo em
+`specs/017-shared-session-email-verify-avatar/contracts/email-verification-contract.md`.
+
+### `@genovalv/server` — novos exports
+
+- **`IEmailVerificationRepository`** (`@genovalv/core`): contrato para persistência de hashes de verificação.
+- **`IResendCounter`** (`@genovalv/core`): contrato para limite de reenvios (6/dia, 2/min).
+- **`VerifyEmailUseCase`**: valida hash, expiração, URL de confiança e marca email como verificado.
+- **`ResendVerificationEmailUseCase`**: reemite link com limite (2/min, 6/dia).
+- **`RefreshSessionUseCase`**: renova sessão com `< 60s` de validade, `Promise` compartilhada.
+- **`evaluateEmailVerified`**: extrai lógica de verificação de email dos claims Auth0 com fallback ao DB.
+- **`buildVerifyResponse`**: helper de resposta com `Cache-Control: no-store` e `Referrer-Policy: no-referrer`.
+- **`ClockPort` / `systemClock`**: port de tempo para testes determinísticos.
+- **`TokenSet`**: tipo com `accessToken`, `refreshToken` (fallback `''`), `expiresIn`.
+- **`JweTokenCookieGateway`**: criptografia JWE `dir` + `A256GCM` para cookies.
+- **`buildTokenCookieHeaders`**: divisão em até 3 cookies (`genova_tokens`, `genova_refresh`, `genova_jwe`).
+
+### Uso — Verificação de email
+
+```ts
+import { VerifyEmailUseCase, buildVerifyResponse, systemClock } from '@genovalv/server';
+
+const uc = new VerifyEmailUseCase(emailVerificationRepo, systemClock);
+const result = await uc.execute({
+  hash: 'token-hash',
+  verifyUrl: 'https://portal.genova.cloud/verify-email?u=https://app.genova.cloud',
+});
+
+const { body, headers } = buildVerifyResponse(
+  result.ok,
+  result.ok ? 'verified' : 'verify_failed',
+  result.ok ? result.redirectUrl : undefined,
+);
+// headers: { 'Cache-Control': 'no-store', 'Referrer-Policy': 'no-referrer' }
+```
+
+### Uso — Renovação de sessão
+
+```ts
+import { RefreshSessionUseCase, JweTokenCookieGateway, systemClock } from '@genovalv/server';
+
+const gateway = new JweTokenCookieGateway(encryptionKey);
+const uc = new RefreshSessionUseCase(auth0Gateway, gateway, systemClock);
+const refreshed = await uc.execute({ refreshToken: 'existing-refresh-token' });
+// refreshed.tokenSet: { accessToken, refreshToken, expiresIn }
+```
+
+### Cookies criptografados
+
+`buildTokenCookieHeaders(tokenSet, encryptionKey)` retorna até 3 cookies:
+- `genova_tokens` (accessToken, HttpOnly, Secure, SameSite=Lax)
+- `genova_refresh` (refreshToken, HttpOnly, Secure, SameSite=Lax)
+- `genova_jwe` (TokenSet cifrado em JWE dir+A256GCM)
+
+Falha explícita se o total ultrapassar 3 cookies (~8 KB).
+
+### Avatar padrão e recorte WebP
+
+- `<genova-avatar>` sem foto mostra **SVG inline padrão** (silhueta), não mais iniciais.
+- `<genova-image-cropper>` exporta **`image/webp` 512×512** (antes JPEG).
+- i18n: `email_not_verified`, "Confirmando…", erro de recorte em `pt-BR`, `en-US`, `es-ES`.
+
+### Teste real Auth0
+
+Testes reais com Auth0 estão **desligados por padrão**. Para executar:
+
+```bash
+AUTH0_REAL_TEST=true npm run test --workspace=@genovalv/server -- --grep "real"
+```
+
+Requer credenciais descartáveis e limpeza automática em `afterAll`.
 
 ## Comandos
 

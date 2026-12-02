@@ -15,3 +15,4 @@ export * from '../domain/validators/normalize-email';
 export * from '../domain/validators/validate-email';
 export * from '../domain/validators/validate-password';
 export * from '../domain/validators/validate-login-submission';
+export * from '../domain/validators/is-trusted-verify-url';
