@@ -1,6 +1,18 @@
-name: genova-proxy-reverse
 services:
-  # --- Proxy de borda local (simula Cloudflare) - specs 002 & 010 ---
+  postgres:
+    image: postgres:15-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: postgres
+    ports:
+      - 5432:5432
+    volumes:
+      - ${EDGE_DATA_DIR:-C:/Docker-Volumes/genova/new-edge}/postgres:/var/lib/postgresql/data
+    networks:
+      - genova-new-network
+  
   edge-certs-init:
     image: alpine/openssl:latest
     restart: "no"

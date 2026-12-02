@@ -2,6 +2,12 @@
 
 Instruções operacionais para agentes atuando na camada compartilhada multi-framework da plataforma Genova (`Admin` AnalogJS, `ERP` Next.js e `FactoryFloor` Nuxt.js).
 
+## ⛔ REGRA ABSOLUTA DE TRIAGEM E DESENVOLVIMENTO
+
+**NUNCA dê `commit`, `push` ou `PR` sem autorização explícita do usuário.**
+**NUNCA implemente código de aplicação dentro da pasta base global `GenovaIA`.**
+**NUNCA implemente código ser criar fluxo do speckit.**
+
 ## Build & Test
 
 Executar a partir de `New/Shareds/`:

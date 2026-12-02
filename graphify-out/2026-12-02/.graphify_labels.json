@@ -274,5 +274,7 @@
   "272": "Implementation Strategy",
   "273": "GenovaAuthCardElement",
   "274": "GenovaDividerElement",
-  "275": "GenovaPseudoBoxElement"
+  "275": "GenovaPseudoBoxElement",
+  "276": "GenovaHeadingElement",
+  "277": "BackchannelLogoutUseCase"
 }
