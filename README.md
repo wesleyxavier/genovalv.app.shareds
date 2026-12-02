@@ -147,6 +147,80 @@ cropper.addEventListener('genova-crop', (event) => {
 Nova propriedade opcional `title`, exibida em destaque antes da mensagem, e `locale` para o rótulo
 do botão de fechar.
 
+## Verificação de email e sessão (v0.9.0)
+
+Novo fluxo de verificação de email, reenvio limitado, renovação de sessão com cookie JWE e avatar padrão SVG. Contrato completo em
+`specs/017-shared-session-email-verify-avatar/contracts/email-verification-contract.md`.
+
+### `@genovalv/server` — novos exports
+
+- **`IEmailVerificationRepository`** (`@genovalv/core`): contrato para persistência de hashes de verificação.
+- **`IResendCounter`** (`@genovalv/core`): contrato para limite de reenvios (6/dia, 2/min).
+- **`VerifyEmailUseCase`**: valida hash, expiração, URL de confiança e marca email como verificado.
+- **`ResendVerificationEmailUseCase`**: reemite link com limite (2/min, 6/dia).
+- **`RefreshSessionUseCase`**: renova sessão com `< 60s` de validade, `Promise` compartilhada.
+- **`evaluateEmailVerified`**: extrai lógica de verificação de email dos claims Auth0 com fallback ao DB.
+- **`buildVerifyResponse`**: helper de resposta com `Cache-Control: no-store` e `Referrer-Policy: no-referrer`.
+- **`ClockPort` / `systemClock`**: port de tempo para testes determinísticos.
+- **`TokenSet`**: tipo com `accessToken`, `refreshToken` (fallback `''`), `expiresIn`.
+- **`JweTokenCookieGateway`**: criptografia JWE `dir` + `A256GCM` para cookies.
+- **`buildTokenCookieHeaders`**: divisão em até 3 cookies (`genova_tokens`, `genova_refresh`, `genova_jwe`).
+
+### Uso — Verificação de email
+
+```ts
+import { VerifyEmailUseCase, buildVerifyResponse, systemClock } from '@genovalv/server';
+
+const uc = new VerifyEmailUseCase(emailVerificationRepo, systemClock);
+const result = await uc.execute({
+  hash: 'token-hash',
+  verifyUrl: 'https://portal.genova.cloud/verify-email?u=https://app.genova.cloud',
+});
+
+const { body, headers } = buildVerifyResponse(
+  result.ok,
+  result.ok ? 'verified' : 'verify_failed',
+  result.ok ? result.redirectUrl : undefined,
+);
+// headers: { 'Cache-Control': 'no-store', 'Referrer-Policy': 'no-referrer' }
+```
+
+### Uso — Renovação de sessão
+
+```ts
+import { RefreshSessionUseCase, JweTokenCookieGateway, systemClock } from '@genovalv/server';
+
+const gateway = new JweTokenCookieGateway(encryptionKey);
+const uc = new RefreshSessionUseCase(auth0Gateway, gateway, systemClock);
+const refreshed = await uc.execute({ refreshToken: 'existing-refresh-token' });
+// refreshed.tokenSet: { accessToken, refreshToken, expiresIn }
+```
+
+### Cookies criptografados
+
+`buildTokenCookieHeaders(tokenSet, encryptionKey)` retorna até 3 cookies:
+- `genova_tokens` (accessToken, HttpOnly, Secure, SameSite=Lax)
+- `genova_refresh` (refreshToken, HttpOnly, Secure, SameSite=Lax)
+- `genova_jwe` (TokenSet cifrado em JWE dir+A256GCM)
+
+Falha explícita se o total ultrapassar 3 cookies (~8 KB).
+
+### Avatar padrão e recorte WebP
+
+- `<genova-avatar>` sem foto mostra **SVG inline padrão** (silhueta), não mais iniciais.
+- `<genova-image-cropper>` exporta **`image/webp` 512×512** (antes JPEG).
+- i18n: `email_not_verified`, "Confirmando…", erro de recorte em `pt-BR`, `en-US`, `es-ES`.
+
+### Teste real Auth0
+
+Testes reais com Auth0 estão **desligados por padrão**. Para executar:
+
+```bash
+AUTH0_REAL_TEST=true npm run test --workspace=@genovalv/server -- --grep "real"
+```
+
+Requer credenciais descartáveis e limpeza automática em `afterAll`.
+
 ## Comandos
 
 ```powershell
