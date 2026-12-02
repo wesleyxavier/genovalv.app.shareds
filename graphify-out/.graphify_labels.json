@@ -267,5 +267,12 @@
   "265": "genova-drawer.ts",
   "266": "build-verify-response.ts",
   "267": "GenovaCheckboxElement",
-  "268": "GenovaLocaleSelectorElement"
+  "268": "GenovaLocaleSelectorElement",
+  "269": "Phase 3: User Story 1 - Acesso HTTPS local com headers de borda (Priority: P1) 🎯 MVP",
+  "270": "Phase 4: User Story 2 - Cache de borda para ativos estáticos (Priority: P2)",
+  "271": "Phase 6: User Story 4 - Apps ERP e FactoryFloor atrás da borda (Priority: P2)",
+  "272": "Implementation Strategy",
+  "273": "GenovaAuthCardElement",
+  "274": "GenovaDividerElement",
+  "275": "GenovaPseudoBoxElement"
 }

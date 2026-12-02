@@ -265,5 +265,7 @@
   "263": "genova-menu.ts",
   "264": "genova-alert-dialog.ts",
   "265": "genova-drawer.ts",
-  "266": "build-verify-response.ts"
+  "266": "build-verify-response.ts",
+  "267": "GenovaCheckboxElement",
+  "268": "GenovaLocaleSelectorElement"
 }
