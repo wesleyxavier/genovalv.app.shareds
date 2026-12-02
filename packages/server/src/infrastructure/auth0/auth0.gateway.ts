@@ -33,7 +33,7 @@ export class Auth0Gateway implements IAuth0Gateway {
   loginWithPassword(email: string, password: string) {
     return exchangeAuth0Token(this.baseUrl, {
       grant_type: AUTH0_PASSWORD_REALM_GRANT, realm: 'Username-Password-Authentication', username: email, password,
-      ...this.oauthCreds(), scope: 'openid profile email', ...(this.env.auth0Audience ? { audience: this.env.auth0Audience } : {}),
+      ...this.oauthCreds(), scope: 'openid profile email offline_access', ...(this.env.auth0Audience ? { audience: this.env.auth0Audience } : {}),
     }, this.fetchFn);
   }
 
@@ -95,5 +95,28 @@ export class Auth0Gateway implements IAuth0Gateway {
     if (!mgmt.ok || !userId) return null;
     const data = await fetchManagementUser<{ app_metadata?: Record<string, unknown>; user_metadata?: Record<string, unknown> }>(this.baseUrl, userId, 'app_metadata,user_metadata', mgmt.token, this.fetchFn);
     return data ? { appMetadata: data.app_metadata, userMetadata: data.user_metadata } : null;
+  }
+
+  async requestVerificationEmail(userId: string): Promise<{ ok: true } | { ok: false; status: number }> {
+    const mgmt = await this.obtainManagementToken();
+    if (!mgmt.ok) return { ok: false, status: 500 };
+    const res = await postAuth0Json<{ ticket: string }>(
+      `${this.baseUrl}/api/v2/jobs/verification-email`,
+      { user_ids: [userId], email_type: 'verify_email' },
+      this.fetchFn,
+      mgmt.token,
+    );
+    return res ? { ok: true } : { ok: false, status: 500 };
+  }
+
+  async updateUserMetadata(userId: string, metadata: Record<string, unknown>): Promise<boolean> {
+    const mgmt = await this.obtainManagementToken();
+    if (!mgmt.ok || !userId) return false;
+    const res = await this.fetchFn(`${this.baseUrl}/api/v2/users/${userId}`, {
+      method: 'PATCH',
+      headers: { Authorization: `Bearer ${mgmt.token}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ user_metadata: metadata }),
+    });
+    return res.ok;
   }
 }

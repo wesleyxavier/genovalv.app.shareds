@@ -455,8 +455,8 @@
     "semantic_hash": ""
   },
   "packages/core/src/domain/server-auth/auth0-token-exchange-result.ts": {
-    "mtime": 1796163559.011413,
-    "ast_hash": "6ff3463e9a01d6dc593d4596c36b94f5",
+    "mtime": 1796171783.6023357,
+    "ast_hash": "770ca9e151f54aadcddc0db270174f99",
     "semantic_hash": ""
   },
   "packages/core/src/domain/server-auth/iaudit-log-reader.ts": {
@@ -465,8 +465,8 @@
     "semantic_hash": ""
   },
   "packages/core/src/domain/server-auth/iauth0-gateway.ts": {
-    "mtime": 1796163559.014174,
-    "ast_hash": "b3092b5cb4a3d4eaabf8e68d20a3b6d0",
+    "mtime": 1796171686.0958364,
+    "ast_hash": "f05b5e5f444313ce47cbf289989e9f6f",
     "semantic_hash": ""
   },
   "packages/core/src/domain/server-auth/ibase-auth-user-repository.ts": {
@@ -505,8 +505,8 @@
     "semantic_hash": ""
   },
   "packages/core/src/domain/server-auth/password-login-outcome.ts": {
-    "mtime": 1796163559.0191786,
-    "ast_hash": "9328ae41be3b3e6948d92dfda1e0217e",
+    "mtime": 1796172327.5771663,
+    "ast_hash": "c8ada710e6fa6224b8ed2466ae957c1e",
     "semantic_hash": ""
   },
   "packages/core/src/domain/server-auth/post-login-deny-reason.ts": {
@@ -550,8 +550,8 @@
     "semantic_hash": ""
   },
   "packages/server/src/application/use-cases/auth/password-login.usecase.ts": {
-    "mtime": 1796166398.7927036,
-    "ast_hash": "f9de6bfe82509c0bb9d582df2d1eafff",
+    "mtime": 1796173412.7937984,
+    "ast_hash": "66aa7f31e02dc6b6dec101e3ad8cb1f2",
     "semantic_hash": ""
   },
   "packages/server/src/application/use-cases/auth/resolve-post-login.usecase.ts": {
@@ -570,18 +570,18 @@
     "semantic_hash": ""
   },
   "packages/server/src/index.ts": {
-    "mtime": 1796166473.1844013,
-    "ast_hash": "0ffecf224ae3d94a75ffeff5b6782746",
+    "mtime": 1796171600.050915,
+    "ast_hash": "84d356d8aa3b3b09ca990f92293e5425",
     "semantic_hash": ""
   },
   "packages/server/src/infrastructure/auth0/auth0.gateway.ts": {
-    "mtime": 1796163559.220852,
-    "ast_hash": "e1bc9cbdd068639cb311193325bce797",
+    "mtime": 1796172393.4666383,
+    "ast_hash": "e5cbbb3b6eed5452f4693b40c22e9434",
     "semantic_hash": ""
   },
   "packages/server/src/infrastructure/auth0/exchange-auth0-token.ts": {
-    "mtime": 1796163559.222851,
-    "ast_hash": "7520d44211e76b56fd0b613073f3c657",
+    "mtime": 1796171833.5205412,
+    "ast_hash": "2f42e447ed676ab4182e0f21fcba7b46",
     "semantic_hash": ""
   },
   "packages/server/src/infrastructure/auth0/post-auth0-json.ts": {
@@ -625,8 +625,8 @@
     "semantic_hash": ""
   },
   "packages/server/tests/auth-usecases.test.ts": {
-    "mtime": 1796163559.2352965,
-    "ast_hash": "d14a81e7f943cb106372a772a708978f",
+    "mtime": 1796172487.6756167,
+    "ast_hash": "861c0b2901dd4b325cb124b733b5e524",
     "semantic_hash": ""
   },
   "packages/server/tests/auth0-and-security.test.ts": {
@@ -2285,8 +2285,8 @@
     "semantic_hash": ""
   },
   "packages/core/src/exports/auth-domain.ts": {
-    "mtime": 1796164521.513579,
-    "ast_hash": "db13cfb5669b399260b7cec098a17bb8",
+    "mtime": 1796171790.7856998,
+    "ast_hash": "40e08bb84ff9d26bf291792208aaf127",
     "semantic_hash": ""
   },
   "packages/core/src/exports/foundation.ts": {
@@ -2872,6 +2872,61 @@
   "packages/server/tests/verify-email-usecase.test.ts": {
     "mtime": 1796166285.8419278,
     "ast_hash": "08678b0c73cc3d3fa3b2c0ae43e418f2",
+    "semantic_hash": ""
+  },
+  "packages/core/src/domain/server-auth/token-set.ts": {
+    "mtime": 1796171770.54235,
+    "ast_hash": "7cf79ba06a741a0f89c977f28f5bafd7",
+    "semantic_hash": ""
+  },
+  "packages/server/src/application/use-cases/auth/refresh-session.usecase.ts": {
+    "mtime": 1796172222.2846856,
+    "ast_hash": "bf5414c2559545e295c79279a179c65c",
+    "semantic_hash": ""
+  },
+  "packages/server/src/application/use-cases/auth/resend-verification-email.usecase.ts": {
+    "mtime": 1796171674.9858558,
+    "ast_hash": "ab3c6048ae75bb36248235c8df490010",
+    "semantic_hash": ""
+  },
+  "packages/server/src/infrastructure/http/build-token-cookie-headers.ts": {
+    "mtime": 1796172165.0966635,
+    "ast_hash": "9b9a9da39afaa1b8eaaa7cb191f0de4f",
+    "semantic_hash": ""
+  },
+  "packages/server/src/infrastructure/security/jwe-token-cookie.gateway.ts": {
+    "mtime": 1796173042.8199222,
+    "ast_hash": "2b30dab4b65a4a0ff03e6af8f5eabecd",
+    "semantic_hash": ""
+  },
+  "packages/server/tests/build-token-cookie-headers.test.ts": {
+    "mtime": 1796172192.7071877,
+    "ast_hash": "f1ec734c6087408a7e06835d0048d4b7",
+    "semantic_hash": ""
+  },
+  "packages/server/tests/exchange-auth0-token-refresh.test.ts": {
+    "mtime": 1796171816.244918,
+    "ast_hash": "3f60e40c5c9bd773f43bedce0d95f385",
+    "semantic_hash": ""
+  },
+  "packages/server/tests/jwe-token-cookie.test.ts": {
+    "mtime": 1796173353.0910387,
+    "ast_hash": "36456c9167f7b7bf9db1a07f32eebdde",
+    "semantic_hash": ""
+  },
+  "packages/server/tests/password-login-tokenset.test.ts": {
+    "mtime": 1796173627.5683148,
+    "ast_hash": "d9c4eaa8d329ac1568b03e0a9b2359c5",
+    "semantic_hash": ""
+  },
+  "packages/server/tests/refresh-session.test.ts": {
+    "mtime": 1796172267.2433603,
+    "ast_hash": "5d177494a795654b580f250170c1561c",
+    "semantic_hash": ""
+  },
+  "packages/server/tests/resend-verification-email.test.ts": {
+    "mtime": 1796171712.1918886,
+    "ast_hash": "4b1c75bd9416695c266d1a3a13fd5f4b",
     "semantic_hash": ""
   }
 }

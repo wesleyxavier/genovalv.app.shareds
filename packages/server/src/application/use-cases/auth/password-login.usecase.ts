@@ -55,6 +55,6 @@ export class PasswordLoginUseCase {
     const ttlSeconds = input.rememberDevice ? REMEMBER_COOKIE_TTL_SECONDS : DEFAULT_COOKIE_TTL_SECONDS;
     const sessionJwt = await this.sessionTokens.sign(resolved.session, ttlSeconds);
     await this.auditLogger.log({ level: 'info', action: SHARED_AUTH_AUDIT_ACTIONS.passwordLoginSuccess, actorEmail: resolved.session.email, actorUserId: resolved.session.userId });
-    return { ok: true, sessionJwt, ttlSeconds, rememberDevice: Boolean(input.rememberDevice), session: resolved.session };
+    return { ok: true, sessionJwt, ttlSeconds, rememberDevice: Boolean(input.rememberDevice), session: resolved.session, tokenSet: { accessToken: tokenRes.accessToken ?? '', refreshToken: tokenRes.refreshToken ?? '', accessExpiresAt: Date.now() + (tokenRes.expiresIn ?? 3600) * 1000 } };
   }
 }

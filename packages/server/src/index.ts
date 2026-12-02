@@ -6,6 +6,7 @@ export * from './application/use-cases/auth/oauth-callback.usecase';
 export * from './application/use-cases/auth/backchannel-logout.usecase';
 export * from './application/use-cases/auth/evaluate-email-verified';
 export * from './application/use-cases/auth/verify-email.usecase';
+export * from './application/use-cases/auth/resend-verification-email.usecase';
 export * from './application/use-cases/auth/clock-port';
 export * from './infrastructure/config/auth0-gateway-config';
 export * from './infrastructure/config/load-env-file';

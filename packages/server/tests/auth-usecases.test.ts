@@ -27,8 +27,8 @@ describe('@genovalv/server auth use cases', () => {
 
   it('handles PasswordLogin, OAuthCallback and BackchannelLogout', async () => {
     const auth0 = {
-      loginWithPassword: vi.fn().mockResolvedValue({ ok: true, idToken: 'idt' }),
-      exchangeAuthorizationCode: vi.fn().mockResolvedValue({ ok: true, idToken: 'idt' }),
+      loginWithPassword: vi.fn().mockResolvedValue({ ok: true, idToken: 'idt', accessToken: 'at', refreshToken: 'rt', expiresIn: 3600 }),
+      exchangeAuthorizationCode: vi.fn().mockResolvedValue({ ok: true, idToken: 'idt', accessToken: 'at', refreshToken: 'rt', expiresIn: 3600 }),
       verifyJwt: vi.fn().mockResolvedValue({ sub: 'auth0|1', email: 'a@b.c', email_verified: true, sid: 's-1' }),
     } as unknown as IAuth0Gateway;
     const resolvePostLogin = {
@@ -41,6 +41,7 @@ describe('@genovalv/server auth use cases', () => {
 
     const pwdRes = await new PasswordLoginUseCase(auth0, resolvePostLogin, tokens, audit).execute({ email: 'a@b.c', password: '123' });
     expect(pwdRes.ok).toBe(true);
+    expect(pwdRes.tokenSet).toEqual({ accessToken: 'at', refreshToken: 'rt', accessExpiresAt: expect.any(Number) });
     const cbRes = await new OAuthCallbackUseCase(auth0, resolvePostLogin, tokens, audit).execute('code-1');
     expect(cbRes).toEqual({ ok: true, sessionJwt: 'jwt-tok', redirectTo: '/' });
     expect(await new BackchannelLogoutUseCase(auth0).execute('lt')).toEqual({ ok: true, sid: 's-1', sub: 'auth0|1' });
@@ -48,7 +49,7 @@ describe('@genovalv/server auth use cases', () => {
 
   it('fetches email_verified from Auth0 user when omitted from id_token', async () => {
     const auth0 = {
-      loginWithPassword: vi.fn().mockResolvedValue({ ok: true, idToken: 'idt', accessToken: 'act' }),
+      loginWithPassword: vi.fn().mockResolvedValue({ ok: true, idToken: 'idt', accessToken: 'act', refreshToken: 'rt', expiresIn: 3600 }),
       verifyJwt: vi.fn().mockResolvedValue({ sub: 'auth0|1', email: 'a@b.c' }),
       getUserEmailVerified: vi.fn().mockResolvedValue(true),
     } as unknown as IAuth0Gateway;
@@ -65,8 +66,8 @@ describe('@genovalv/server auth use cases', () => {
   it('enforces expectedAppSetup in PasswordLogin and OAuthCallback with getUserMetadata fallback', async () => {
     const expected = { appSetupId: 'app-1', appSetupSecret: 'sec-1', environment: 'production', requireGenovaAdmin: true, claimsNamespace: 'https://genova.cloud/' };
     const auth0 = {
-      loginWithPassword: vi.fn().mockResolvedValue({ ok: true, idToken: 'idt' }),
-      exchangeAuthorizationCode: vi.fn().mockResolvedValue({ ok: true, idToken: 'idt' }),
+      loginWithPassword: vi.fn().mockResolvedValue({ ok: true, idToken: 'idt', accessToken: 'at', refreshToken: 'rt', expiresIn: 3600 }),
+      exchangeAuthorizationCode: vi.fn().mockResolvedValue({ ok: true, idToken: 'idt', accessToken: 'at', refreshToken: 'rt', expiresIn: 3600 }),
       verifyJwt: vi.fn().mockResolvedValue({ sub: 'auth0|1', email: 'a@b.c', email_verified: true }),
       getUserMetadata: vi.fn()
         .mockResolvedValueOnce({ appMetadata: { app_setup_id: 'wrong', app_setup_secret: 'sec-1', environment: 'production' }, userMetadata: { genova_admin: true } })

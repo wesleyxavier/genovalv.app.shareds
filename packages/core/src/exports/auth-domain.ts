@@ -35,3 +35,4 @@ export * from '../domain/server-auth/iaudit-log-reader';
 export * from '../domain/server-auth/ihash-service';
 export * from '../domain/server-auth/iemail-verification-repository';
 export * from '../domain/server-auth/iresend-counter';
+export * from '../domain/server-auth/token-set';
