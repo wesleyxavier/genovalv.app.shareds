@@ -147,6 +147,38 @@ cropper.addEventListener('genova-crop', (event) => {
 Nova propriedade opcional `title`, exibida em destaque antes da mensagem, e `locale` para o rótulo
 do botão de fechar.
 
+## Verificação de email (v0.9.0)
+
+Novo fluxo de verificação de email no `@genovalv/server`. Contrato completo em
+`specs/017-shared-session-email-verify-avatar/contracts/email-verification-contract.md`.
+
+### `@genovalv/server` — novos exports
+
+- **`IEmailVerificationRepository`** (`@genovalv/core`): contrato para persistência de hashes de verificação.
+- **`VerifyEmailUseCase`**: valida hash, expiração, URL de confiança e marca email como verificado.
+- **`evaluateEmailVerified`**: extrai lógica de verificação de email dos claims Auth0 com fallback ao DB.
+- **`buildVerifyResponse`**: helper de resposta com `Cache-Control: no-store` e `Referrer-Policy: no-referrer`.
+- **`ClockPort` / `systemClock`**: port de tempo para testes determinísticos.
+
+### Uso
+
+```ts
+import { VerifyEmailUseCase, buildVerifyResponse, systemClock } from '@genovalv/server';
+
+const uc = new VerifyEmailUseCase(emailVerificationRepo, systemClock);
+const result = await uc.execute({
+  hash: 'token-hash',
+  verifyUrl: 'https://portal.genova.cloud/verify-email?u=https://app.genova.cloud',
+});
+
+const { body, headers } = buildVerifyResponse(
+  result.ok,
+  result.ok ? 'verified' : 'verify_failed',
+  result.ok ? result.redirectUrl : undefined,
+);
+// headers: { 'Cache-Control': 'no-store', 'Referrer-Policy': 'no-referrer' }
+```
+
 ## Comandos
 
 ```powershell

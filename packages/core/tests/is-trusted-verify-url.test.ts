@@ -34,7 +34,13 @@ describe('isTrustedVerifyUrl (US1)', () => {
     ).toBe(false);
   });
 
-  it('rejects URL with @ character', () => {
+  it('rejects URL with @ character in query string', () => {
+    expect(
+      isTrustedVerifyUrl('https://portal.genova.cloud/verify-email?user@test.com'),
+    ).toBe(false);
+  });
+
+  it('rejects URL with @ in hostname', () => {
     expect(
       isTrustedVerifyUrl('https://portal@genova.cloud/verify-email'),
     ).toBe(false);

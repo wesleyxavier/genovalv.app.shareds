@@ -12,6 +12,7 @@ import {
 } from '../../../domain/constants/auth-cookie.constants';
 import { SHARED_AUTH_AUDIT_ACTIONS } from '../../../domain/constants/shared-auth-audit-actions';
 import type { ResolvePostLoginUseCase } from './resolve-post-login.usecase';
+import { evaluateEmailVerified } from './evaluate-email-verified';
 import { verifyAppSetupLogin } from './verify-app-setup-login';
 
 export class PasswordLoginUseCase {
@@ -42,11 +43,9 @@ export class PasswordLoginUseCase {
       return { ok: false, statusCode: 403, message: appCheck.reason };
     }
 
-    let emailVerified = claims.email_verified === true;
-    if (!emailVerified && this.auth0.getUserEmailVerified) {
-      const fetched = await this.auth0.getUserEmailVerified(sub, tokenRes.accessToken);
-      if (fetched !== null) emailVerified = fetched;
-    }
+    const emailVerified = await evaluateEmailVerified(
+      claims, this.auth0, sub, tokenRes.accessToken ?? '',
+    );
     const resolved = await this.resolvePostLogin.execute(sub, String(claims.email || email), emailVerified);
     if (!resolved.ok) {
       await this.auditLogger.log({ level: 'warn', action: SHARED_AUTH_AUDIT_ACTIONS.passwordLoginDenied, actorEmail: email, errorMessage: resolved.reason });

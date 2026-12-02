@@ -253,5 +253,6 @@
   "251": "check-prerequisites.ps1",
   "252": "resolve-template.ps1",
   "253": "setup-plan.ps1",
-  "254": "setup-tasks.ps1"
+  "254": "setup-tasks.ps1",
+  "255": "setup-tasks.ps1"
 }

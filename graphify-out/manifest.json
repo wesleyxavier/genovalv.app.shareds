@@ -305,8 +305,8 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1796163558.7189312,
-    "ast_hash": "7ab86a131ccbecf6b3217d67bc16b1e2",
+    "mtime": 1796166753.770504,
+    "ast_hash": "c75a1228c5e7e2e252ecfd26dba10a15",
     "semantic_hash": ""
   },
   "docker-compose.yml": {
@@ -550,8 +550,8 @@
     "semantic_hash": ""
   },
   "packages/server/src/application/use-cases/auth/password-login.usecase.ts": {
-    "mtime": 1796163559.2141173,
-    "ast_hash": "c01735b733fac882f2032a0c28393bcf",
+    "mtime": 1796166398.7927036,
+    "ast_hash": "f9de6bfe82509c0bb9d582df2d1eafff",
     "semantic_hash": ""
   },
   "packages/server/src/application/use-cases/auth/resolve-post-login.usecase.ts": {
@@ -570,8 +570,8 @@
     "semantic_hash": ""
   },
   "packages/server/src/index.ts": {
-    "mtime": 1796163559.2188509,
-    "ast_hash": "21f039902edb63904df9e6911c6fca24",
+    "mtime": 1796166473.1844013,
+    "ast_hash": "0ffecf224ae3d94a75ffeff5b6782746",
     "semantic_hash": ""
   },
   "packages/server/src/infrastructure/auth0/auth0.gateway.ts": {
@@ -2805,8 +2805,8 @@
     "semantic_hash": ""
   },
   "packages/core/tests/is-trusted-verify-url.test.ts": {
-    "mtime": 1796164116.496166,
-    "ast_hash": "2e1a5d4f34169b062f10adc4e21ef4d8",
+    "mtime": 1796166873.157762,
+    "ast_hash": "7ae57e29a0d7c10098143618d316d7e7",
     "semantic_hash": ""
   },
   "specs/017-shared-session-email-verify-avatar/checklists/requirements.md": {
@@ -2837,6 +2837,41 @@
   "specs/017-shared-session-email-verify-avatar/tasks.md": {
     "mtime": 1796163398.1271868,
     "ast_hash": "55ba6e885ade94c98ade64afb5abb16b",
+    "semantic_hash": ""
+  },
+  "packages/server/src/application/use-cases/auth/clock-port.ts": {
+    "mtime": 1796166219.9331622,
+    "ast_hash": "cfd603fc1141ca0ad2baed88a2ac82b0",
+    "semantic_hash": ""
+  },
+  "packages/server/src/application/use-cases/auth/evaluate-email-verified.ts": {
+    "mtime": 1796166105.8547578,
+    "ast_hash": "a00292e9e320aeaaeac2ebd318c00972",
+    "semantic_hash": ""
+  },
+  "packages/server/src/application/use-cases/auth/verify-email.usecase.ts": {
+    "mtime": 1796166328.7184153,
+    "ast_hash": "efd6519061fc50b73e1ebb4717546a3c",
+    "semantic_hash": ""
+  },
+  "packages/server/src/infrastructure/http/build-verify-response.ts": {
+    "mtime": 1796166439.383585,
+    "ast_hash": "151896e2e051c04229850f07787c102b",
+    "semantic_hash": ""
+  },
+  "packages/server/tests/build-verify-response.test.ts": {
+    "mtime": 1796166461.5826342,
+    "ast_hash": "eddfdbf5f0d339207328823e16441ba6",
+    "semantic_hash": ""
+  },
+  "packages/server/tests/email-verify-usecases.test.ts": {
+    "mtime": 1796166192.747718,
+    "ast_hash": "6751138f9e3a9aba8ed5602a8bcdf504",
+    "semantic_hash": ""
+  },
+  "packages/server/tests/verify-email-usecase.test.ts": {
+    "mtime": 1796166285.8419278,
+    "ast_hash": "08678b0c73cc3d3fa3b2c0ae43e418f2",
     "semantic_hash": ""
   }
 }
