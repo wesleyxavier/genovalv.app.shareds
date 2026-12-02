@@ -75,4 +75,27 @@ describe('onExecutePostLogin', () => {
     expect(apiWithAuth.idToken.setCustomClaim).toHaveBeenCalledWith('https://custom.genova/environment', 'production');
     expect(apiWithAuth.accessToken.setCustomClaim).toHaveBeenCalledWith('https://custom.genova/genova_admin', true);
   });
+
+  it('skips genova_admin claim when user_metadata.genova_admin is undefined', async () => {
+    const api = createApi();
+    await onExecutePostLogin(
+      {
+        user: {
+          email_verified: true,
+          app_metadata: { sql_id: 'u-1', cpf: '000', bindings: [binding()] },
+          user_metadata: {},
+        },
+        authorization: {},
+      },
+      api,
+    );
+    expect(api.idToken.setCustomClaim).not.toHaveBeenCalledWith(
+      expect.stringContaining('genova_admin'),
+      expect.anything(),
+    );
+    expect(api.accessToken.setCustomClaim).not.toHaveBeenCalledWith(
+      expect.stringContaining('genova_admin'),
+      expect.anything(),
+    );
+  });
 });
