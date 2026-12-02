@@ -300,8 +300,8 @@
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1796198851.3464935,
-    "ast_hash": "53351a1cf4951736f227b81b6215c4b1",
+    "mtime": 1796248042.6006002,
+    "ast_hash": "3753ac5f54b0b2edeac23418fe8ab695",
     "semantic_hash": ""
   },
   "README.md": {
@@ -2967,6 +2967,21 @@
   "packages/elements/tests/data-table.tree.test.ts": {
     "mtime": 1796216109.275276,
     "ast_hash": "cff5f045c3f6fa13d9cfa3ad98318996",
+    "semantic_hash": ""
+  },
+  ".agents/agents/agent-revisor-lit.md": {
+    "mtime": 1796248738.5060506,
+    "ast_hash": "ba24a21c94dab349a2386c31aa130a4e",
+    "semantic_hash": ""
+  },
+  ".agents/agents/hydrogen-executor.md": {
+    "mtime": 1796248733.638014,
+    "ast_hash": "d1a874ecbfc5b8fe5489133da7dba4a3",
+    "semantic_hash": ""
+  },
+  ".agents/agents/queen3.6-llama-executor.md": {
+    "mtime": 1796248734.89189,
+    "ast_hash": "542b97d0c0c22474ee76ce53930e2591",
     "semantic_hash": ""
   }
 }

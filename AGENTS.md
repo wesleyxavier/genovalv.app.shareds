@@ -71,3 +71,8 @@ Monorepo `npm workspaces` (`packages/*` e `playground`):
 - Não edite arquivos gerados em `dist/`, `test-results/` ou `playwright-report/`.
 - Não instale Nginx/OpenSSL/mkcert no host nem versione certificados/chaves (`*.pem`, `*.key`, `*.crt`) nem credenciais do Cloudflare.
 - Não monte o cache do Nginx em bind mount do Windows (sempre MISS); mantenha em `tmpfs`.
+
+
+## Qualidade de Código
+
+- Ao implementar ou revisar código (specs/tasks), carregue e siga a skill `clean-code` (`~/.gemini/config/skills/clean-code/SKILL.md` ou `.agents/skills/clean-code/SKILL.md`).
