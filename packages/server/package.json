@@ -1,6 +1,6 @@
 {
   "name": "@genovalv/server",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "private": true,
   "type": "module",
   "main": "./dist/index.js",
@@ -21,16 +21,16 @@
   },
   "dependencies": {
     "dotenv": "^18.0.10",
-    "jose": "^6.2.18"
+    "jose": "^6.2.19"
   },
   "peerDependencies": {
-    "@genovalv/core": "^0.8.0"
+    "@genovalv/core": "^0.9.0"
   },
   "devDependencies": {
-    "@genovalv/core": "0.8.0",
-    "@types/node": "^22.0.0",
-    "typescript": "^5.8.2",
-    "vite": "^6.2.0",
-    "vitest": "^3.1.0"
+    "@genovalv/core": "0.9.0",
+    "@types/node": "^22.20.7",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6",
+    "vitest": "^5.1.2"
   }
 }

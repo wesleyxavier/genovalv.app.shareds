@@ -60,13 +60,13 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1796076963.1696942,
-    "ast_hash": "d2a11f7334fb6a3c5c34974343f1dd3c",
+    "mtime": 1796192559.587625,
+    "ast_hash": "f89201aad19f56daa7bc9a0f4037fcd4",
     "semantic_hash": ""
   },
   "packages/core/package.json": {
-    "mtime": 1796076963.1706982,
-    "ast_hash": "07d99032f1acd291b3de4e3f5c245022",
+    "mtime": 1796192559.5916257,
+    "ast_hash": "897918fa713d91ba6a6ca28bcbc50241",
     "semantic_hash": ""
   },
   "packages/core/src/index.ts": {
@@ -105,8 +105,8 @@
     "semantic_hash": ""
   },
   "packages/elements/package.json": {
-    "mtime": 1796076963.1762092,
-    "ast_hash": "bc85981c682dfd0df3906c4e8a6a2a93",
+    "mtime": 1796192559.5936258,
+    "ast_hash": "da1787e9f9571e46ed3b2ae70383a4d1",
     "semantic_hash": ""
   },
   "packages/elements/src/components/genova-action-button.ts": {
@@ -190,8 +190,8 @@
     "semantic_hash": ""
   },
   "packages/tokens/package.json": {
-    "mtime": 1796076963.19989,
-    "ast_hash": "667bb396712d43bdb3583a80aa974189",
+    "mtime": 1796192559.5755382,
+    "ast_hash": "74895ba4f92e00c82b059875c1af63bd",
     "semantic_hash": ""
   },
   "playground/e2e/login-foundation.spec.ts": {
@@ -200,8 +200,8 @@
     "semantic_hash": ""
   },
   "playground/package.json": {
-    "mtime": 1796076963.2021124,
-    "ast_hash": "d95e46814a85a1f409ab42416f8a475a",
+    "mtime": 1796192559.6041389,
+    "ast_hash": "4ebd9b3df16cf59c88f28db742b67234",
     "semantic_hash": ""
   },
   "playwright.config.ts": {
@@ -305,8 +305,8 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1796188699.4491765,
-    "ast_hash": "f413bf8ab68f6290663d482ea9ea089b",
+    "mtime": 1796192938.5630114,
+    "ast_hash": "2ee04e98abcba91caba70ac65e5f9bb3",
     "semantic_hash": ""
   },
   "docker-compose.yml": {
@@ -530,13 +530,13 @@
     "semantic_hash": ""
   },
   "packages/core/tests/post-login-action.test.ts": {
-    "mtime": 1795841834.0978415,
-    "ast_hash": "580d1917248c224bba9da3d9bce997e8",
+    "mtime": 1796192904.630071,
+    "ast_hash": "fc5ad5d00ee8fdf934099a5353a543be",
     "semantic_hash": ""
   },
   "packages/server/package.json": {
-    "mtime": 1796076963.1993654,
-    "ast_hash": "5b1e9493dcaaeea3848b1b8150e4a9ed",
+    "mtime": 1796192559.6061394,
+    "ast_hash": "c0343cb73860f1d9bb267efb306676bd",
     "semantic_hash": ""
   },
   "packages/server/src/application/use-cases/auth/backchannel-logout.usecase.ts": {
@@ -2895,8 +2895,8 @@
     "semantic_hash": ""
   },
   "packages/server/src/infrastructure/security/jwe-token-cookie.gateway.ts": {
-    "mtime": 1796188699.508158,
-    "ast_hash": "9a4e5b4990eeda6ee8c673c045985760",
+    "mtime": 1796192631.9613981,
+    "ast_hash": "f2fd460097fd53a16ad08561728b85bf",
     "semantic_hash": ""
   },
   "packages/server/tests/build-token-cookie-headers.test.ts": {
