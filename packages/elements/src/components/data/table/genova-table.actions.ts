@@ -9,8 +9,8 @@ export function renderRowActions(
   onAction: RowActionHandler,
 ): TemplateResult {
   return html`<span class="row-actions">
-    ${actions.map((action) => html`
-      <button type="button" class="icon-btn" data-action=${action.id} title=${action.label}
+    ${actions.filter((action) => !action.hidden).map((action) => html`
+      <button type="button" class="icon-btn" data-action=${action.id} title=${action.title ?? action.label}
         aria-label=${action.disabled ? `${action.label} (${unavailableLabel})` : action.label}
         aria-disabled=${action.disabled ? 'true' : nothing}
         data-variant=${action.variant ?? nothing}

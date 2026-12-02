@@ -5,13 +5,15 @@ export interface TableColumn {
   sortable?: boolean;
 }
 
-export type TableActionIcon = 'edit' | 'block' | 'enable' | 'delete' | 'lock' | 'chevron-right';
+export type TableActionIcon = 'edit' | 'block' | 'enable' | 'delete' | 'lock' | 'chevron-right' | 'building-plus';
 
 export interface TableRowAction {
   id: string;
   label: string;
+  title?: string;
   icon: TableActionIcon;
   disabled?: boolean;
+  hidden?: boolean;
   /** `danger` highlights a destructive action. */
   variant?: 'default' | 'danger';
 }
@@ -37,6 +39,7 @@ export type TableCell = string | TableCellObject;
 
 export interface TableRow {
   id: string;
+  parentId?: string | null;
   label?: string;
   cells: Record<string, TableCell>;
   actions?: TableRowAction[];

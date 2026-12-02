@@ -9,6 +9,7 @@ export interface TableBody extends Omit<TableStateRow, 'columnCount'> {
   rows: readonly TableRow[];
   columns: readonly TableColumn[];
   withActions: boolean;
+  isTree?: boolean;
   selectable: boolean;
   selectedIds: readonly string[];
   onSelect: (selectedIds: string[]) => void;
@@ -27,7 +28,7 @@ export function renderBody(t: Translate, body: TableBody): TemplateResult | unkn
   return repeat(rows, (row) => row.id, (row) => {
     const selected = selectable && selectedIds.includes(row.id);
     return renderRow({
-      row, columns, withActions, selected, actionsLabel: t('table.actionsColumn'),
+      row, columns, withActions, isTree: Boolean(body.isTree), selected, actionsLabel: t('table.actionsColumn'),
       unavailableLabel: t('table.unavailable'),
       onAction: (actionId) => body.onAction(row.id, actionId),
       selection: selectable ? renderSelectionBox({

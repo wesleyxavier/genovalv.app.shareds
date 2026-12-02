@@ -18,6 +18,7 @@ export const ICON_SHAPES = {
   warning: svg`<path d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"></path>`,
   chevron: svg`<path d="M9 18l6-6-6-6"></path>`,
   user: svg`<path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2M12 11a4 4 0 100-8 4 4 0 000 8z"></path>`,
+  'building-plus': svg`<path d="M3 21h10M5 21V5a1 1 0 011-1h6a1 1 0 011 1v16M8 8h2M8 12h2M8 16h2M18 11v6M15 14h6"></path>`,
 } satisfies Record<string, SVGTemplateResult>;
 
 export type IconName = keyof typeof ICON_SHAPES;

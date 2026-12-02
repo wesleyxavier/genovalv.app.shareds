@@ -2330,8 +2330,8 @@
     "semantic_hash": ""
   },
   "packages/core/src/domain/dtos/data-table.dto.ts": {
-    "mtime": 1796076963.174207,
-    "ast_hash": "2674bb6141087239b3625e064f66a5ea",
+    "mtime": 1796216079.7167766,
+    "ast_hash": "0cdc4fb3c5abaedb5186a8c705d26ad0",
     "semantic_hash": ""
   },
   "packages/core/src/domain/helpers/data-table.helpers.ts": {
@@ -2350,8 +2350,8 @@
     "semantic_hash": ""
   },
   "packages/elements/src/components/data/table/genova-table.actions.ts": {
-    "mtime": 1796076963.1802082,
-    "ast_hash": "2a20a6287ba1ea0aa526e7390c716e80",
+    "mtime": 1796216081.3720884,
+    "ast_hash": "ccc2832d81db12c68bb11705ac11b0e4",
     "semantic_hash": ""
   },
   "packages/elements/src/components/data/table/genova-table.cells.styles.ts": {
@@ -2370,13 +2370,13 @@
     "semantic_hash": ""
   },
   "packages/elements/src/components/data/table/genova-table.styles.ts": {
-    "mtime": 1796062289.8963993,
-    "ast_hash": "f0d996bf9ee771c6dc7f9adc9474161d",
+    "mtime": 1796216102.6197019,
+    "ast_hash": "2b64c17225393b9d4ea37506d4014961",
     "semantic_hash": ""
   },
   "packages/elements/src/components/data/table/genova-table.ts": {
-    "mtime": 1796062289.8979115,
-    "ast_hash": "f3cbdab332ec695ed85d4050ada7b8f0",
+    "mtime": 1796216092.2220912,
+    "ast_hash": "88fab8d31b2d4b97b97bc4287d57329b",
     "semantic_hash": ""
   },
   "packages/elements/tests/data-table.cells.test.ts": {
@@ -2495,8 +2495,8 @@
     "semantic_hash": ""
   },
   "packages/elements/src/components/data/table/genova-table.body.ts": {
-    "mtime": 1796076963.1817117,
-    "ast_hash": "98f807269b203cc42346ecc8190ffedb",
+    "mtime": 1796216093.1831164,
+    "ast_hash": "8a15ab13130889584dfed8126c8c0b37",
     "semantic_hash": ""
   },
   "packages/elements/src/components/data/table/genova-table.header.ts": {
@@ -2505,8 +2505,8 @@
     "semantic_hash": ""
   },
   "packages/elements/src/components/data/table/genova-table.row.ts": {
-    "mtime": 1796076963.1832535,
-    "ast_hash": "4d9d87ff19ce1723f33d95247349dd1b",
+    "mtime": 1796216094.1533957,
+    "ast_hash": "ac3c26e64f79a12d6ae1db34dc7178a0",
     "semantic_hash": ""
   },
   "packages/elements/src/components/data/table/genova-table.selection.ts": {
@@ -2690,8 +2690,8 @@
     "semantic_hash": ""
   },
   "packages/elements/src/components/primitives/genova-icon.paths.ts": {
-    "mtime": 1796076963.190258,
-    "ast_hash": "17c68aeb484aa23d66f8a2d34534ae1d",
+    "mtime": 1796216080.657831,
+    "ast_hash": "f9b90327565c623c7b24df88dbb91804",
     "semantic_hash": ""
   },
   "packages/elements/tests/data-table.row-actions.test.ts": {
@@ -2962,6 +2962,11 @@
   "packages/server/tests/verify-app-setup-login.test.ts": {
     "mtime": 1796210116.4820218,
     "ast_hash": "0d0d9ed096025af17b8672cd3e591073",
+    "semantic_hash": ""
+  },
+  "packages/elements/tests/data-table.tree.test.ts": {
+    "mtime": 1796216109.275276,
+    "ast_hash": "cff5f045c3f6fa13d9cfa3ad98318996",
     "semantic_hash": ""
   }
 }

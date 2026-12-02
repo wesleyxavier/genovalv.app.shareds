@@ -24,4 +24,16 @@ export const tableStyles = css`
   slot[name='footer']::slotted(*) {
     display: block; border-top: 1px solid var(--gnv-outline-variant, #e7e2d8);
   }
+  tbody tr:hover,
+  tbody tr:focus-visible,
+  tbody tr:focus-within { background: var(--genova-surface-hover, rgba(15, 23, 42, 0.04)); outline: none; }
+  tbody tr:focus-visible { box-shadow: inset 2px 0 0 var(--genova-primary, #2563eb); }
+  tr[data-level="2"] td:first-of-type { position: relative; padding-left: 2.25rem; }
+  .tree-connector {
+    position: absolute; left: 0.9rem; top: 0; bottom: 50%; width: 0.9rem;
+    border-left: 1.5px solid var(--genova-border, #cbd5e1);
+    border-bottom: 1.5px solid var(--genova-border, #cbd5e1);
+    border-bottom-left-radius: 4px;
+    pointer-events: none;
+  }
 `;

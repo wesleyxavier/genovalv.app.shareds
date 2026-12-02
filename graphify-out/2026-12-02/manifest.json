@@ -305,8 +305,8 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1796208581.1043105,
-    "ast_hash": "abb0947969d707abe20d040c8f9f390e",
+    "mtime": 1796210717.59043,
+    "ast_hash": "01061e3063180abe9675d4677406808a",
     "semantic_hash": ""
   },
   "docker-compose.yml": {
@@ -2720,8 +2720,8 @@
     "semantic_hash": ""
   },
   "playground/e2e/image-cropper.spec.ts": {
-    "mtime": 1796076963.2010694,
-    "ast_hash": "896c05f46af8587bcb34adb9ce7b1a62",
+    "mtime": 1796210931.634069,
+    "ast_hash": "cac24d55422f2704e332a43eb262a72d",
     "semantic_hash": ""
   },
   "playground/src/stories/atoms/image-cropper.stories.ts": {
@@ -2835,8 +2835,8 @@
     "semantic_hash": ""
   },
   "specs/017-shared-session-email-verify-avatar/tasks.md": {
-    "mtime": 1796210254.7744107,
-    "ast_hash": "cf174d8882d3091c78500566baf885cb",
+    "mtime": 1796210951.4689395,
+    "ast_hash": "38e3dba4b21e643718776ad80ff599b9",
     "semantic_hash": ""
   },
   "packages/server/src/application/use-cases/auth/clock-port.ts": {
