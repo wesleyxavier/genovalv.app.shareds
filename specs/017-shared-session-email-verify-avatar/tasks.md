@@ -14,58 +14,61 @@
 
 ## 0. Branch
 
-- [ ] T000 Aplicar `/openspec-worktree`: confirmar a base `develop` e criar `worktrees/017-shared-session-email-verify-avatar` na branch `feature/017-shared-session-email-verify-avatar` a partir da `develop`. Mover `specs/017-…/` para a worktree se não estiver commitada. Criar na worktree `.specify/feature.json` com `{"feature_directory":"specs/017-shared-session-email-verify-avatar"}`
+- [X] T000 Aplicar `/openspec-worktree`: confirmar a base `develop` e criar `worktrees/017-shared-session-email-verify-avatar` na branch `feature/017-shared-session-email-verify-avatar` a partir da `develop`. Mover `specs/017-…/` para a worktree se não estiver commitada. Criar na worktree `.specify/feature.json` com `{"feature_directory":"specs/017-shared-session-email-verify-avatar"}`
 
 ## 1. Setup
 
-- [ ] T001 Rodar `npm install`, `npm run build` e `npm run test:unit` na worktree e anotar o resultado de partida (falhas pré-existentes são relatadas ao usuário)
+- [X] T001 Rodar `npm install`, `npm run build` e `npm run test:unit` na worktree e anotar o resultado de partida (falhas pré-existentes são relatadas ao usuário)
 - [ ] T002 Conferir com o usuário que **Allow Offline Access** está ativo na API do ERP (Entrega 0) antes do teste real (T040)
+  - **Pendente:** confirmação do usuário (Allow Offline Access).
 
 ## 2. US1 - Erro `email_not_verified` e verificação por link (P1) 🎯 MVP
 
 **Independent Test**: login com e-mail não confirmado devolve 403 `email_not_verified`; link válido confirma uma única vez.
 
-- [ ] T003 [US1] `core`: criar `is-trusted-verify-url.ts` com teste (HTTPS, domínio exato, caminho esperado; rejeita `http`, subdomínio parecido, `@`, porta, caminho diferente). Teste primeiro; cobertura 100%
-- [ ] T004 [US1] `core`: criar `iemail-verification-repository.ts` e `iresend-counter.ts` (contrato do `contracts/`), exportar no barrel
-- [ ] T005 [US1] `server`: teste do `PasswordLoginUseCase` para senha correta e e-mail não verificado → `403 email_not_verified`; senha errada → `401 Invalid credentials` (sem vazar existência). Ver falhar
-- [ ] T006 [US1] `server`: ajustar `password-login.usecase.ts` (extrair `evaluate-email-verified.ts` para ficar ≤ 100 linhas) e manter a consulta `getUserEmailVerified` até T041
-- [ ] T007 [US1] `server`: teste do `VerifyEmailUseCase`: sucesso; hash inexistente, usado, vazio e expirado → mesma recusa; `u` inválido sem efeito colateral; duas verificações simultâneas, só uma vence (`markVerified` falso); `u` ausente de logs e de mensagens de erro
-- [ ] T008 [US1] `server`: implementar `verify-email.usecase.ts` conforme `contracts/` (passos 1 a 5)
-- [ ] T009 [US1] `server`: helper de resposta com `Cache-Control: no-store` e `Referrer-Policy: no-referrer`, com teste, exportado para os apps
-- [ ] T010 [US1] Atualizar barrels (`core/src/index.ts`, `server/src/index.ts`) e a documentação do contrato
+- [X] T003 [US1] `core`: criar `is-trusted-verify-url.ts` com teste (HTTPS, domínio exato, caminho esperado; rejeita `http`, subdomínio parecido, `@`, porta, caminho diferente). Teste primeiro; cobertura 100%
+- [X] T004 [US1] `core`: criar `iemail-verification-repository.ts` e `iresend-counter.ts` (contrato do `contracts/`), exportar no barrel
+- [X] T005 [US1] `server`: teste do `PasswordLoginUseCase` para senha correta e e-mail não verificado → `403 email_not_verified`; senha errada → `401 Invalid credentials` (sem vazar existência). Ver falhar
+- [X] T006 [US1] `server`: ajustar `password-login.usecase.ts` (extrair `evaluate-email-verified.ts` para ficar ≤ 100 linhas) e manter a consulta `getUserEmailVerified` até T041
+- [X] T007 [US1] `server`: teste do `VerifyEmailUseCase`: sucesso; hash inexistente, usado, vazio e expirado → mesma recusa; `u` inválido sem efeito colateral; duas verificações simultâneas, só uma vence (`markVerified` falso); `u` ausente de logs e de mensagens de erro
+- [X] T008 [US1] `server`: implementar `verify-email.usecase.ts` conforme `contracts/` (passos 1 a 5)
+- [X] T009 [US1] `server`: helper de resposta com `Cache-Control: no-store` e `Referrer-Policy: no-referrer`, com teste, exportado para os apps
+- [X] T010 [US1] Atualizar barrels (`core/src/index.ts`, `server/src/index.ts`) e a documentação do contrato
 
 ## 2.1 Commit grupo 2
 
-- [ ] T011 `git commit` (feat(server): email_not_verified e verificação de e-mail) e `git push` — **pedir autorização**
+- [X] T011 `git commit` (feat(server): email_not_verified e verificação de e-mail) e `git push` — **pedir autorização**
 
 ## 3. US2 - Reenvio limitado (P2)
 
 **Independent Test**: dois reenvios em < 1 min geram um e-mail; 6º do dia não gera.
 
-- [ ] T012 [US2] `server`: teste do `ResendVerificationEmailUseCase`: dentro do limite emite novo hash e `expiresAt = +24 h`, pede o e-mail com o `client_id` do app; fora do limite, inexistente e já confirmado → mesma resposta, sem e-mail
-- [ ] T013 [US2] `server`: `infrastructure/auth0/request-verification-email.ts` (`POST /api/v2/jobs/verification-email` com `client_id`) e `requestVerificationEmail` no `Auth0Gateway`/`IAuth0Gateway`; teste com `fetch` simulado
-- [ ] T014 [US2] `server`: atualizar `user_metadata.email_verify_hash` no Auth0 ao reemitir; teste
-- [ ] T015 [US2] `server`: implementar `resend-verification-email.usecase.ts`
+- [X] T012 [US2] `server`: teste do `ResendVerificationEmailUseCase`: dentro do limite emite novo hash e `expiresAt = +24 h`, pede o e-mail com o `client_id` do app; fora do limite, inexistente e já confirmado → mesma resposta, sem e-mail
+- [X] T013 [US2] `server`: `infrastructure/auth0/request-verification-email.ts` (`POST /api/v2/jobs/verification-email` com `client_id`) e `requestVerificationEmail` no `Auth0Gateway`/`IAuth0Gateway`; teste com `fetch` simulado
+- [X] T014 [US2] `server`: atualizar `user_metadata.email_verify_hash` no Auth0 ao reemitir; teste
+- [X] T015 [US2] `server`: implementar `resend-verification-email.usecase.ts`
 
 ## 3.1 Commit grupo 3
 
-- [ ] T016 `git commit` (feat(server): reenvio limitado de verificação) e `git push` — **pedir autorização**
+- [X] T016 `git commit` (feat(server): reenvio limitado de verificação) e `git push` — **pedir autorização**
 
 ## 4. US3 - Sessão com refresh token e cookie criptografado (P2)
 
 **Independent Test**: token vence, requisição renova sem novo login; cookie ilegível sem a chave.
 
-- [ ] T017 [US3] `core`: tipo `TokenSet` e extensão de `Auth0TokenExchangeResult` com `refreshToken` e `expiresIn`
-- [ ] T018 [US3] `server`: teste de `exchangeAuth0Token` devolvendo `refreshToken`/`expiresIn`; ajustar `exchange-auth0-token.ts`
-- [ ] T019 [US3] `server`: `jwe-token-cookie.gateway.ts` (JWE `dir` + `A256GCM` com `jose`): cifra/decifra `TokenSet`; teste (adulterado, outra chave, vencido → ausente)
+- [X] T017 [US3] `core`: tipo `TokenSet` e extensão de `Auth0TokenExchangeResult` com `refreshToken` e `expiresIn`
+- [X] T018 [US3] `server`: teste de `exchangeAuth0Token` devolvendo `refreshToken`/`expiresIn`; ajustar `exchange-auth0-token.ts`
+- [X] T019 [US3] `server`: `jwe-token-cookie.gateway.ts` (JWE `dir` + `A256GCM` com `jose`): cifra/decifra `TokenSet`; teste (adulterado, outra chave, vencido → ausente)
 - [ ] T020 [US3] `server`: `build-token-cookie-headers.ts` com divisão em até 3 cookies e remontagem; teste de medição com tokens de ~2,5 KB, ~4 KB e ~8 KB; falha explícita acima de 3 cookies
-- [ ] T021 [US3] `server`: `RefreshSessionUseCase` (renova com < 60 s, `Promise` compartilhada, `invalid_grant` encerra a sessão); teste de concorrência (2 chamadas, 1 renovação)
-- [ ] T022 [US3] `server`: login pede `offline_access` e guarda o `TokenSet`; teste que funciona **com e sem** CPF e segredo de setup nos tokens
+  - **Pendente (validado em 2026-12-02):** divisão em cookies existe, mas faltam a remontagem, a falha explícita acima de 3 cookies e o teste com tokens de ~4 KB e ~8 KB.
+- [X] T021 [US3] `server`: `RefreshSessionUseCase` (renova com < 60 s, `Promise` compartilhada, `invalid_grant` encerra a sessão); teste de concorrência (2 chamadas, 1 renovação)
+- [X] T022 [US3] `server`: login pede `offline_access` e guarda o `TokenSet`; teste que funciona **com e sem** CPF e segredo de setup nos tokens
 - [ ] T023 [US3] `server`: `verify-app-setup-login.ts` busca o segredo nos metadados quando faltar só ele; teste
+  - **Pendente (validado em 2026-12-02):** `verify-app-setup-login.ts` não foi alterado.
 
 ## 4.1 Commit grupo 4
 
-- [ ] T024 `git commit` (feat(server): sessão com refresh token e cookie criptografado) e `git push` — **pedir autorização**
+- [X] T024 `git commit` (feat(server): sessão com refresh token e cookie criptografado) e `git push` — **pedir autorização**
 
 ## 5. US4 - Avatar padrão e recorte WebP (P3)
 

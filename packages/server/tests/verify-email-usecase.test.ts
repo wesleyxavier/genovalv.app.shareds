@@ -1,13 +1,14 @@
-import type { IEmailVerificationRepository } from '@genovalv/core';
+import { AUTH0_VERIFY_EMAIL_PATHS, type IEmailVerificationRepository } from '@genovalv/core';
 import { describe, expect, it, vi } from 'vitest';
 import { VerifyEmailUseCase } from '../src/index';
-import { systemClock } from '../src/application/use-cases/auth/clock-port';
 
 describe('VerifyEmailUseCase (T007/T008)', () => {
-  const validHash = 'valid-hash-123';
+  const validHash = '3f6c1c52-9a0e-4c53-9c1f-0a6f4d2b7e11';
   const userId = 'user-1';
-  const redirectUrl = 'https://portal.genova.cloud/verify-email?done=1';
+  const ticketUrl = 'https://genova-dev.us.auth0.com/u/email-verification?ticket=secret-ticket#';
   const now = new Date('2026-12-01T12:00:00Z');
+  const auth0 = { domain: 'genova-dev.us.auth0.com', paths: AUTH0_VERIFY_EMAIL_PATHS };
+  const failed = { ok: false, code: 'verify_failed' };
 
   const makeRepo = (overrides: Partial<IEmailVerificationRepository> = {}) =>
     ({
@@ -17,123 +18,58 @@ describe('VerifyEmailUseCase (T007/T008)', () => {
       ...overrides,
     }) as unknown as IEmailVerificationRepository;
 
-  const makeClock = (d: Date) => ({ now: () => d });
+  const makeUseCase = (repo: IEmailVerificationRepository, at: Date = now) =>
+    new VerifyEmailUseCase(repo, { now: () => at }, auth0);
 
-  it('returns redirectUrl on success with valid hash', async () => {
-    const repo = makeRepo({
-      findByHash: vi.fn().mockResolvedValue({ userId, expiresAt: new Date('2026-12-02') }),
-      markVerified: vi.fn().mockResolvedValue(true),
-    });
-    const uc = new VerifyEmailUseCase(repo, makeClock(now));
+  const valid = () => makeRepo({ findByHash: vi.fn().mockResolvedValue({ userId, expiresAt: new Date('2026-12-02') }) });
 
-    const res = await uc.execute({
-      hash: validHash,
-      verifyUrl: 'https://portal.genova.cloud/verify-email?u=https%3A%2F%2Fapp.genova.cloud',
-    });
+  it('redirects to the Auth0 ticket URL itself on success', async () => {
+    const repo = valid();
+    const res = await makeUseCase(repo).execute({ hash: validHash, verifyUrl: ticketUrl });
 
-    expect(res).toEqual({ ok: true, redirectUrl: 'https://app.genova.cloud' });
+    expect(res).toEqual({ ok: true, redirectUrl: ticketUrl });
     expect(repo.markVerified).toHaveBeenCalledWith(userId, validHash);
   });
 
-  it('returns verify_failed when hash not found', async () => {
-    const repo = makeRepo({ findByHash: vi.fn().mockResolvedValue(null) });
-    const uc = new VerifyEmailUseCase(repo, makeClock(now));
-
-    const res = await uc.execute({
-      hash: 'no-such-hash',
-      verifyUrl: 'https://portal.genova.cloud/verify-email?u=https%3A%2F%2Fapp.genova.cloud',
-    });
-
-    expect(res).toEqual({ ok: false, code: 'verify_failed' });
-  });
-
-  it('returns verify_failed when hash expired', async () => {
-    const repo = makeRepo({
-      findByHash: vi.fn().mockResolvedValue({
-        userId, expiresAt: new Date('2026-11-30T12:00:00Z'),
-      }),
-    });
-    const uc = new VerifyEmailUseCase(repo, makeClock(now));
-
-    const res = await uc.execute({
-      hash: validHash,
-      verifyUrl: 'https://portal.genova.cloud/verify-email?u=https%3A%2F%2Fapp.genova.cloud',
-    });
-
-    expect(res).toEqual({ ok: false, code: 'verify_failed' });
-  });
-
-  it('returns verify_failed when expiresAt is null (already used)', async () => {
-    const repo = makeRepo({
-      findByHash: vi.fn().mockResolvedValue({ userId, expiresAt: null }),
-    });
-    const uc = new VerifyEmailUseCase(repo, makeClock(now));
-
-    const res = await uc.execute({
-      hash: validHash,
-      verifyUrl: 'https://portal.genova.cloud/verify-email?u=https%3A%2F%2Fapp.genova.cloud',
-    });
-
-    expect(res).toEqual({ ok: false, code: 'verify_failed' });
-  });
-
-  it('rejects untrusted verifyUrl without side effects', async () => {
+  it('refuses a URL that is not on the Auth0 domain, with no side effect', async () => {
     const repo = makeRepo();
-    const uc = new VerifyEmailUseCase(repo, makeClock(now));
+    const res = await makeUseCase(repo).execute({ hash: validHash, verifyUrl: 'https://evil.com/u/email-verification?ticket=x' });
 
-    const res = await uc.execute({
-      hash: validHash,
-      verifyUrl: 'https://evil.com/verify-email?u=https%3A%2F%2Fapp.genova.cloud',
-    });
+    expect(res).toEqual(failed);
+    expect(repo.findByHash).not.toHaveBeenCalled();
+    expect(repo.markVerified).not.toHaveBeenCalled();
+  });
 
-    expect(res).toEqual({ ok: false, code: 'verify_failed' });
+  it('refuses the app portal URL that the old validator trusted', async () => {
+    const res = await makeUseCase(makeRepo()).execute({ hash: validHash, verifyUrl: 'https://portal.genova.cloud/verify-email' });
+    expect(res).toEqual(failed);
+  });
+
+  it.each([
+    ['unknown hash', makeRepo()],
+    ['already used (no expiry)', makeRepo({ findByHash: vi.fn().mockResolvedValue({ userId, expiresAt: null }) })],
+    ['expired', makeRepo({ findByHash: vi.fn().mockResolvedValue({ userId, expiresAt: new Date('2026-11-30T12:00:00Z') }) })],
+    ['lost a concurrent verification', makeRepo({
+      findByHash: vi.fn().mockResolvedValue({ userId, expiresAt: new Date('2026-12-02') }),
+      markVerified: vi.fn().mockResolvedValue(false),
+    })],
+  ])('gives the same refusal for %s', async (_label, repo) => {
+    expect(await makeUseCase(repo).execute({ hash: validHash, verifyUrl: ticketUrl })).toEqual(failed);
+  });
+
+  it('refuses an empty hash without querying', async () => {
+    const repo = makeRepo();
+    expect(await makeUseCase(repo).execute({ hash: '', verifyUrl: ticketUrl })).toEqual(failed);
     expect(repo.findByHash).not.toHaveBeenCalled();
   });
 
-  it('returns verify_failed when markVerified returns false (concurrent)', async () => {
-    const repo = makeRepo({
-      findByHash: vi.fn().mockResolvedValue({ userId, expiresAt: new Date('2026-12-02') }),
-      markVerified: vi.fn().mockResolvedValue(false),
-    });
-    const uc = new VerifyEmailUseCase(repo, makeClock(now));
-
-    const res = await uc.execute({
-      hash: validHash,
-      verifyUrl: 'https://portal.genova.cloud/verify-email?u=https%3A%2F%2Fapp.genova.cloud',
-    });
-
-    expect(res).toEqual({ ok: false, code: 'verify_failed' });
+  it('never echoes the ticket URL in a refusal', async () => {
+    const res = await makeUseCase(makeRepo()).execute({ hash: validHash, verifyUrl: ticketUrl });
+    expect(JSON.stringify(res)).not.toContain('secret-ticket');
   });
 
-  it('omits verifyUrl from error messages and logs', async () => {
-    const repo = makeRepo({ findByHash: vi.fn().mockResolvedValue(null) });
-    const clock = {
-      now: () => now,
-    };
-    const uc = new VerifyEmailUseCase(repo, clock);
-
-    const res = await uc.execute({
-      hash: validHash,
-      verifyUrl: 'https://portal.genova.cloud/verify-email?u=https%3A%2F%2Fsecret.app%2Fdashboard',
-    });
-
-    expect(res).toEqual({ ok: false, code: 'verify_failed' });
-    // verifyUrl should not appear in the response
-    expect(typeof res).toBe('object');
-    if ('ok' in res && !res.ok) {
-      expect(JSON.stringify(res)).not.toContain('secret.app');
-    }
-  });
-
-  it('handles empty hash string', async () => {
-    const repo = makeRepo({ findByHash: vi.fn().mockResolvedValue(null) });
-    const uc = new VerifyEmailUseCase(repo, makeClock(now));
-
-    const res = await uc.execute({
-      hash: '',
-      verifyUrl: 'https://portal.genova.cloud/verify-email?u=https%3A%2F%2Fapp.genova.cloud',
-    });
-
-    expect(res).toEqual({ ok: false, code: 'verify_failed' });
+  it('accepts a hash exactly at its expiry instant', async () => {
+    const repo = makeRepo({ findByHash: vi.fn().mockResolvedValue({ userId, expiresAt: now }) });
+    expect(await makeUseCase(repo).execute({ hash: validHash, verifyUrl: ticketUrl })).toEqual({ ok: true, redirectUrl: ticketUrl });
   });
 });

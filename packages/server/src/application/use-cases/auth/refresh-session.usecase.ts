@@ -8,49 +8,31 @@ export type RefreshTokenFn = (refreshToken: string) => Promise<TokenSet | null>;
 
 const EXPIRY_THRESHOLD_MS = 60_000;
 
-let _activeRefresh: Promise<RefreshSessionOutcome> | null = null;
-
 export class RefreshSessionUseCase {
+  /** In-flight renewals keyed by refresh token: one renewal per session, never shared across sessions. */
+  private readonly inFlight = new Map<string, Promise<RefreshSessionOutcome>>();
+
   constructor(private readonly refreshTokenFn: RefreshTokenFn) {}
 
   async execute(tokenSet: TokenSet): Promise<RefreshSessionOutcome> {
-    const now = Date.now();
-    const timeLeft = tokenSet.accessExpiresAt - now;
+    if (tokenSet.accessExpiresAt - Date.now() > EXPIRY_THRESHOLD_MS) return { ok: true, tokenSet };
+    if (!tokenSet.refreshToken) return { ok: false, reason: 'expired' };
 
-    if (timeLeft > EXPIRY_THRESHOLD_MS) {
-      return { ok: true, tokenSet };
-    }
-
-    if (!_activeRefresh) {
-      _activeRefresh = this._doRefresh(tokenSet.refreshToken);
-    }
-
-    try {
-      return await _activeRefresh;
-    } finally {
-      if (_activeRefresh) {
-        _activeRefresh = null;
-      }
-    }
+    const key = tokenSet.refreshToken;
+    const pending = this.inFlight.get(key) ?? this.renew(key);
+    this.inFlight.set(key, pending);
+    return pending;
   }
 
-  private async _doRefresh(refreshToken?: string): Promise<RefreshSessionOutcome> {
-    if (!refreshToken) return { ok: false, reason: 'expired' };
-
+  private async renew(refreshToken: string): Promise<RefreshSessionOutcome> {
     try {
-      const newTokenSet = await this.refreshTokenFn(refreshToken);
-      if (!newTokenSet) return { ok: false, reason: 'network_error' };
-      return { ok: true, tokenSet: newTokenSet };
+      const tokenSet = await this.refreshTokenFn(refreshToken);
+      return tokenSet ? { ok: true, tokenSet } : { ok: false, reason: 'network_error' };
     } catch (err) {
-      const message = err instanceof Error ? err.message : '';
-      if (message.includes('invalid_grant')) {
-        return { ok: false, reason: 'invalid_grant' };
-      }
-      return { ok: false, reason: 'network_error' };
+      const invalidGrant = err instanceof Error && err.message.includes('invalid_grant');
+      return { ok: false, reason: invalidGrant ? 'invalid_grant' : 'network_error' };
+    } finally {
+      this.inFlight.delete(refreshToken);
     }
   }
-}
-
-export function resetRefreshPromise(): void {
-  _activeRefresh = null;
 }

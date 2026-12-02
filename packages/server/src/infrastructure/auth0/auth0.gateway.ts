@@ -5,8 +5,10 @@ import type { Auth0GatewayConfig } from '../config/auth0-gateway-config';
 import { buildManagementUserBody } from './build-management-user-body';
 import { exchangeAuth0Token } from './exchange-auth0-token';
 import { fetchManagementUser } from './fetch-management-user';
+import { fetchUserEmailVerified } from './fetch-user-email-verified';
 import { ManagementTokenCache } from './management-token-cache';
 import { postAuth0Json } from './post-auth0-json';
+import { patchUserMetadata, requestVerificationEmailJob } from './verification-email';
 import { requestManagementToken } from './request-management-token';
 import { resolveAuth0BaseUrl } from './resolve-auth0-base-url';
 
@@ -74,20 +76,8 @@ export class Auth0Gateway implements IAuth0Gateway {
     return { auth0Id: rawId.startsWith('auth0|') ? rawId : `auth0|${rawId}`, emailVerified: Boolean(data.email_verified) };
   }
 
-  async getUserEmailVerified(userId: string, accessToken?: string): Promise<boolean | null> {
-    if (accessToken) {
-      try {
-        const res = await this.fetchFn(`${this.baseUrl}/userinfo`, { headers: { Authorization: `Bearer ${accessToken}` } });
-        if (res.ok) {
-          const info = (await res.json()) as { email_verified?: boolean };
-          if (typeof info.email_verified === 'boolean') return info.email_verified;
-        }
-      } catch { /* fallback to management API */ }
-    }
-    const mgmt = await this.obtainManagementToken();
-    if (!mgmt.ok || !userId) return null;
-    const data = await fetchManagementUser<{ email_verified?: boolean }>(this.baseUrl, userId, 'email_verified', mgmt.token, this.fetchFn);
-    return typeof data?.email_verified === 'boolean' ? data.email_verified : null;
+  getUserEmailVerified(userId: string, accessToken?: string) {
+    return fetchUserEmailVerified(this.baseUrl, this.fetchFn, () => this.obtainManagementToken(), userId, accessToken);
   }
 
   async getUserMetadata(userId: string): Promise<Auth0UserMetadataSnapshot | null> {
@@ -97,26 +87,11 @@ export class Auth0Gateway implements IAuth0Gateway {
     return data ? { appMetadata: data.app_metadata, userMetadata: data.user_metadata } : null;
   }
 
-  async requestVerificationEmail(userId: string): Promise<{ ok: true } | { ok: false; status: number }> {
-    const mgmt = await this.obtainManagementToken();
-    if (!mgmt.ok) return { ok: false, status: 500 };
-    const res = await postAuth0Json<{ ticket: string }>(
-      `${this.baseUrl}/api/v2/jobs/verification-email`,
-      { user_ids: [userId], email_type: 'verify_email' },
-      this.fetchFn,
-      mgmt.token,
-    );
-    return res ? { ok: true } : { ok: false, status: 500 };
+  requestVerificationEmail(userId: string, clientId: string) {
+    return requestVerificationEmailJob(this.baseUrl, this.fetchFn, () => this.obtainManagementToken(), userId, clientId);
   }
 
-  async updateUserMetadata(userId: string, metadata: Record<string, unknown>): Promise<boolean> {
-    const mgmt = await this.obtainManagementToken();
-    if (!mgmt.ok || !userId) return false;
-    const res = await this.fetchFn(`${this.baseUrl}/api/v2/users/${userId}`, {
-      method: 'PATCH',
-      headers: { Authorization: `Bearer ${mgmt.token}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ user_metadata: metadata }),
-    });
-    return res.ok;
+  updateUserMetadata(userId: string, metadata: Record<string, unknown>) {
+    return patchUserMetadata(this.baseUrl, this.fetchFn, () => this.obtainManagementToken(), userId, metadata);
   }
 }

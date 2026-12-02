@@ -1,4 +1,4 @@
-import { CompactEncrypt, compactDecrypt } from 'jose';
+´^Çimport { CompactEncrypt, compactDecrypt } from 'jose';
 import type { TokenSet } from '@genovalv/core';
 
 const ALGORITHM = 'dir';
