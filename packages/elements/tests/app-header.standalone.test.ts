@@ -12,6 +12,6 @@ describe('<genova-app-header> registered on its own', () => {
     document.body.appendChild(el);
     await el.updateComplete;
     const avatar = el.shadowRoot?.querySelector('genova-avatar');
-    expect(avatar?.shadowRoot?.querySelector('.initials')).toBeTruthy();
+    expect(avatar?.shadowRoot?.querySelector('svg.default-avatar')).toBeTruthy();
   });
 });

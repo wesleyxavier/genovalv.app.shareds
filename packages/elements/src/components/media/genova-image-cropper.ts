@@ -15,7 +15,7 @@ const REJECT_KEYS = {
   'multiple-files': 'avatar.rejectMultiple', unreadable: 'avatar.rejectUnreadable',
 } as const;
 
-/** Square crop with drag, zoom and keyboard; always delivers a 512x512 JPEG. */
+/** Square crop with drag, zoom and keyboard; always delivers a 512x512 WebP. */
 export class GenovaImageCropperElement extends LitElement {
   static override styles = [etapa1BaseStyles, cropStageStyles, imageCropperStyles];
 
@@ -23,7 +23,7 @@ export class GenovaImageCropperElement extends LitElement {
   @property({ type: Number }) maxSizeBytes = AVATAR_UPLOAD_CONFIG.maxSizeBytes;
 
   private readonly session = new CropSession(this, {
-    resolveMimeType: () => 'image/jpeg', size: AVATAR_MAX_OUTPUT_SIZE,
+    resolveMimeType: () => 'image/webp', size: AVATAR_MAX_OUTPUT_SIZE,
   });
   private readonly stage = cropStage(this.session, () => this.shadowRoot);
 

@@ -19,6 +19,14 @@ Camada compartilhada multi-framework para os frontends **Admin** (`AnalogJS`), *
 - Em serverless (ex.: Vercel), cada instância ativa emite o próprio token. Crie o gateway uma vez por processo para aproveitar o cache.
 - Mudança de scopes ou revogação no Auth0 só vale após a renovação do token ou o reinício/redeploy do app. Não há invalidação em `401`/`403`.
 
+## Sessão, verificação de e-mail e avatar (v0.9.0)
+
+- **Sessão com refresh token (`genova_tokens`)**: `JweTokenCookieGateway` cifra `TokenSet` (`accessToken`, `refreshToken`, `expiresAt`) em JWE (`dir` + `A256GCM`) usando `SESSION_ENCRYPTION_KEY`, com divisão em até 3 cookies (`buildTokenCookieHeaders`) e renovação automática via `RefreshSessionUseCase` (< 60 s, `Promise` compartilhada, `invalid_grant` encerra sessão).
+- **Verificação de e-mail**: `PasswordLoginUseCase` retorna `403 email_not_verified` quando não confirmado; `VerifyEmailUseCase` e `ResendVerificationEmailUseCase` implementam o contrato em `specs/017-shared-session-email-verify-avatar/contracts/email-verification-contract.md`, com `buildVerifyResponse` (`Cache-Control: no-store`, `Referrer-Policy: no-referrer`).
+- **Avatar padrão e recorte WebP 512×512**: `<genova-avatar>` exibe SVG padrão inline (`avatar.default.ts`) quando sem foto (`initials` mantida como obsoleta); `<genova-image-cropper>` exporta `image/webp` 512×512 (< 2 MB).
+- **Teste real do Auth0**: `packages/server/tests/real/auth0-real.test.ts` fica desligado por padrão; habilite com `AUTH0_REAL_TEST=true`.
+
+
 ## Tabela, paginação e avatar (v0.7.0)
 
 Todos os componentes abaixo aceitam `locale` (`pt-BR` padrão, `en-US`, `es-ES`). Eventos usam

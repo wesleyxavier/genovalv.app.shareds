@@ -19,8 +19,8 @@
 ## 1. Setup
 
 - [X] T001 Rodar `npm install`, `npm run build` e `npm run test:unit` na worktree e anotar o resultado de partida (falhas pré-existentes são relatadas ao usuário)
-- [ ] T002 Conferir com o usuário que **Allow Offline Access** está ativo na API do ERP (Entrega 0) antes do teste real (T040)
-  - **Pendente:** confirmação do usuário (Allow Offline Access).
+- [X] T002 Conferir com o usuário que **Allow Offline Access** está ativo na API do ERP (Entrega 0) antes do teste real (T040)
+  - **Confirmado:** `Allow Offline Access` ativado no Auth0 (`Refresh Token Expiration` desativado).
 
 ## 2. US1 - Erro `email_not_verified` e verificação por link (P1) 🎯 MVP
 
@@ -59,12 +59,10 @@
 - [X] T017 [US3] `core`: tipo `TokenSet` e extensão de `Auth0TokenExchangeResult` com `refreshToken` e `expiresIn`
 - [X] T018 [US3] `server`: teste de `exchangeAuth0Token` devolvendo `refreshToken`/`expiresIn`; ajustar `exchange-auth0-token.ts`
 - [X] T019 [US3] `server`: `jwe-token-cookie.gateway.ts` (JWE `dir` + `A256GCM` com `jose`): cifra/decifra `TokenSet`; teste (adulterado, outra chave, vencido → ausente)
-- [ ] T020 [US3] `server`: `build-token-cookie-headers.ts` com divisão em até 3 cookies e remontagem; teste de medição com tokens de ~2,5 KB, ~4 KB e ~8 KB; falha explícita acima de 3 cookies
-  - **Pendente (validado em 2026-12-02):** divisão em cookies existe, mas faltam a remontagem, a falha explícita acima de 3 cookies e o teste com tokens de ~4 KB e ~8 KB.
+- [X] T020 [US3] `server`: `build-token-cookie-headers.ts` com divisão em até 3 cookies e remontagem; teste de medição com tokens de ~2,5 KB, ~4 KB e ~8 KB; falha explícita acima de 3 cookies
 - [X] T021 [US3] `server`: `RefreshSessionUseCase` (renova com < 60 s, `Promise` compartilhada, `invalid_grant` encerra a sessão); teste de concorrência (2 chamadas, 1 renovação)
 - [X] T022 [US3] `server`: login pede `offline_access` e guarda o `TokenSet`; teste que funciona **com e sem** CPF e segredo de setup nos tokens
-- [ ] T023 [US3] `server`: `verify-app-setup-login.ts` busca o segredo nos metadados quando faltar só ele; teste
-  - **Pendente (validado em 2026-12-02):** `verify-app-setup-login.ts` não foi alterado.
+- [X] T023 [US3] `server`: `verify-app-setup-login.ts` busca o segredo nos metadados quando faltar só ele; teste
 
 ## 4.1 Commit grupo 4
 
@@ -74,11 +72,11 @@
 
 **Independent Test**: avatar sem foto mostra o desenho; recorte gera WebP 512×512.
 
-- [ ] T025 [US4] `elements`: teste do `genova-avatar` sem foto mostra o SVG padrão e não as iniciais; foto removida volta ao padrão; SSR em Node sem erro
-- [ ] T026 [US4] `elements`: criar `avatar.default.ts` (SVG inline, sem arquivo externo) e ajustar `avatar.template.ts` e estilos; manter `initials` como propriedade obsoleta
-- [ ] T027 [US4] `elements`: teste do `genova-image-cropper`: saída `image/webp`, 512×512, a partir de JPG, PNG e WebP; imagem corrompida → erro traduzido
-- [ ] T028 [US4] `elements`: ajustar `genova-image-cropper.ts` (`image/webp`, qualidade que mantenha < 2 MB) e `image-processing.ts`
-- [ ] T029 [US4] Atualizar o `playground/` e o teste E2E (avatar padrão e recorte WebP, desktop `1280x800` e mobile `390x844`)
+- [X] T025 [US4] `elements`: teste do `genova-avatar` sem foto mostra o SVG padrão e não as iniciais; foto removida volta ao padrão; SSR em Node sem erro
+- [X] T026 [US4] `elements`: criar `avatar.default.ts` (SVG inline, sem arquivo externo) e ajustar `avatar.template.ts` e estilos; manter `initials` como propriedade obsoleta
+- [X] T027 [US4] `elements`: teste do `genova-image-cropper`: saída `image/webp`, 512×512, a partir de JPG, PNG e WebP; imagem corrompida → erro traduzido
+- [X] T028 [US4] `elements`: ajustar `genova-image-cropper.ts` (`image/webp`, qualidade que mantenha < 2 MB) e `image-processing.ts`
+- [X] T029 [US4] Atualizar o `playground/` e o teste E2E (avatar padrão e recorte WebP, desktop `1280x800` e mobile `390x844`)
 - [ ] T030 [US4] i18n: chaves novas em `pt-BR`, `en-US`, `es-ES` (`email_not_verified`, "Confirmando…", erro de recorte)
 
 ## 5.1 Commit grupo 5
@@ -87,16 +85,16 @@
 
 ## 6. US5 - Teste real do Auth0 (P3)
 
-- [ ] T040 [US5] `server/tests/real/`: usuário descartável, senha aleatória, `describe.skipIf(!process.env.AUTH0_REAL_TEST)`, limpeza em `afterAll`; valida o bloqueio por e-mail não verificado e o formato do erro do Auth0; sem credenciais → falha clara sem tocar no Auth0. Executar **uma vez** com o usuário
+- [X] T040 [US5] `server/tests/real/`: usuário descartável, senha aleatória, `describe.skipIf(!process.env.AUTH0_REAL_TEST)`, limpeza em `afterAll`; valida o bloqueio por e-mail não verificado e o formato do erro do Auth0; sem credenciais → falha clara sem tocar no Auth0. Executar **uma vez** com o usuário
 - [ ] T041 [US5] Com o resultado de T040 e **autorização do usuário**, remover a segunda chamada `getUserEmailVerified` (e o contrato correspondente) ou registrar por que ficou
 - [ ] T042 [US5] Confirmar com o usuário o estado da Action de bloqueio (visto não bloqueando em 2026-12-01) e registrar no relatório
 
 ## 7. Build, documentação e versão
 
-- [ ] T050 `elements` e `server`: script `clean` (remove `dist/`) antes de `vite build`; teste: build não deixa `.d.ts` órfãos (MemoryGraph `77f98b82`)
-- [ ] T051 Rodar `npm run build`, `npm run test:unit`, `npm run test:coverage` (core 100%), `npm run test:e2e`
-- [ ] T052 Atualizar `README.md`: sessão com refresh token, cookie `genova_tokens`, contrato de verificação, avatar padrão, WebP 512×512, teste real desligado por padrão, variáveis novas (`SESSION_ENCRYPTION_KEY`, `AUTH0_REAL_TEST`)
-- [ ] T053 `graphify update .` na worktree (regra `graphify-update`)
+- [X] T050 `elements` e `server`: script `clean` (remove `dist/`) antes de `vite build`; teste: build não deixa `.d.ts` órfãos (MemoryGraph `77f98b82`)
+- [X] T051 Rodar `npm run build`, `npm run test:unit`, `npm run test:coverage` (core 100%), `npm run test:e2e`
+- [X] T052 Atualizar `README.md`: sessão com refresh token, cookie `genova_tokens`, contrato de verificação, avatar padrão, WebP 512×512, teste real desligado por padrão, variáveis novas (`SESSION_ENCRYPTION_KEY`, `AUTH0_REAL_TEST`)
+- [X] T053 `graphify update .` na worktree (regra `graphify-update`)
 
 ## 7.1 Pré-PR
 

@@ -60,12 +60,12 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1796192559.587625,
+    "mtime": 1796198851.4014401,
     "ast_hash": "f89201aad19f56daa7bc9a0f4037fcd4",
     "semantic_hash": ""
   },
   "packages/core/package.json": {
-    "mtime": 1796192559.5916257,
+    "mtime": 1796198851.4024465,
     "ast_hash": "897918fa713d91ba6a6ca28bcbc50241",
     "semantic_hash": ""
   },
@@ -105,8 +105,8 @@
     "semantic_hash": ""
   },
   "packages/elements/package.json": {
-    "mtime": 1796192559.5936258,
-    "ast_hash": "da1787e9f9571e46ed3b2ae70383a4d1",
+    "mtime": 1796210670.4143052,
+    "ast_hash": "9232ae63cae769642cb2ecd212696cae",
     "semantic_hash": ""
   },
   "packages/elements/src/components/genova-action-button.ts": {
@@ -190,7 +190,7 @@
     "semantic_hash": ""
   },
   "packages/tokens/package.json": {
-    "mtime": 1796192559.5755382,
+    "mtime": 1796198851.4327824,
     "ast_hash": "74895ba4f92e00c82b059875c1af63bd",
     "semantic_hash": ""
   },
@@ -200,7 +200,7 @@
     "semantic_hash": ""
   },
   "playground/package.json": {
-    "mtime": 1796192559.6041389,
+    "mtime": 1796198851.4342916,
     "ast_hash": "4ebd9b3df16cf59c88f28db742b67234",
     "semantic_hash": ""
   },
@@ -300,17 +300,17 @@
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1796188705.9853036,
+    "mtime": 1796198851.3464935,
     "ast_hash": "53351a1cf4951736f227b81b6215c4b1",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1796192938.5630114,
-    "ast_hash": "2ee04e98abcba91caba70ac65e5f9bb3",
+    "mtime": 1796210717.59043,
+    "ast_hash": "01061e3063180abe9675d4677406808a",
     "semantic_hash": ""
   },
   "docker-compose.yml": {
-    "mtime": 1796188705.986306,
+    "mtime": 1796198851.3484938,
     "ast_hash": "e495c5f6c430d2e0aeaab238ccbaf0b6",
     "semantic_hash": ""
   },
@@ -455,7 +455,7 @@
     "semantic_hash": ""
   },
   "packages/core/src/domain/server-auth/auth0-token-exchange-result.ts": {
-    "mtime": 1796188699.4894724,
+    "mtime": 1796198851.4034448,
     "ast_hash": "770ca9e151f54aadcddc0db270174f99",
     "semantic_hash": ""
   },
@@ -465,7 +465,7 @@
     "semantic_hash": ""
   },
   "packages/core/src/domain/server-auth/iauth0-gateway.ts": {
-    "mtime": 1796188699.4904742,
+    "mtime": 1796198851.405401,
     "ast_hash": "aaa25eca166419566de574bd04b7675e",
     "semantic_hash": ""
   },
@@ -505,7 +505,7 @@
     "semantic_hash": ""
   },
   "packages/core/src/domain/server-auth/password-login-outcome.ts": {
-    "mtime": 1796188699.4932992,
+    "mtime": 1796198851.406955,
     "ast_hash": "c8ada710e6fa6224b8ed2466ae957c1e",
     "semantic_hash": ""
   },
@@ -530,13 +530,13 @@
     "semantic_hash": ""
   },
   "packages/core/tests/post-login-action.test.ts": {
-    "mtime": 1796192904.630071,
+    "mtime": 1796198851.4135225,
     "ast_hash": "fc5ad5d00ee8fdf934099a5353a543be",
     "semantic_hash": ""
   },
   "packages/server/package.json": {
-    "mtime": 1796192559.6061394,
-    "ast_hash": "c0343cb73860f1d9bb267efb306676bd",
+    "mtime": 1796210671.3787045,
+    "ast_hash": "4f091db3b99324201fc9e5370231fe20",
     "semantic_hash": ""
   },
   "packages/server/src/application/use-cases/auth/backchannel-logout.usecase.ts": {
@@ -550,7 +550,7 @@
     "semantic_hash": ""
   },
   "packages/server/src/application/use-cases/auth/password-login.usecase.ts": {
-    "mtime": 1796188699.5006678,
+    "mtime": 1796198851.4175274,
     "ast_hash": "66aa7f31e02dc6b6dec101e3ad8cb1f2",
     "semantic_hash": ""
   },
@@ -570,17 +570,17 @@
     "semantic_hash": ""
   },
   "packages/server/src/index.ts": {
-    "mtime": 1796188699.5034728,
+    "mtime": 1796198851.421195,
     "ast_hash": "602ac5a7e59306f44b36a96b7b09771f",
     "semantic_hash": ""
   },
   "packages/server/src/infrastructure/auth0/auth0.gateway.ts": {
-    "mtime": 1796188699.5039976,
+    "mtime": 1796198851.421195,
     "ast_hash": "2e71cc0aef0ea9c1af4094eb536529e4",
     "semantic_hash": ""
   },
   "packages/server/src/infrastructure/auth0/exchange-auth0-token.ts": {
-    "mtime": 1796188699.5050368,
+    "mtime": 1796198851.4222007,
     "ast_hash": "2f42e447ed676ab4182e0f21fcba7b46",
     "semantic_hash": ""
   },
@@ -625,7 +625,7 @@
     "semantic_hash": ""
   },
   "packages/server/tests/auth-usecases.test.ts": {
-    "mtime": 1796188699.5086746,
+    "mtime": 1796198851.4261994,
     "ast_hash": "861c0b2901dd4b325cb124b733b5e524",
     "semantic_hash": ""
   },
@@ -2070,8 +2070,8 @@
     "semantic_hash": ""
   },
   "packages/server/src/application/use-cases/auth/verify-app-setup-login.ts": {
-    "mtime": 1795841834.1003585,
-    "ast_hash": "1fccd31362724734f1ba8a7a80852b6e",
+    "mtime": 1796210094.159648,
+    "ast_hash": "1c99bef5d0a53214e7b2ef20aa7f6b29",
     "semantic_hash": ""
   },
   "packages/server/src/infrastructure/auth0/build-management-user-body.ts": {
@@ -2285,7 +2285,7 @@
     "semantic_hash": ""
   },
   "packages/core/src/exports/auth-domain.ts": {
-    "mtime": 1796188699.4958954,
+    "mtime": 1796198851.4094648,
     "ast_hash": "40e08bb84ff9d26bf291792208aaf127",
     "semantic_hash": ""
   },
@@ -2295,7 +2295,7 @@
     "semantic_hash": ""
   },
   "packages/core/src/exports/validation.ts": {
-    "mtime": 1796188699.496414,
+    "mtime": 1796198851.410469,
     "ast_hash": "1e9163c900bfb0d87585bd6cb92b87af",
     "semantic_hash": ""
   },
@@ -2400,8 +2400,8 @@
     "semantic_hash": ""
   },
   "packages/core/src/domain/dtos/photo.dto.ts": {
-    "mtime": 1796062289.8688679,
-    "ast_hash": "22696a98f088b66035243f16d3dd4518",
+    "mtime": 1796210225.3490734,
+    "ast_hash": "8b12023a1c8c93fca93b99f938909203",
     "semantic_hash": ""
   },
   "packages/core/src/domain/helpers/photo-crop.helpers.ts": {
@@ -2445,8 +2445,8 @@
     "semantic_hash": ""
   },
   "packages/elements/src/components/data/avatar/avatar.template.ts": {
-    "mtime": 1796062289.8832045,
-    "ast_hash": "1bf884d48269705c9c7a10facdad86d8",
+    "mtime": 1796210139.6735916,
+    "ast_hash": "9dc45301fc9c13443222472c2d7fad1b",
     "semantic_hash": ""
   },
   "packages/elements/src/components/data/avatar/crop-dialog.styles.ts": {
@@ -2480,8 +2480,8 @@
     "semantic_hash": ""
   },
   "packages/elements/tests/avatar.test.ts": {
-    "mtime": 1796062289.9080143,
-    "ast_hash": "ed7fbaedf2edccde958f6e95ee0f0032",
+    "mtime": 1796210179.9194396,
+    "ast_hash": "9e29feac76f8ff82a62ae0d76938bb6f",
     "semantic_hash": ""
   },
   "playground/src/stories/flows/profile-photo.helpers.ts": {
@@ -2545,8 +2545,8 @@
     "semantic_hash": ""
   },
   "packages/elements/tests/app-header.standalone.test.ts": {
-    "mtime": 1796062289.9060142,
-    "ast_hash": "d328adcb88b093d126e52f640438659e",
+    "mtime": 1796210162.0372572,
+    "ast_hash": "d131ce88328ecc42e360760cdb81e7c8",
     "semantic_hash": ""
   },
   "packages/elements/tests/data-table.mobile.test.ts": {
@@ -2670,8 +2670,8 @@
     "semantic_hash": ""
   },
   "packages/elements/src/components/media/crop/image-processing.ts": {
-    "mtime": 1796076963.1882586,
-    "ast_hash": "e05ab5da66282a8954827b0280a6adfe",
+    "mtime": 1796210142.51409,
+    "ast_hash": "6ed92ea4e2ddd24835dc9cb51dc8a556",
     "semantic_hash": ""
   },
   "packages/elements/src/components/media/crop/photo-intake.ts": {
@@ -2685,8 +2685,8 @@
     "semantic_hash": ""
   },
   "packages/elements/src/components/media/genova-image-cropper.ts": {
-    "mtime": 1796076963.189258,
-    "ast_hash": "9ea931204a88b84ef657ae08a79e14a7",
+    "mtime": 1796210141.418687,
+    "ast_hash": "a438717076cac8885447674788e29030",
     "semantic_hash": ""
   },
   "packages/elements/src/components/primitives/genova-icon.paths.ts": {
@@ -2715,13 +2715,13 @@
     "semantic_hash": ""
   },
   "packages/elements/tests/image-cropper.test.ts": {
-    "mtime": 1796076963.1978033,
-    "ast_hash": "9b30d19fb5fe797331efb07b82b17cd9",
+    "mtime": 1796210180.8386075,
+    "ast_hash": "2cd76838141513d08c5326281322b0db",
     "semantic_hash": ""
   },
   "playground/e2e/image-cropper.spec.ts": {
-    "mtime": 1796076963.2010694,
-    "ast_hash": "896c05f46af8587bcb34adb9ce7b1a62",
+    "mtime": 1796210931.634069,
+    "ast_hash": "cac24d55422f2704e332a43eb262a72d",
     "semantic_hash": ""
   },
   "playground/src/stories/atoms/image-cropper.stories.ts": {
@@ -2765,7 +2765,7 @@
     "semantic_hash": ""
   },
   "specs/016-shared-profile-and-admin-data-ui/tasks.md": {
-    "mtime": 1796077537.467653,
+    "mtime": 1796198851.4352973,
     "ast_hash": "f7632ed16949822af9dea6b64e992b6f",
     "semantic_hash": ""
   },
@@ -2780,173 +2780,188 @@
     "semantic_hash": ""
   },
   "packages/core/src/domain/server-auth/iemail-verification-repository.ts": {
-    "mtime": 1796188699.4914725,
+    "mtime": 1796198851.405401,
     "ast_hash": "d2e1096b940b734bbea1863b392a180e",
     "semantic_hash": ""
   },
   "packages/core/src/domain/server-auth/iresend-counter.ts": {
-    "mtime": 1796188699.4927728,
+    "mtime": 1796198851.405401,
     "ast_hash": "caa9bccc4ce1624867c2a94d6e3e1c4a",
     "semantic_hash": ""
   },
   "packages/core/src/domain/validators/is-trusted-verify-url.ts": {
-    "mtime": 1796188699.4948556,
+    "mtime": 1796198851.4089592,
     "ast_hash": "43dda30ced56e538000cca9a13f2d9d8",
     "semantic_hash": ""
   },
   "packages/core/tests/iemail-verification-repository.test.ts": {
-    "mtime": 1796188699.4969347,
+    "mtime": 1796198851.4114692,
     "ast_hash": "0e706ad3044798fd0ed949e15917bf6a",
     "semantic_hash": ""
   },
   "packages/core/tests/iresend-counter.test.ts": {
-    "mtime": 1796188699.4974535,
+    "mtime": 1796198851.4119723,
     "ast_hash": "73584f8c30556d958293707aff0c9fd8",
     "semantic_hash": ""
   },
   "packages/core/tests/is-trusted-verify-url.test.ts": {
-    "mtime": 1796188699.4979756,
+    "mtime": 1796198851.4119723,
     "ast_hash": "dbc3477284a0b520e4db9e06acbca010",
     "semantic_hash": ""
   },
   "specs/017-shared-session-email-verify-avatar/checklists/requirements.md": {
-    "mtime": 1796188699.515941,
+    "mtime": 1796198851.4372969,
     "ast_hash": "e01c1aa6e7f936d09454710ba88b6d72",
     "semantic_hash": ""
   },
   "specs/017-shared-session-email-verify-avatar/contracts/email-verification-contract.md": {
-    "mtime": 1796188699.5164635,
+    "mtime": 1796198851.4372969,
     "ast_hash": "7122b7b2e7363c75002363a2fc651839",
     "semantic_hash": ""
   },
   "specs/017-shared-session-email-verify-avatar/data-model.md": {
-    "mtime": 1796188699.5169837,
+    "mtime": 1796198851.4392977,
     "ast_hash": "597b57768c8b6465dcc04e22c4124f72",
     "semantic_hash": ""
   },
   "specs/017-shared-session-email-verify-avatar/plan.md": {
-    "mtime": 1796188699.5175076,
+    "mtime": 1796198851.4392977,
     "ast_hash": "b4a28fcaeabfffc4f7b28048813918e2",
     "semantic_hash": ""
   },
   "specs/017-shared-session-email-verify-avatar/spec.md": {
-    "mtime": 1796188699.5180974,
+    "mtime": 1796198851.4402983,
     "ast_hash": "2179730e7c4b287aa3a119de4eb1aae5",
     "semantic_hash": ""
   },
   "specs/017-shared-session-email-verify-avatar/tasks.md": {
-    "mtime": 1796188699.5186222,
-    "ast_hash": "abe8b45d17f63241886d6187d1f87b15",
+    "mtime": 1796210951.4689395,
+    "ast_hash": "38e3dba4b21e643718776ad80ff599b9",
     "semantic_hash": ""
   },
   "packages/server/src/application/use-cases/auth/clock-port.ts": {
-    "mtime": 1796188699.499025,
+    "mtime": 1796198851.4165282,
     "ast_hash": "086353c548250016d37218e4b5f5b5b4",
     "semantic_hash": ""
   },
   "packages/server/src/application/use-cases/auth/evaluate-email-verified.ts": {
-    "mtime": 1796188699.4996257,
+    "mtime": 1796198851.4175274,
     "ast_hash": "f482d5d394d1a8e2c1952efe38b04754",
     "semantic_hash": ""
   },
   "packages/server/src/application/use-cases/auth/verify-email.usecase.ts": {
-    "mtime": 1796188699.50231,
+    "mtime": 1796198851.4196916,
     "ast_hash": "e28c063205b6344e43f5c5ea5e87e413",
     "semantic_hash": ""
   },
   "packages/server/src/infrastructure/http/build-verify-response.ts": {
-    "mtime": 1796188699.5071218,
+    "mtime": 1796198851.4251995,
     "ast_hash": "b62ffd89a57489320dfea3ccb4aedfb2",
     "semantic_hash": ""
   },
   "packages/server/tests/build-verify-response.test.ts": {
-    "mtime": 1796188699.5102222,
+    "mtime": 1796198851.4282,
     "ast_hash": "5081f36a0eb63e1a09f16cc437582d38",
     "semantic_hash": ""
   },
   "packages/server/tests/email-verify-usecases.test.ts": {
-    "mtime": 1796188699.5107436,
+    "mtime": 1796198851.4282,
     "ast_hash": "109af224b70545011b66f48757e08e24",
     "semantic_hash": ""
   },
   "packages/server/tests/verify-email-usecase.test.ts": {
-    "mtime": 1796188699.5154238,
+    "mtime": 1796198851.4327824,
     "ast_hash": "7673d166618f5dd91b77a0b3ce7de8aa",
     "semantic_hash": ""
   },
   "packages/core/src/domain/server-auth/token-set.ts": {
-    "mtime": 1796188699.4943392,
+    "mtime": 1796198851.4079597,
     "ast_hash": "94a2f9a0a00adb23382728e1a4c2d164",
     "semantic_hash": ""
   },
   "packages/server/src/application/use-cases/auth/refresh-session.usecase.ts": {
-    "mtime": 1796188699.5011895,
+    "mtime": 1796198851.4186919,
     "ast_hash": "cfa38ac632591015f09588650d6ce568",
     "semantic_hash": ""
   },
   "packages/server/src/application/use-cases/auth/resend-verification-email.usecase.ts": {
-    "mtime": 1796188699.5017855,
+    "mtime": 1796198851.4186919,
     "ast_hash": "c3cfcecbbb7e6f19e0d731f0abd3afc1",
     "semantic_hash": ""
   },
   "packages/server/src/infrastructure/http/build-token-cookie-headers.ts": {
-    "mtime": 1796188699.506602,
-    "ast_hash": "40fbf60216f2cc8c2b4d6ca02d216acb",
+    "mtime": 1796210084.615522,
+    "ast_hash": "a77a1f460c048921f99ed6d8765d4017",
     "semantic_hash": ""
   },
   "packages/server/src/infrastructure/security/jwe-token-cookie.gateway.ts": {
-    "mtime": 1796192631.9613981,
+    "mtime": 1796198851.4251995,
     "ast_hash": "f2fd460097fd53a16ad08561728b85bf",
     "semantic_hash": ""
   },
   "packages/server/tests/build-token-cookie-headers.test.ts": {
-    "mtime": 1796188699.5097008,
-    "ast_hash": "486e5024b73d394bc896477c29d1bbfa",
+    "mtime": 1796210083.63812,
+    "ast_hash": "5a9aca64e8a0ec9225b9aa603fe6cfaa",
     "semantic_hash": ""
   },
   "packages/server/tests/exchange-auth0-token-refresh.test.ts": {
-    "mtime": 1796188699.5112617,
+    "mtime": 1796198851.4291985,
     "ast_hash": "49d0b2e8557ac2a65468a44d5cf79f18",
     "semantic_hash": ""
   },
   "packages/server/tests/jwe-token-cookie.test.ts": {
-    "mtime": 1796188699.5117834,
+    "mtime": 1796198851.429702,
     "ast_hash": "20a08e493ab4b1bc3c6b86a9e0041b2e",
     "semantic_hash": ""
   },
   "packages/server/tests/password-login-tokenset.test.ts": {
-    "mtime": 1796188699.5123026,
+    "mtime": 1796198851.429702,
     "ast_hash": "4e114d41c0149c3218b41859575d3aa5",
     "semantic_hash": ""
   },
   "packages/server/tests/refresh-session.test.ts": {
-    "mtime": 1796188699.5133443,
+    "mtime": 1796198851.4312134,
     "ast_hash": "bc6264b9cefa17517e329066c790e5a4",
     "semantic_hash": ""
   },
   "packages/server/tests/resend-verification-email.test.ts": {
-    "mtime": 1796188699.5138628,
+    "mtime": 1796198851.4312134,
     "ast_hash": "4914fd99b81a83a4fc92ca5a17244a8e",
     "semantic_hash": ""
   },
   "packages/server/src/infrastructure/auth0/fetch-user-email-verified.ts": {
-    "mtime": 1796188699.5055573,
+    "mtime": 1796198851.4231987,
     "ast_hash": "eb30aa8c06d8784b9781bb6a796fafe8",
     "semantic_hash": ""
   },
   "packages/server/src/infrastructure/auth0/verification-email.ts": {
-    "mtime": 1796188699.50608,
+    "mtime": 1796198851.4231987,
     "ast_hash": "2aee9170d8ed1307f639ce23e6619673",
     "semantic_hash": ""
   },
   "packages/server/tests/public-api.test.ts": {
-    "mtime": 1796188699.512822,
+    "mtime": 1796198851.429702,
     "ast_hash": "29251d1c3eb28df0c2c86a6039312554",
     "semantic_hash": ""
   },
   "packages/server/tests/verification-email.test.ts": {
-    "mtime": 1796188699.5149052,
+    "mtime": 1796198851.4327824,
     "ast_hash": "05901b1704a20a036e5f94791c99c355",
+    "semantic_hash": ""
+  },
+  "packages/elements/src/components/data/avatar/avatar.default.ts": {
+    "mtime": 1796210138.0888329,
+    "ast_hash": "d097c1a92942f4b1391aed7d8d999c01",
+    "semantic_hash": ""
+  },
+  "packages/server/tests/real/auth0-real.test.ts": {
+    "mtime": 1796210204.8929994,
+    "ast_hash": "afba8ca84ebeee856b0614c88a42acf0",
+    "semantic_hash": ""
+  },
+  "packages/server/tests/verify-app-setup-login.test.ts": {
+    "mtime": 1796210116.4820218,
+    "ast_hash": "0d0d9ed096025af17b8672cd3e591073",
     "semantic_hash": ""
   }
 }

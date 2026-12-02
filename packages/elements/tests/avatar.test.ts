@@ -9,9 +9,10 @@ describe('genova-avatar display and upload states', () => {
   beforeAll(() => registerGenovaElements());
   afterEach(() => { document.body.innerHTML = ''; vi.useRealTimers(); });
 
-  it('keeps the current read-only usage: initials, size 40, no button', async () => {
+  it('keeps the current read-only usage: default SVG, size 40, no button', async () => {
     const el = await mountAvatar({ name: 'Admin Demo' });
-    expect(text(el, '.initials')).toBe('AD');
+    expect(find(el, 'svg.default-avatar')).toBeTruthy();
+    expect(find(el, '.initials')).toBeNull();
     expect(find(el, '.avatar')?.getAttribute('style')).toContain('width:40px');
     expect(find(el, 'button')).toBeNull();
   });
@@ -21,9 +22,9 @@ describe('genova-avatar display and upload states', () => {
     expect(find(el, 'img')?.getAttribute('alt')).toBe('Admin Demo');
   });
 
-  it('accepts explicit initials and falls back to "G" for an empty name', async () => {
-    expect(text(await mountAvatar({ name: 'Admin Demo', initials: 'ZZ' }), '.initials')).toBe('ZZ');
-    expect(text(await mountAvatar({ name: '  ' }), '.initials')).toBe('G');
+  it('keeps initials prop for compatibility but renders default SVG', async () => {
+    expect(find(await mountAvatar({ name: 'Admin Demo', initials: 'ZZ' }), 'svg.default-avatar')).toBeTruthy();
+    expect(find(await mountAvatar({ name: '  ' }), 'svg.default-avatar')).toBeTruthy();
   });
 
   it('shows a translated placeholder while loading', async () => {
@@ -36,7 +37,7 @@ describe('genova-avatar display and upload states', () => {
     const el = await mountAvatar({ name: 'Admin Demo', src: 'broken.png' });
     find(el, 'img')?.dispatchEvent(new Event('error'));
     await el.updateComplete;
-    expect(text(el, '.initials')).toBe('AD');
+    expect(find(el, 'svg.default-avatar')).toBeTruthy();
     el.src = 'other.png';
     await el.updateComplete;
     expect(find(el, 'img')?.getAttribute('src')).toBe('other.png');
