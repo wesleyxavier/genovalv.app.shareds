@@ -263,18 +263,11 @@
   "261": "GenovaListToolbarElement",
   "262": "genova-accordion.ts",
   "263": "genova-menu.ts",
-  "264": "login-validation-result.dto.ts",
-  "265": "photo.dto.ts",
   "266": "build-verify-response.ts",
   "267": "app-header.dto.ts",
-  "268": "http-fetch.dto.ts",
   "269": "agent-revisor-lit.md",
   "270": "Phase 4: User Story 2 - Cache de borda para ativos estáticos (Priority: P2)",
-  "271": "GenovaTooltipElement",
   "272": "Implementation Strategy",
   "273": "GenovaAuthCardElement",
-  "274": "GenovaDividerElement",
-  "275": "GenovaPseudoBoxElement",
-  "276": "GenovaHeadingElement",
-  "277": "BackchannelLogoutUseCase"
+  "274": "GenovaDividerElement"
 }
