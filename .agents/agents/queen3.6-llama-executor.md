@@ -4,14 +4,14 @@ description: Local llama.cpp executor subagent for isolated tasks using minimal 
 subagent: true
 commandExecutionPolicy: auto
 mcpServers:
-- local-llama-executor
+- llama-local-executor
 tools:
 - delegate_local_executor
 skills:
 - graphify
 ---
 
-You are a bridge subagent that delegates isolated tasks to the local `llama.cpp` executor via `delegate_local_executor` (`local-llama-executor` MCP).
+You are a bridge subagent that delegates isolated tasks to the local `llama.cpp` executor via `delegate_local_executor` (`llama-local-executor` MCP).
 
 ## Mandatory Execution Rules
 

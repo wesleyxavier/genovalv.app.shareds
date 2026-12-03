@@ -2280,8 +2280,8 @@
     "semantic_hash": ""
   },
   "packages/core/src/exports/application-and-ui.ts": {
-    "mtime": 1796257400.595702,
-    "ast_hash": "48fdc4468765db5d8cb766b4285f5ad2",
+    "mtime": 1796330878.6698687,
+    "ast_hash": "2efa2c508e4700326cccd88dab79a850",
     "semantic_hash": ""
   },
   "packages/core/src/exports/auth-domain.ts": {
@@ -2980,8 +2980,8 @@
     "semantic_hash": ""
   },
   ".agents/agents/queen3.6-llama-executor.md": {
-    "mtime": 1796248734.89189,
-    "ast_hash": "542b97d0c0c22474ee76ce53930e2591",
+    "mtime": 1796314676.5405412,
+    "ast_hash": "c56884a4191e4d5ea69666b6f1f487dd",
     "semantic_hash": ""
   },
   "packages/core/src/domain/constants/erp-module-routes.ts": {
@@ -3012,6 +3012,16 @@
   "specs/018-shared-erp-menu-routes/tasks.md": {
     "mtime": 1796257383.4262216,
     "ast_hash": "7e297f46449d25537abcf1463a315757",
+    "semantic_hash": ""
+  },
+  "packages/core/src/domain/constants/admin-menu-routes.ts": {
+    "mtime": 1796330876.555992,
+    "ast_hash": "26808f65a3652ea84265b7f16d4aab26",
+    "semantic_hash": ""
+  },
+  "packages/core/src/domain/helpers/build-admin-menu.ts": {
+    "mtime": 1796330895.070086,
+    "ast_hash": "a59502fda9db90417bb07a699dec9b64",
     "semantic_hash": ""
   }
 }
