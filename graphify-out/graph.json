@@ -1686,7 +1686,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_refresh_session_usecase",
-      "community": 222,
+      "community": 3,
       "norm_label": "base-refresh-session.usecase.ts"
     },
     {
@@ -1726,7 +1726,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_execute_idempotent_usecase",
-      "community": 271,
+      "community": 51,
       "norm_label": "execute-idempotent.usecase.ts"
     },
     {
@@ -1736,7 +1736,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_execute_idempotent_usecase_executeidempotent",
-      "community": 271,
+      "community": 51,
       "norm_label": "executeidempotent()"
     },
     {
@@ -1746,7 +1746,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_post_login_action_usecase",
-      "community": 180,
+      "community": 51,
       "norm_label": "post-login-action.usecase.ts"
     },
     {
@@ -1756,7 +1756,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_post_login_action_usecase_onexecutepostlogin",
-      "community": 180,
+      "community": 51,
       "norm_label": "onexecutepostlogin()"
     },
     {
@@ -1836,7 +1836,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_brand_name",
-      "community": 90,
+      "community": 35,
       "norm_label": "brand-name.ts"
     },
     {
@@ -1846,7 +1846,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_default_base_profiles",
-      "community": 238,
+      "community": 35,
       "norm_label": "default-base-profiles.ts"
     },
     {
@@ -1856,7 +1856,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_default_base_profiles_default_base_profiles",
-      "community": 238,
+      "community": 35,
       "norm_label": "default_base_profiles"
     },
     {
@@ -1866,7 +1866,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_default_base_seed_config",
-      "community": 238,
+      "community": 35,
       "norm_label": "default-base-seed-config.ts"
     },
     {
@@ -1876,7 +1876,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_default_base_seed_config_default_base_seed_config",
-      "community": 238,
+      "community": 35,
       "norm_label": "default_base_seed_config"
     },
     {
@@ -1896,7 +1896,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_default_login_context",
-      "community": 90,
+      "community": 35,
       "norm_label": "default-login-context.ts"
     },
     {
@@ -1906,7 +1906,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_default_login_context_default_login_context",
-      "community": 90,
+      "community": 270,
       "norm_label": "default_login_context"
     },
     {
@@ -1966,7 +1966,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_login_translations_en",
-      "community": 268,
+      "community": 35,
       "norm_label": "login-translations.en.ts"
     },
     {
@@ -1976,7 +1976,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_login_translations_en_login_translations_en",
-      "community": 268,
+      "community": 35,
       "norm_label": "login_translations_en"
     },
     {
@@ -1986,7 +1986,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_login_translations_es",
-      "community": 268,
+      "community": 35,
       "norm_label": "login-translations.es.ts"
     },
     {
@@ -1996,7 +1996,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_login_translations_es_login_translations_es",
-      "community": 268,
+      "community": 35,
       "norm_label": "login_translations_es"
     },
     {
@@ -2006,7 +2006,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_login_translations_pt",
-      "community": 268,
+      "community": 35,
       "norm_label": "login-translations.pt.ts"
     },
     {
@@ -2016,7 +2016,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_login_translations_pt_login_translations_pt",
-      "community": 268,
+      "community": 35,
       "norm_label": "login_translations_pt"
     },
     {
@@ -2026,7 +2026,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_login_translations",
-      "community": 268,
+      "community": 35,
       "norm_label": "login-translations.ts"
     },
     {
@@ -2036,7 +2036,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_login_translations_login_translations",
-      "community": 279,
+      "community": 35,
       "norm_label": "login_translations"
     },
     {
@@ -2046,7 +2046,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_mfa_guidance_map",
-      "community": 90,
+      "community": 35,
       "norm_label": "mfa-guidance-map.ts"
     },
     {
@@ -2066,7 +2066,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_admin_profile_role_dto",
-      "community": 238,
+      "community": 35,
       "norm_label": "admin-profile-role.dto.ts"
     },
     {
@@ -2076,7 +2076,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_admin_profile_role_dto_adminprofilerole",
-      "community": 238,
+      "community": 35,
       "norm_label": "adminprofilerole"
     },
     {
@@ -2146,7 +2146,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_entry_dto",
-      "community": 265,
+      "community": 35,
       "norm_label": "audit-log-entry.dto.ts"
     },
     {
@@ -2156,7 +2156,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_entry_dto_auditlogentry",
-      "community": 265,
+      "community": 35,
       "norm_label": "auditlogentry"
     },
     {
@@ -2166,7 +2166,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_input_dto",
-      "community": 265,
+      "community": 35,
       "norm_label": "audit-log-input.dto.ts"
     },
     {
@@ -2176,7 +2176,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_input_dto_auditloginput",
-      "community": 265,
+      "community": 35,
       "norm_label": "auditloginput"
     },
     {
@@ -2186,7 +2186,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_level_dto",
-      "community": 265,
+      "community": 35,
       "norm_label": "audit-log-level.dto.ts"
     },
     {
@@ -2196,7 +2196,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_level_dto_auditloglevel",
-      "community": 265,
+      "community": 35,
       "norm_label": "auditloglevel"
     },
     {
@@ -2226,7 +2226,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_auth0_token_claims_dto",
-      "community": 180,
+      "community": 51,
       "norm_label": "auth0-token-claims.dto.ts"
     },
     {
@@ -2236,7 +2236,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_auth0_token_claims_dto_auth0tokenclaims",
-      "community": 180,
+      "community": 51,
       "norm_label": "auth0tokenclaims"
     },
     {
@@ -2266,7 +2266,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_base_seed_config_dto",
-      "community": 238,
+      "community": 35,
       "norm_label": "base-seed-config.dto.ts"
     },
     {
@@ -2276,7 +2276,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_base_seed_config_dto_baseseedconfig",
-      "community": 238,
+      "community": 35,
       "norm_label": "baseseedconfig"
     },
     {
@@ -2286,7 +2286,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_base_seed_profile_dto",
-      "community": 238,
+      "community": 35,
       "norm_label": "base-seed-profile.dto.ts"
     },
     {
@@ -2296,7 +2296,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_base_seed_profile_dto_baseseedprofile",
-      "community": 238,
+      "community": 35,
       "norm_label": "baseseedprofile"
     },
     {
@@ -2306,7 +2306,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_binding_validation_result_dto",
-      "community": 180,
+      "community": 51,
       "norm_label": "binding-validation-result.dto.ts"
     },
     {
@@ -2316,7 +2316,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_binding_validation_result_dto_bindingvalidationresult",
-      "community": 180,
+      "community": 51,
       "norm_label": "bindingvalidationresult"
     },
     {
@@ -2326,7 +2326,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_branch_type_dto",
-      "community": 180,
+      "community": 51,
       "norm_label": "branch-type.dto.ts"
     },
     {
@@ -2336,7 +2336,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_branch_type_dto_branchtype",
-      "community": 180,
+      "community": 51,
       "norm_label": "branchtype"
     },
     {
@@ -2346,7 +2346,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_client_profile_role_dto",
-      "community": 238,
+      "community": 35,
       "norm_label": "client-profile-role.dto.ts"
     },
     {
@@ -2356,7 +2356,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_client_profile_role_dto_clientprofilerole",
-      "community": 238,
+      "community": 35,
       "norm_label": "clientprofilerole"
     },
     {
@@ -2596,7 +2596,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_fetch_dto",
-      "community": 90,
+      "community": 35,
       "norm_label": "http-fetch.dto.ts"
     },
     {
@@ -2616,7 +2616,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_request_init_dto",
-      "community": 90,
+      "community": 35,
       "norm_label": "http-request-init.dto.ts"
     },
     {
@@ -2626,7 +2626,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_request_init_dto_httprequestinit",
-      "community": 90,
+      "community": 35,
       "norm_label": "httprequestinit"
     },
     {
@@ -2636,7 +2636,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_response_like_dto",
-      "community": 90,
+      "community": 35,
       "norm_label": "http-response-like.dto.ts"
     },
     {
@@ -2646,7 +2646,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_response_like_dto_httpresponselike",
-      "community": 90,
+      "community": 35,
       "norm_label": "httpresponselike"
     },
     {
@@ -2656,7 +2656,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_response_like_dto_httpresponselike_json",
-      "community": 90,
+      "community": 35,
       "norm_label": ".json()"
     },
     {
@@ -2666,7 +2666,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_idempotency_record_dto",
-      "community": 271,
+      "community": 51,
       "norm_label": "idempotency-record.dto.ts"
     },
     {
@@ -2676,7 +2676,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_idempotency_record_dto_idempotencyrecord",
-      "community": 271,
+      "community": 51,
       "norm_label": "idempotencyrecord"
     },
     {
@@ -2726,7 +2726,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_context_configuration_dto",
-      "community": 90,
+      "community": 35,
       "norm_label": "login-context-configuration.dto.ts"
     },
     {
@@ -2736,7 +2736,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_context_configuration_dto_logincontextconfiguration",
-      "community": 90,
+      "community": 35,
       "norm_label": "logincontextconfiguration"
     },
     {
@@ -2746,7 +2746,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_dictionary_dto",
-      "community": 268,
+      "community": 35,
       "norm_label": "login-dictionary.dto.ts"
     },
     {
@@ -2756,7 +2756,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_dictionary_dto_logindictionary",
-      "community": 268,
+      "community": 35,
       "norm_label": "logindictionary"
     },
     {
@@ -2786,7 +2786,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_link_dto",
-      "community": 90,
+      "community": 35,
       "norm_label": "login-link.dto.ts"
     },
     {
@@ -2796,7 +2796,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_link_dto_loginlink",
-      "community": 90,
+      "community": 35,
       "norm_label": "loginlink"
     },
     {
@@ -2806,7 +2806,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_raw_input_dto",
-      "community": 90,
+      "community": 35,
       "norm_label": "login-raw-input.dto.ts"
     },
     {
@@ -2816,7 +2816,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_raw_input_dto_loginrawinput",
-      "community": 90,
+      "community": 35,
       "norm_label": "loginrawinput"
     },
     {
@@ -2826,7 +2826,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_submission_input_dto",
-      "community": 90,
+      "community": 35,
       "norm_label": "login-submission-input.dto.ts"
     },
     {
@@ -2886,7 +2886,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_mfa_guidance_dto",
-      "community": 90,
+      "community": 35,
       "norm_label": "mfa-guidance.dto.ts"
     },
     {
@@ -2896,7 +2896,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_mfa_guidance_dto_mfaguidance",
-      "community": 90,
+      "community": 35,
       "norm_label": "mfaguidance"
     },
     {
@@ -2906,7 +2906,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_mfa_method_dto",
-      "community": 90,
+      "community": 35,
       "norm_label": "mfa-method.dto.ts"
     },
     {
@@ -2916,7 +2916,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_mfa_method_dto_mfamethod",
-      "community": 90,
+      "community": 35,
       "norm_label": "mfamethod"
     },
     {
@@ -2926,7 +2926,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_mfa_mode_dto",
-      "community": 90,
+      "community": 35,
       "norm_label": "mfa-mode.dto.ts"
     },
     {
@@ -2936,7 +2936,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_mfa_mode_dto_mfamode",
-      "community": 90,
+      "community": 35,
       "norm_label": "mfamode"
     },
     {
@@ -3026,7 +3026,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_profile_role_dto",
-      "community": 238,
+      "community": 35,
       "norm_label": "profile-role.dto.ts"
     },
     {
@@ -3036,7 +3036,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_profile_role_dto_profilerole",
-      "community": 238,
+      "community": 35,
       "norm_label": "profilerole"
     },
     {
@@ -3046,7 +3046,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_profile_scope_dto",
-      "community": 238,
+      "community": 35,
       "norm_label": "profile-scope.dto.ts"
     },
     {
@@ -3056,7 +3056,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_profile_scope_dto_profilescope",
-      "community": 238,
+      "community": 35,
       "norm_label": "profilescope"
     },
     {
@@ -3066,7 +3066,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_submission_state_dto",
-      "community": 90,
+      "community": 35,
       "norm_label": "submission-state.dto.ts"
     },
     {
@@ -3076,7 +3076,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_submission_state_dto_submissionstate",
-      "community": 90,
+      "community": 35,
       "norm_label": "submissionstate"
     },
     {
@@ -3116,7 +3116,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_entities_auth_session_entity_authsession",
-      "community": 97,
+      "community": 3,
       "norm_label": "authsession"
     },
     {
@@ -3126,7 +3126,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_entities_company_binding_entity",
-      "community": 180,
+      "community": 51,
       "norm_label": "company-binding.entity.ts"
     },
     {
@@ -3136,7 +3136,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_entities_company_binding_entity_companybinding",
-      "community": 180,
+      "community": 51,
       "norm_label": "companybinding"
     },
     {
@@ -3206,7 +3206,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_entities_user_model_entity",
-      "community": 170,
+      "community": 58,
       "norm_label": "user-model.entity.ts"
     },
     {
@@ -3216,7 +3216,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_entities_user_model_entity_usermodel",
-      "community": 170,
+      "community": 51,
       "norm_label": "usermodel"
     },
     {
@@ -3586,7 +3586,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_resolve_effective_modules",
-      "community": 267,
+      "community": 270,
       "norm_label": "resolve-effective-modules.ts"
     },
     {
@@ -3596,7 +3596,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_resolve_effective_modules_resolveeffectivemodules",
-      "community": 267,
+      "community": 270,
       "norm_label": "resolveeffectivemodules()"
     },
     {
@@ -3646,7 +3646,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iaudit_logger",
-      "community": 265,
+      "community": 35,
       "norm_label": "iaudit-logger.ts"
     },
     {
@@ -3656,7 +3656,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iaudit_logger_auditlogger",
-      "community": 220,
+      "community": 35,
       "norm_label": "auditlogger"
     },
     {
@@ -3666,7 +3666,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iaudit_logger_auditlogger_log",
-      "community": 220,
+      "community": 35,
       "norm_label": ".log()"
     },
     {
@@ -3726,7 +3726,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iauth_session_writer",
-      "community": 97,
+      "community": 3,
       "norm_label": "iauth-session-writer.ts"
     },
     {
@@ -3766,7 +3766,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iidempotency_store",
-      "community": 271,
+      "community": 51,
       "norm_label": "iidempotency-store.ts"
     },
     {
@@ -3776,7 +3776,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iidempotency_store_idempotencystore",
-      "community": 271,
+      "community": 51,
       "norm_label": "idempotencystore"
     },
     {
@@ -3786,7 +3786,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iidempotency_store_idempotencystore_findbykey",
-      "community": 271,
+      "community": 51,
       "norm_label": ".findbykey()"
     },
     {
@@ -3796,7 +3796,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iidempotency_store_idempotencystore_save",
-      "community": 271,
+      "community": 51,
       "norm_label": ".save()"
     },
     {
@@ -4006,7 +4006,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iaudit_log_reader",
-      "community": 265,
+      "community": 35,
       "norm_label": "iaudit-log-reader.ts"
     },
     {
@@ -4016,7 +4016,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iaudit_log_reader_iauditlogreader",
-      "community": 265,
+      "community": 35,
       "norm_label": "iauditlogreader"
     },
     {
@@ -4026,7 +4026,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iaudit_log_reader_iauditlogreader_listrecent",
-      "community": 265,
+      "community": 35,
       "norm_label": ".listrecent()"
     },
     {
@@ -4166,7 +4166,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iauth0_gateway_iauth0gateway_requestverificationemail",
-      "community": 264,
+      "community": 220,
       "norm_label": ".requestverificationemail()"
     },
     {
@@ -4176,7 +4176,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iauth0_gateway_iauth0gateway_updateusermetadata",
-      "community": 264,
+      "community": 220,
       "norm_label": ".updateusermetadata()"
     },
     {
@@ -4186,7 +4186,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository",
-      "community": 170,
+      "community": 51,
       "norm_label": "ibase-auth-user-repository.ts"
     },
     {
@@ -4196,7 +4196,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository_ibaseauthuserrepository",
-      "community": 170,
+      "community": 51,
       "norm_label": "ibaseauthuserrepository"
     },
     {
@@ -4206,7 +4206,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository_ibaseauthuserrepository_findbyid",
-      "community": 170,
+      "community": 51,
       "norm_label": ".findbyid()"
     },
     {
@@ -4216,7 +4216,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository_ibaseauthuserrepository_findbyemail",
-      "community": 170,
+      "community": 51,
       "norm_label": ".findbyemail()"
     },
     {
@@ -4226,7 +4226,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository_ibaseauthuserrepository_findbyauth0id",
-      "community": 170,
+      "community": 51,
       "norm_label": ".findbyauth0id()"
     },
     {
@@ -4236,7 +4236,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository_ibaseauthuserrepository_linkauth0id",
-      "community": 170,
+      "community": 51,
       "norm_label": ".linkauth0id()"
     },
     {
@@ -4246,7 +4246,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ibase_auth_user_repository_ibaseauthuserrepository_findbindingsbyuserid",
-      "community": 170,
+      "community": 51,
       "norm_label": ".findbindingsbyuserid()"
     },
     {
@@ -4306,7 +4306,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ihash_service",
-      "community": 227,
+      "community": 97,
       "norm_label": "ihash-service.ts"
     },
     {
@@ -4316,7 +4316,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ihash_service_ihashservice",
-      "community": 227,
+      "community": 97,
       "norm_label": "ihashservice"
     },
     {
@@ -4326,7 +4326,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ihash_service_ihashservice_sha256",
-      "community": 227,
+      "community": 97,
       "norm_label": ".sha256()"
     },
     {
@@ -4336,7 +4336,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ihash_service_ihashservice_generatestrongpassword",
-      "community": 227,
+      "community": 97,
       "norm_label": ".generatestrongpassword()"
     },
     {
@@ -4346,7 +4346,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ipost_login_api",
-      "community": 180,
+      "community": 51,
       "norm_label": "ipost-login-api.ts"
     },
     {
@@ -4356,7 +4356,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ipost_login_api_postloginapi",
-      "community": 180,
+      "community": 51,
       "norm_label": "postloginapi"
     },
     {
@@ -4366,7 +4366,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ipost_login_event",
-      "community": 180,
+      "community": 51,
       "norm_label": "ipost-login-event.ts"
     },
     {
@@ -4376,7 +4376,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_ipost_login_event_postloginevent",
-      "community": 180,
+      "community": 51,
       "norm_label": "postloginevent"
     },
     {
@@ -4386,7 +4386,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iresend_counter",
-      "community": 264,
+      "community": 270,
       "norm_label": "iresend-counter.ts"
     },
     {
@@ -4396,7 +4396,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iresend_counter_iresendcounter",
-      "community": 264,
+      "community": 270,
       "norm_label": "iresendcounter"
     },
     {
@@ -4406,7 +4406,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iresend_counter_iresendcounter_tryconsume",
-      "community": 264,
+      "community": 270,
       "norm_label": ".tryconsume()"
     },
     {
@@ -4536,7 +4536,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_post_login_user_metadata",
-      "community": 180,
+      "community": 51,
       "norm_label": "post-login-user-metadata.ts"
     },
     {
@@ -4546,7 +4546,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_post_login_user_metadata_postloginusermetadata",
-      "community": 180,
+      "community": 51,
       "norm_label": "postloginusermetadata"
     },
     {
@@ -4726,7 +4726,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_extract_cnpj_root_extractcnpjroot",
-      "community": 180,
+      "community": 51,
       "norm_label": "extractcnpjroot()"
     },
     {
@@ -4856,7 +4856,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_is_trusted_verify_url",
-      "community": 243,
+      "community": 51,
       "norm_label": "is-trusted-verify-url.ts"
     },
     {
@@ -4866,7 +4866,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_is_trusted_verify_url_auth0_verify_email_paths",
-      "community": 243,
+      "community": 51,
       "norm_label": "auth0_verify_email_paths"
     },
     {
@@ -4876,7 +4876,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_is_trusted_verify_url_trustedverifyurloptions",
-      "community": 243,
+      "community": 51,
       "norm_label": "trustedverifyurloptions"
     },
     {
@@ -4886,7 +4886,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_is_trusted_verify_url_normalizedomain",
-      "community": 243,
+      "community": 51,
       "norm_label": "normalizedomain()"
     },
     {
@@ -4896,7 +4896,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_is_trusted_verify_url_istrustedverifyurl",
-      "community": 243,
+      "community": 51,
       "norm_label": "istrustedverifyurl()"
     },
     {
@@ -5026,7 +5026,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_validate_active_bindings",
-      "community": 180,
+      "community": 51,
       "norm_label": "validate-active-bindings.ts"
     },
     {
@@ -5036,7 +5036,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_validate_active_bindings_validateactivebindings",
-      "community": 180,
+      "community": 51,
       "norm_label": "validateactivebindings()"
     },
     {
@@ -5146,7 +5146,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_value_objects_money",
-      "community": 267,
+      "community": 270,
       "norm_label": "money.ts"
     },
     {
@@ -5156,7 +5156,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_value_objects_money_normalizemoneyinput",
-      "community": 267,
+      "community": 270,
       "norm_label": "normalizemoneyinput()"
     },
     {
@@ -5166,7 +5166,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "packages_core_src_domain_value_objects_money_money",
-      "community": 267,
+      "community": 270,
       "norm_label": "money"
     },
     {
@@ -5196,7 +5196,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_exports_application_and_ui",
-      "community": 267,
+      "community": 270,
       "norm_label": "application-and-ui.ts"
     },
     {
@@ -5216,7 +5216,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_exports_foundation",
-      "community": 90,
+      "community": 35,
       "norm_label": "foundation.ts"
     },
     {
@@ -5226,7 +5226,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_exports_validation",
-      "community": 35,
+      "community": 51,
       "norm_label": "validation.ts"
     },
     {
@@ -5236,7 +5236,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_index",
-      "community": 279,
+      "community": 270,
       "norm_label": "index.ts"
     },
     {
@@ -5356,7 +5356,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_auth_context_test",
-      "community": 90,
+      "community": 270,
       "norm_label": "auth.context.test.ts"
     },
     {
@@ -5386,7 +5386,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_catalog_modules_test",
-      "community": 267,
+      "community": 270,
       "norm_label": "catalog-modules.test.ts"
     },
     {
@@ -5426,7 +5426,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_domain_and_idempotency_test",
-      "community": 180,
+      "community": 51,
       "norm_label": "domain-and-idempotency.test.ts"
     },
     {
@@ -5476,7 +5476,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_i18n_translator_test",
-      "community": 279,
+      "community": 35,
       "norm_label": "i18n.translator.test.ts"
     },
     {
@@ -5496,7 +5496,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_iresend_counter_test",
-      "community": 264,
+      "community": 270,
       "norm_label": "iresend-counter.test.ts"
     },
     {
@@ -5506,7 +5506,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_is_trusted_verify_url_test",
-      "community": 243,
+      "community": 51,
       "norm_label": "is-trusted-verify-url.test.ts"
     },
     {
@@ -5516,7 +5516,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_tests_is_trusted_verify_url_test_options",
-      "community": 243,
+      "community": 51,
       "norm_label": "options"
     },
     {
@@ -5536,7 +5536,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_money_test",
-      "community": 267,
+      "community": 270,
       "norm_label": "money.test.ts"
     },
     {
@@ -5566,7 +5566,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_post_login_action_test",
-      "community": 180,
+      "community": 51,
       "norm_label": "post-login-action.test.ts"
     },
     {
@@ -5576,7 +5576,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_tests_post_login_action_test_createapi",
-      "community": 180,
+      "community": 51,
       "norm_label": "createapi()"
     },
     {
@@ -5586,7 +5586,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "packages_core_tests_post_login_action_test_binding",
-      "community": 180,
+      "community": 51,
       "norm_label": "binding()"
     },
     {
@@ -6146,7 +6146,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_avatar_button_template",
-      "community": 174,
+      "community": 211,
       "norm_label": "avatar-button.template.ts"
     },
     {
@@ -6156,7 +6156,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_avatar_button_template_avatarbutton",
-      "community": 174,
+      "community": 211,
       "norm_label": "avatarbutton"
     },
     {
@@ -6416,7 +6416,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_avatar_template_avatarface",
-      "community": 174,
+      "community": 211,
       "norm_label": "avatarface"
     },
     {
@@ -6486,7 +6486,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_crop_dialog_template",
-      "community": 257,
+      "community": 29,
       "norm_label": "crop-dialog.template.ts"
     },
     {
@@ -6496,7 +6496,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_crop_dialog_template_pickerhandlers",
-      "community": 257,
+      "community": 29,
       "norm_label": "pickerhandlers"
     },
     {
@@ -6506,7 +6506,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_crop_dialog_template_renderpicker",
-      "community": 257,
+      "community": 29,
       "norm_label": "renderpicker()"
     },
     {
@@ -8126,7 +8126,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_number_input",
-      "community": 217,
+      "community": 82,
       "norm_label": "genova-number-input.ts"
     },
     {
@@ -8136,7 +8136,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_number_input_genovanumberinputelement",
-      "community": 217,
+      "community": 82,
       "norm_label": "genovanumberinputelement"
     },
     {
@@ -8146,7 +8146,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_number_input_ts_property",
-      "community": 217,
+      "community": 82,
       "norm_label": "property"
     },
     {
@@ -8156,7 +8156,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_number_input_genovanumberinputelement_updateval",
-      "community": 217,
+      "community": 82,
       "norm_label": ".updateval()"
     },
     {
@@ -8166,7 +8166,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_number_input_genovanumberinputelement_onkeydown",
-      "community": 217,
+      "community": 82,
       "norm_label": ".onkeydown()"
     },
     {
@@ -8176,7 +8176,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_number_input_genovanumberinputelement_render",
-      "community": 217,
+      "community": 82,
       "norm_label": ".render()"
     },
     {
@@ -8186,7 +8186,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_textarea",
-      "community": 200,
+      "community": 82,
       "norm_label": "genova-textarea.ts"
     },
     {
@@ -8356,7 +8356,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_auth_card",
-      "community": 1,
+      "community": 284,
       "norm_label": "genova-auth-card.ts"
     },
     {
@@ -8396,7 +8396,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_auth_shell",
-      "community": 1,
+      "community": 284,
       "norm_label": "genova-auth-shell.ts"
     },
     {
@@ -8426,7 +8426,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_brand_logo",
-      "community": 1,
+      "community": 284,
       "norm_label": "genova-brand-logo.ts"
     },
     {
@@ -8436,7 +8436,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_brand_logo_rendergenovabrandsymbol",
-      "community": 1,
+      "community": 284,
       "norm_label": "rendergenovabrandsymbol()"
     },
     {
@@ -8446,7 +8446,7 @@
       "source_location": "L64",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_brand_logo_rendergenovacloudhorizontaldark",
-      "community": 1,
+      "community": 284,
       "norm_label": "rendergenovacloudhorizontaldark()"
     },
     {
@@ -8546,7 +8546,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_header_brand",
-      "community": 19,
+      "community": 180,
       "norm_label": "genova-header-brand.ts"
     },
     {
@@ -8556,7 +8556,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_header_brand_rendergenovaheaderlogo",
-      "community": 19,
+      "community": 180,
       "norm_label": "rendergenovaheaderlogo()"
     },
     {
@@ -8566,7 +8566,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_header",
-      "community": 1,
+      "community": 284,
       "norm_label": "genova-header.ts"
     },
     {
@@ -8576,7 +8576,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_header_genovaheaderelement",
-      "community": 1,
+      "community": 284,
       "norm_label": "genovaheaderelement"
     },
     {
@@ -8586,7 +8586,7 @@
       "source_location": "L100",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_header_genovaheaderelement_render",
-      "community": 1,
+      "community": 284,
       "norm_label": ".render()"
     },
     {
@@ -8846,7 +8846,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_locale_selector_genovalocaleselectorelement",
-      "community": 283,
+      "community": 1,
       "norm_label": "genovalocaleselectorelement"
     },
     {
@@ -8856,7 +8856,7 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_locale_selector_genovalocaleselectorelement_handlechange",
-      "community": 283,
+      "community": 1,
       "norm_label": ".handlechange()"
     },
     {
@@ -8866,7 +8866,7 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_locale_selector_genovalocaleselectorelement_render",
-      "community": 283,
+      "community": 1,
       "norm_label": ".render()"
     },
     {
@@ -8926,7 +8926,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_gestures",
-      "community": 29,
+      "community": 198,
       "norm_label": "crop-gestures.ts"
     },
     {
@@ -8946,7 +8946,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_gestures_imagesize",
-      "community": 29,
+      "community": 198,
       "norm_label": "imagesize"
     },
     {
@@ -8966,7 +8966,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_gestures_tocroprect",
-      "community": 29,
+      "community": 198,
       "norm_label": "tocroprect()"
     },
     {
@@ -8976,7 +8976,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_gestures_settleview",
-      "community": 29,
+      "community": 198,
       "norm_label": "settleview()"
     },
     {
@@ -8986,7 +8986,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_gestures_panview",
-      "community": 29,
+      "community": 198,
       "norm_label": "panview()"
     },
     {
@@ -8996,7 +8996,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_gestures_arrows",
-      "community": 29,
+      "community": 198,
       "norm_label": "arrows"
     },
     {
@@ -9006,7 +9006,7 @@
       "source_location": "L45",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_gestures_keyview",
-      "community": 29,
+      "community": 198,
       "norm_label": "keyview()"
     },
     {
@@ -9136,7 +9136,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_stage_template_translate",
-      "community": 257,
+      "community": 29,
       "norm_label": "translate"
     },
     {
@@ -9176,7 +9176,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_stage",
-      "community": 29,
+      "community": 198,
       "norm_label": "crop-stage.ts"
     },
     {
@@ -9186,7 +9186,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_stage_cropstage",
-      "community": 29,
+      "community": 198,
       "norm_label": "cropstage()"
     },
     {
@@ -9206,7 +9206,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_image_processing",
-      "community": 92,
+      "community": 217,
       "norm_label": "image-processing.ts"
     },
     {
@@ -9216,7 +9216,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_image_processing_decodeimage",
-      "community": 92,
+      "community": 217,
       "norm_label": "decodeimage()"
     },
     {
@@ -9236,7 +9236,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_photo_intake",
-      "community": 198,
+      "community": 217,
       "norm_label": "photo-intake.ts"
     },
     {
@@ -9246,7 +9246,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_photo_intake_photointake",
-      "community": 198,
+      "community": 217,
       "norm_label": "photointake"
     },
     {
@@ -9256,7 +9256,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_photo_intake_reject",
-      "community": 198,
+      "community": 217,
       "norm_label": "reject()"
     },
     {
@@ -9266,7 +9266,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_photo_intake_intakephoto",
-      "community": 198,
+      "community": 217,
       "norm_label": "intakephoto()"
     },
     {
@@ -9406,7 +9406,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_app_header_genova_app_header_menu_styles",
-      "community": 19,
+      "community": 180,
       "norm_label": "genova-app-header-menu.styles.ts"
     },
     {
@@ -9416,7 +9416,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_app_header_genova_app_header_menu_styles_appheadermenustyles",
-      "community": 19,
+      "community": 180,
       "norm_label": "appheadermenustyles"
     },
     {
@@ -9656,7 +9656,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_app_header_genova_app_header_styles",
-      "community": 19,
+      "community": 180,
       "norm_label": "genova-app-header.styles.ts"
     },
     {
@@ -9666,7 +9666,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_app_header_genova_app_header_styles_appheaderlayoutstyles",
-      "community": 19,
+      "community": 180,
       "norm_label": "appheaderlayoutstyles"
     },
     {
@@ -9676,7 +9676,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_app_header_genova_app_header",
-      "community": 19,
+      "community": 180,
       "norm_label": "genova-app-header.ts"
     },
     {
@@ -9806,7 +9806,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_accordion_genovaaccordionelement_render",
-      "community": 128,
+      "community": 173,
       "norm_label": ".render()"
     },
     {
@@ -9816,7 +9816,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_breadcrumb",
-      "community": 173,
+      "community": 90,
       "norm_label": "genova-breadcrumb.ts"
     },
     {
@@ -9826,7 +9826,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_breadcrumb_genovabreadcrumbelement",
-      "community": 173,
+      "community": 90,
       "norm_label": "genovabreadcrumbelement"
     },
     {
@@ -9836,7 +9836,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_breadcrumb_ts_property",
-      "community": 173,
+      "community": 90,
       "norm_label": "property"
     },
     {
@@ -9846,7 +9846,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_breadcrumb_genovabreadcrumbelement_render",
-      "community": 173,
+      "community": 90,
       "norm_label": ".render()"
     },
     {
@@ -9856,7 +9856,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_collapse",
-      "community": 173,
+      "community": 90,
       "norm_label": "genova-collapse.ts"
     },
     {
@@ -9866,7 +9866,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_collapse_genovacollapseelement",
-      "community": 173,
+      "community": 90,
       "norm_label": "genovacollapseelement"
     },
     {
@@ -9876,7 +9876,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_collapse_ts_property",
-      "community": 173,
+      "community": 90,
       "norm_label": "property"
     },
     {
@@ -9886,7 +9886,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_collapse_genovacollapseelement_render",
-      "community": 173,
+      "community": 90,
       "norm_label": ".render()"
     },
     {
@@ -9896,7 +9896,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_menu",
-      "community": 173,
+      "community": 90,
       "norm_label": "genova-menu.ts"
     },
     {
@@ -9906,7 +9906,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_menu_genovamenuelement",
-      "community": 173,
+      "community": 90,
       "norm_label": "genovamenuelement"
     },
     {
@@ -9916,7 +9916,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_menu_ts_property",
-      "community": 173,
+      "community": 90,
       "norm_label": "property"
     },
     {
@@ -9926,7 +9926,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_genova_menu_genovamenuelement_render",
-      "community": 173,
+      "community": 90,
       "norm_label": ".render()"
     },
     {
@@ -10016,7 +10016,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_drawer",
-      "community": 173,
+      "community": 90,
       "norm_label": "genova-drawer.ts"
     },
     {
@@ -10026,7 +10026,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_drawer_genovadrawerelement",
-      "community": 173,
+      "community": 90,
       "norm_label": "genovadrawerelement"
     },
     {
@@ -10036,7 +10036,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_drawer_ts_property",
-      "community": 173,
+      "community": 90,
       "norm_label": "property"
     },
     {
@@ -10046,7 +10046,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_drawer_genovadrawerelement_render",
-      "community": 173,
+      "community": 90,
       "norm_label": ".render()"
     },
     {
@@ -10186,7 +10186,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_box",
-      "community": 173,
+      "community": 90,
       "norm_label": "genova-box.ts"
     },
     {
@@ -10226,7 +10226,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_control_box",
-      "community": 173,
+      "community": 90,
       "norm_label": "genova-control-box.ts"
     },
     {
@@ -10266,7 +10266,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_divider",
-      "community": 173,
+      "community": 90,
       "norm_label": "genova-divider.ts"
     },
     {
@@ -10306,7 +10306,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_heading",
-      "community": 173,
+      "community": 90,
       "norm_label": "genova-heading.ts"
     },
     {
@@ -10416,7 +10416,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_image",
-      "community": 173,
+      "community": 90,
       "norm_label": "genova-image.ts"
     },
     {
@@ -10466,7 +10466,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_pseudo_box",
-      "community": 173,
+      "community": 90,
       "norm_label": "genova-pseudo-box.ts"
     },
     {
@@ -10966,7 +10966,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_styles_etapa1_base_css",
-      "community": 173,
+      "community": 90,
       "norm_label": "etapa1-base.css.ts"
     },
     {
@@ -10976,7 +10976,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_elements_src_styles_etapa1_base_css_etapa1basestyles",
-      "community": 173,
+      "community": 90,
       "norm_label": "etapa1basestyles"
     },
     {
@@ -11166,7 +11166,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "packages_elements_tests_avatar_fixtures_find",
-      "community": 128,
+      "community": 92,
       "norm_label": "find()"
     },
     {
@@ -11226,7 +11226,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_tests_avatar_test_dialogof",
-      "community": 128,
+      "community": 92,
       "norm_label": "dialogof()"
     },
     {
@@ -11716,7 +11716,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "packages_elements_tests_image_cropper_keyboard_test_press",
-      "community": 128,
+      "community": 92,
       "norm_label": "press()"
     },
     {
@@ -11736,7 +11736,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "packages_elements_tests_image_cropper_keyboard_test_zoomvalue",
-      "community": 128,
+      "community": 92,
       "norm_label": "zoomvalue()"
     },
     {
@@ -12306,7 +12306,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_backchannel_logout_usecase",
-      "community": 30,
+      "community": 227,
       "norm_label": "backchannel-logout.usecase.ts"
     },
     {
@@ -12316,7 +12316,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_backchannel_logout_usecase_backchannellogoutusecase",
-      "community": 30,
+      "community": 227,
       "norm_label": "backchannellogoutusecase"
     },
     {
@@ -12326,7 +12326,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_backchannel_logout_usecase_backchannellogoutusecase_constructor",
-      "community": 30,
+      "community": 227,
       "norm_label": ".constructor()"
     },
     {
@@ -12596,7 +12596,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_resend_verification_email_usecase_resendverificationemailusecase_execute",
-      "community": 264,
+      "community": 220,
       "norm_label": ".execute()"
     },
     {
@@ -12636,7 +12636,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_resolve_post_login_usecase_resolvepostloginusecase_execute",
-      "community": 170,
+      "community": 51,
       "norm_label": ".execute()"
     },
     {
@@ -12776,7 +12776,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_index",
-      "community": 30,
+      "community": 189,
       "norm_label": "index.ts"
     },
     {
@@ -13236,7 +13236,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_config_load_env_file",
-      "community": 30,
+      "community": 189,
       "norm_label": "load-env-file.ts"
     },
     {
@@ -13246,7 +13246,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_config_load_env_file_loadenvfile",
-      "community": 30,
+      "community": 189,
       "norm_label": "loadenvfile()"
     },
     {
@@ -13666,7 +13666,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_tests_public_api_test",
-      "community": 30,
+      "community": 189,
       "norm_label": "public-api.test.ts"
     },
     {
@@ -29668,6 +29668,86 @@
       "id": "specs_019_shared_e2e_onboarding_flow_report_run_2_consumo_das_mudancas",
       "community": 250,
       "norm_label": "consumo das mudancas"
+    },
+    {
+      "label": "report-run-3.md",
+      "file_type": "document",
+      "source_file": "specs/019-shared-e2e-onboarding-flow/report-run-3.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_019_shared_e2e_onboarding_flow_report_run_3",
+      "community": 170,
+      "norm_label": "report-run-3.md"
+    },
+    {
+      "label": "Report run 3: suite verde com @genovalv/* 0.9.0 real (sem remendo)",
+      "file_type": "document",
+      "source_file": "specs/019-shared-e2e-onboarding-flow/report-run-3.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "specs_019_shared_e2e_onboarding_flow_report_run_3_report_run_3_suite_verde_com_genovalv_0_9_0_real_sem_remendo",
+      "community": 170,
+      "norm_label": "report run 3: suite verde com @genovalv/* 0.9.0 real (sem remendo)"
+    },
+    {
+      "label": "Fonte dos pacotes",
+      "file_type": "document",
+      "source_file": "specs/019-shared-e2e-onboarding-flow/report-run-3.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "specs_019_shared_e2e_onboarding_flow_report_run_3_fonte_dos_pacotes",
+      "community": 170,
+      "norm_label": "fonte dos pacotes"
+    },
+    {
+      "label": "Versoes efetivas (verificado com `npm ls` + package.json dentro dos containers)",
+      "file_type": "document",
+      "source_file": "specs/019-shared-e2e-onboarding-flow/report-run-3.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "specs_019_shared_e2e_onboarding_flow_report_run_3_versoes_efetivas_verificado_com_npm_ls_package_json_dentro_dos_containers",
+      "community": 170,
+      "norm_label": "versoes efetivas (verificado com `npm ls` + package.json dentro dos containers)"
+    },
+    {
+      "label": "Sintoma vs bug real",
+      "file_type": "document",
+      "source_file": "specs/019-shared-e2e-onboarding-flow/report-run-3.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "specs_019_shared_e2e_onboarding_flow_report_run_3_sintoma_vs_bug_real",
+      "community": 170,
+      "norm_label": "sintoma vs bug real"
+    },
+    {
+      "label": "Resultado",
+      "file_type": "document",
+      "source_file": "specs/019-shared-e2e-onboarding-flow/report-run-3.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "specs_019_shared_e2e_onboarding_flow_report_run_3_resultado",
+      "community": 170,
+      "norm_label": "resultado"
+    },
+    {
+      "label": "\"Link invalido\" do verify-email",
+      "file_type": "document",
+      "source_file": "specs/019-shared-e2e-onboarding-flow/report-run-3.md",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "specs_019_shared_e2e_onboarding_flow_report_run_3_link_invalido_do_verify_email",
+      "community": 170,
+      "norm_label": "\"link invalido\" do verify-email"
+    },
+    {
+      "label": "Ressalvas",
+      "file_type": "document",
+      "source_file": "specs/019-shared-e2e-onboarding-flow/report-run-3.md",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "specs_019_shared_e2e_onboarding_flow_report_run_3_ressalvas",
+      "community": 170,
+      "norm_label": "ressalvas"
     },
     {
       "label": "spec.md",
@@ -72759,6 +72839,76 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "specs/019-shared-e2e-onboarding-flow/report-run-3.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "specs_019_shared_e2e_onboarding_flow_report_run_3",
+      "target": "specs_019_shared_e2e_onboarding_flow_report_run_3_report_run_3_suite_verde_com_genovalv_0_9_0_real_sem_remendo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/019-shared-e2e-onboarding-flow/report-run-3.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "specs_019_shared_e2e_onboarding_flow_report_run_3_report_run_3_suite_verde_com_genovalv_0_9_0_real_sem_remendo",
+      "target": "specs_019_shared_e2e_onboarding_flow_report_run_3_fonte_dos_pacotes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/019-shared-e2e-onboarding-flow/report-run-3.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "specs_019_shared_e2e_onboarding_flow_report_run_3_report_run_3_suite_verde_com_genovalv_0_9_0_real_sem_remendo",
+      "target": "specs_019_shared_e2e_onboarding_flow_report_run_3_link_invalido_do_verify_email",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/019-shared-e2e-onboarding-flow/report-run-3.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "specs_019_shared_e2e_onboarding_flow_report_run_3_report_run_3_suite_verde_com_genovalv_0_9_0_real_sem_remendo",
+      "target": "specs_019_shared_e2e_onboarding_flow_report_run_3_ressalvas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/019-shared-e2e-onboarding-flow/report-run-3.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "specs_019_shared_e2e_onboarding_flow_report_run_3_report_run_3_suite_verde_com_genovalv_0_9_0_real_sem_remendo",
+      "target": "specs_019_shared_e2e_onboarding_flow_report_run_3_resultado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/019-shared-e2e-onboarding-flow/report-run-3.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "specs_019_shared_e2e_onboarding_flow_report_run_3_report_run_3_suite_verde_com_genovalv_0_9_0_real_sem_remendo",
+      "target": "specs_019_shared_e2e_onboarding_flow_report_run_3_sintoma_vs_bug_real",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "specs/019-shared-e2e-onboarding-flow/report-run-3.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "specs_019_shared_e2e_onboarding_flow_report_run_3_report_run_3_suite_verde_com_genovalv_0_9_0_real_sem_remendo",
+      "target": "specs_019_shared_e2e_onboarding_flow_report_run_3_versoes_efetivas_verificado_com_npm_ls_package_json_dentro_dos_containers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "specs/019-shared-e2e-onboarding-flow/spec.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -72958,5 +73108,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "b2b0de43988775702cafd4725cd384250aa7fc85"
+  "built_at_commit": "7cfd021bbf92dea0c9ef7d83d7789a0690eb5c2a"
 }

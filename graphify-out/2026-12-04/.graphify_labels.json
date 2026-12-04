@@ -285,5 +285,16 @@
   "283": "GenovaLocaleSelectorElement",
   "284": "GenovaMfaSelectorElement",
   "285": "GenovaHeadingElement",
-  "286": "GenovaPseudoBoxElement"
+  "286": "GenovaPseudoBoxElement",
+  "287": "Códigos Oficiais — 009-shared-loading-and-i18n",
+  "288": "Implementation Plan: 009-shared-loading-and-i18n",
+  "289": "tasks.md",
+  "290": "i18n.ts",
+  "291": "plan.md",
+  "292": "check-prerequisites.ps1",
+  "293": "resolve-template.ps1",
+  "294": "setup-plan.ps1",
+  "295": "setup-tasks.ps1",
+  "296": "post-login.js",
+  "297": "playwright.flow.config.ts"
 }
