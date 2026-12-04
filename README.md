@@ -280,3 +280,6 @@ O certificado é **autoassinado** (gerado em `C:\Docker-Volumes\genova\new-edge\
 - WebSocket/HMR repassados (Vite/Next/Nuxt/Analog dev).
 
 **Configuração** (`.env`): `EDGE_BASE_DOMAIN`, `EDGE_HTTP_PORT` (`8080`), `EDGE_HTTPS_PORT` (`3010`), `EDGE_UPSTREAM_PLAYGROUND|ADMIN|ERP|FACTORYFLOOR`, `EDGE_RATE_LIMIT_RPS|BURST`, `EDGE_CF_COUNTRY` (`BR`), `EDGE_CF_COLO` (`GRU`), `EDGE_CERT_DAYS`, `EDGE_DATA_DIR`. Contrato completo em `specs/002-cloudflare-edge-proxy/contracts/edge-contract.md`.
+
+## E2E do fluxo de onboarding (spec 019)
+`npm run test:flow`: gera chave ES256 de teste, sobe a stack Docker (`docker-compose.e2e.yml`, edge em `https://*.genova.localhost:3110`), roda Playwright (`playwright.flow.config.ts`), salva `playwright-report/flow-stack.log` e derruba a stack. `E2E_KEEP=1` mantem a stack. Detalhes: `specs/019-shared-e2e-onboarding-flow/`.

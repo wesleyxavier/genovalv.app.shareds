@@ -1,0 +1,58 @@
+# Stack E2E do fluxo de onboarding (spec 019). Sem Auth0 real, sem Supabase, sem segredos reais.
+#   docker compose -f docker-compose.e2e.yml up -d --build --wait
+name: genova-e2e
+include: [docker-compose.e2e.apps.yml]
+
+services:
+  postgres:
+    # Imagem do ERP (postgres:17 + roles via build context; bind mount de init falha no Windows).
+    build: { context: ../../../Backend/genovalv.services.erp/deploy/postgres }
+    environment: { POSTGRES_USER: genova, POSTGRES_PASSWORD: genova-e2e, POSTGRES_DB: genova }
+    volumes:
+      - ${E2E_DATA_DIR:-C:/Docker-Volumes/genova/e2e}/postgres:/var/lib/postgresql/data
+    # -h 127.0.0.1: o socket unix responde "ready" durante o init (F3).
+    healthcheck: { test: [CMD-SHELL, "pg_isready -h 127.0.0.1 -U genova -d genova"], interval: 3s, timeout: 3s, retries: 30 }
+    networks: [e2e]
+
+  auth0-simulator:
+    build: { context: ./e2e-flow/simulator }
+    environment: { SIM_PORT: "4400" }
+    healthcheck: { test: [CMD-SHELL, "wget --no-check-certificate -qO- https://127.0.0.1:4400/.well-known/jwks.json >/dev/null"], interval: 5s, timeout: 3s, retries: 40 }
+    networks: [e2e]
+
+  edge-certs-init:
+    image: alpine/openssl:latest
+    restart: "no"
+    entrypoint: [/bin/sh, /init/generate-cert.sh]
+    environment: { EDGE_BASE_DOMAIN: genova.localhost, EDGE_CERT_DAYS: "825" }
+    volumes: ["./edge/certs-init/generate-cert.sh:/init/generate-cert.sh:ro", "${E2E_DATA_DIR:-C:/Docker-Volumes/genova/e2e}-certs:/certs"]
+    networks: [e2e]
+
+  edge-proxy:
+    image: nginx:1.27-alpine
+    entrypoint: [/bin/sh, /edge/entrypoint.sh]
+    depends_on: { edge-certs-init: { condition: service_completed_successfully }, admin: { condition: service_healthy }, erp-front: { condition: service_healthy } }
+    environment:
+      NGINX_ENVSUBST_FILTER: "^EDGE_"
+      NGINX_ENVSUBST_OUTPUT_DIR: /etc/nginx/edge.d
+      EDGE_BASE_DOMAIN: genova.localhost
+      EDGE_HTTPS_PORT: ${EDGE_HTTPS_PORT:-3110}
+      EDGE_UPSTREAM_PLAYGROUND: erp-front:3101
+      EDGE_UPSTREAM_ADMIN: admin:3103
+      EDGE_UPSTREAM_ERP: erp-front:3101
+      EDGE_UPSTREAM_FACTORYFLOOR: erp-front:3101
+      EDGE_RATE_LIMIT_RPS: "1000"
+      EDGE_RATE_LIMIT_BURST: "2000"
+      EDGE_CF_COUNTRY: BR
+      EDGE_CF_COLO: GRU
+    ports: ["${EDGE_HTTPS_PORT:-3110}:443"]
+    volumes:
+      - ./edge/nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./edge/nginx/templates:/etc/nginx/templates:ro
+      - ./edge/nginx/entrypoint.sh:/edge/entrypoint.sh:ro
+      - ${E2E_DATA_DIR:-C:/Docker-Volumes/genova/e2e}-certs:/etc/nginx/certs:ro
+    tmpfs: ["/var/cache/nginx/edge:mode=1777"]
+    networks: [e2e]
+
+networks:
+  e2e: { driver: bridge }
