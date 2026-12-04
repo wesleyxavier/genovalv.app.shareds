@@ -420,13 +420,13 @@
     "semantic_hash": ""
   },
   "specs/002-cloudflare-edge-proxy/spec.md": {
-    "mtime": 1795825607.0021343,
-    "ast_hash": "c4661c4cdc8c0e7c81fa7843c8602441",
+    "mtime": 1796416948.4765763,
+    "ast_hash": "bfe5ed0506e0dd6a00e41dcbfb33abdd",
     "semantic_hash": ""
   },
   "specs/002-cloudflare-edge-proxy/tasks.md": {
-    "mtime": 1795825607.0021343,
-    "ast_hash": "25aac456c15a6fc926bc0c9094b5d332",
+    "mtime": 1796416948.4796941,
+    "ast_hash": "cdaa7aa438d1391bf30ed40051614813",
     "semantic_hash": ""
   },
   "packages/core/src/infrastructure/http-auth-repository.ts": {
@@ -2280,7 +2280,7 @@
     "semantic_hash": ""
   },
   "packages/core/src/exports/application-and-ui.ts": {
-    "mtime": 1796330878.6698687,
+    "mtime": 1796331681.9199066,
     "ast_hash": "2efa2c508e4700326cccd88dab79a850",
     "semantic_hash": ""
   },
@@ -2980,8 +2980,8 @@
     "semantic_hash": ""
   },
   ".agents/agents/queen3.6-llama-executor.md": {
-    "mtime": 1796314676.5405412,
-    "ast_hash": "c56884a4191e4d5ea69666b6f1f487dd",
+    "mtime": 1796331681.889334,
+    "ast_hash": "f9fbc0e01e1280117b9792fd57cd8666",
     "semantic_hash": ""
   },
   "packages/core/src/domain/constants/erp-module-routes.ts": {
@@ -3015,13 +3015,13 @@
     "semantic_hash": ""
   },
   "packages/core/src/domain/constants/admin-menu-routes.ts": {
-    "mtime": 1796330876.555992,
-    "ast_hash": "26808f65a3652ea84265b7f16d4aab26",
+    "mtime": 1796331681.9179084,
+    "ast_hash": "9da07ed219514dbfb9ad30d64530add5",
     "semantic_hash": ""
   },
   "packages/core/src/domain/helpers/build-admin-menu.ts": {
-    "mtime": 1796330895.070086,
-    "ast_hash": "a59502fda9db90417bb07a699dec9b64",
+    "mtime": 1796331681.9189067,
+    "ast_hash": "4f6a68b83fda671060750f6dfafa18ee",
     "semantic_hash": ""
   }
 }

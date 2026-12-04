@@ -172,7 +172,7 @@ description: "Task list: Proxy de Borda Local (Simulação Cloudflare)"
 - [x] T045 [US4] Validar/ajustar vhosts `erp` e `factoryfloor` em `edge/nginx/templates/20-vhosts.conf.template` (WebSocket, `proxy_read_timeout`, `error_page 502 504` com corpo genérico)
 - [ ] T046 [US4] Confirmar com o usuário as portas/hosts finais do ERP (3101) e FactoryFloor (3000) e registrar em `.env.example`
 - [x] T047 [US4] Rodar T042 e T044 verdes; manter T043 como `fixme` rastreado _(T042 skip: ERP/ADMIN_URL indisponíveis neste ambiente; T043 em `fixme`)_
-- [ ] T048 [US4] **Fora deste repo**: abrir change separada no repo `New/FactoryFloor/App/genovalv.app.factoryfloor` (Dockerfile de dev `nuxt dev --host 0.0.0.0`, porta 3000, `server.hmr` via borda) em fluxo próprio (spec → plan → tasks), após o merge desta change; depois remover `fixme` de T043 e validar E2E-301 a 304
+- [ ] T048 [US4] **Fora deste repo**: abrir change separada no repo `New/FrontEnd/genovalv.app.factoryfloor` (Dockerfile de dev `nuxt dev --host 0.0.0.0`, porta 3000, `server.hmr` via borda) em fluxo próprio (spec → plan → tasks), após o merge desta change; depois remover `fixme` de T043 e validar E2E-301 a 304
 
 ### 6.1 Commit Group — US4
 
