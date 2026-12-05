@@ -22,7 +22,7 @@ export interface CropRect {
   outputSize: number;
 }
 
-export type PhotoOutputMimeType = 'image/jpeg' | 'image/png';
+export type PhotoOutputMimeType = 'image/jpeg' | 'image/png' | 'image/webp';
 
 /** Structural subset of the DOM `Blob`: the core has no DOM typings. */
 export interface PhotoBlob {

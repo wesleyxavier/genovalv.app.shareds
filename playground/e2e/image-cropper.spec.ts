@@ -21,7 +21,7 @@ async function loadImage(page: Page): Promise<void> {
 }
 
 test.describe('Image cropper (spec 016)', () => {
-  test('drags, zooms by keyboard and saves a 512x512 JPEG', async ({ page }) => {
+  test('drags, zooms by keyboard and saves a 512x512 WebP', async ({ page }) => {
     await loadImage(page);
     const stage = page.locator('genova-image-cropper .stage');
     await expect(page.locator('genova-image-cropper .mask')).toBeHidden();
@@ -36,7 +36,7 @@ test.describe('Image cropper (spec 016)', () => {
     await expect(page.locator('genova-image-cropper input[type="range"]')).toHaveValue('1.1');
     await page.locator('genova-image-cropper button.confirm').focus();
     await page.keyboard.press('Enter');
-    await expect(page.locator('output')).toHaveText(/^image\/jpeg 512x512, [1-9]\d* bytes$/);
+    await expect(page.locator('output')).toHaveText(/^image\/webp 512x512, [1-9]\d* bytes$/);
   });
 
   test('cancels without a result and without horizontal scroll', async ({ page }) => {

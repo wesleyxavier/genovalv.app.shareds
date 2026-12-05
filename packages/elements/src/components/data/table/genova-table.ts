@@ -59,11 +59,27 @@ export class GenovaTableElement extends LitElement {
     this.emit('genova-selection-change', { selectedIds: this.selectedIds });
   }
 
+  private onTableKeyDown(event: KeyboardEvent): void {
+    const keys = ['ArrowDown', 'ArrowUp', 'Home', 'End'];
+    if (!keys.includes(event.key)) return;
+    const rows = Array.from(this.renderRoot.querySelectorAll<HTMLTableRowElement>('tbody tr[data-row]'));
+    if (rows.length === 0) return;
+    const current = (event.target as HTMLElement | null)?.closest<HTMLTableRowElement>('tr[data-row]');
+    const index = current ? rows.indexOf(current) : -1;
+    let nextIndex = 0;
+    if (event.key === 'ArrowDown') nextIndex = index < rows.length - 1 ? index + 1 : 0;
+    else if (event.key === 'ArrowUp') nextIndex = index > 0 ? index - 1 : rows.length - 1;
+    else if (event.key === 'End') nextIndex = rows.length - 1;
+    event.preventDefault();
+    rows[nextIndex]?.focus();
+  }
+
   override render() {
     const t = createTranslator(this.locale);
     const columns = normalizeColumns(this.columns);
     const rows = normalizeRows(this.rows, columns);
     const visible = this.state === 'ready' ? rows : [];
+    const isTree = visible.some((row) => Boolean(row.parentId));
     const ids = visible.map((row) => row.id);
     const withActions = rows.some((row) => (row.actions?.length ?? 0) > 0);
     const selectAll = this.selectable ? renderSelectionBox({
@@ -79,11 +95,12 @@ export class GenovaTableElement extends LitElement {
       <div class="card">
         ${renderMobileBar(t, header)}
         <div class="scroll">
-          <table role="table" aria-busy=${this.state === 'loading' ? 'true' : 'false'}>
+          <table role=${isTree ? 'treegrid' : 'table'} aria-busy=${this.state === 'loading' ? 'true' : 'false'}
+            @keydown=${(e: KeyboardEvent) => this.onTableKeyDown(e)}>
             ${renderHeader(t, header)}
             <tbody role="rowgroup">
               ${renderBody(t, {
-                rows: visible, columns, withActions,
+                rows: visible, columns, withActions, isTree,
                 selectable: this.selectable, selectedIds: this.selectedIds,
                 state: this.state, emptyMessage: this.emptyMessage, errorMessage: this.errorMessage,
                 onRetry: () => this.emit('genova-retry', {}), onSelect: (ids) => this.select(ids),

@@ -1,6 +1,6 @@
 {
   "name": "@genovalv/elements",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "private": true,
   "type": "module",
   "main": "./dist/index.js",
@@ -15,11 +15,12 @@
     "dist"
   ],
   "scripts": {
-    "build": "vite build && tsc -p tsconfig.json --emitDeclarationOnly",
+    "clean": "node -e \"require('fs').rmSync('dist', { recursive: true, force: true })\"",
+    "build": "npm run clean && vite build && tsc -p tsconfig.json --emitDeclarationOnly",
     "test": "vitest run"
   },
   "dependencies": {
-    "@genovalv/core": "0.9.0",
+    "@genovalv/core": "0.10.0",
     "lit": "^3.2.1"
   },
   "devDependencies": {

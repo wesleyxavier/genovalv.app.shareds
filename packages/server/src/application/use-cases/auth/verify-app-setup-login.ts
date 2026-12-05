@@ -20,7 +20,8 @@ export async function verifyAppSetupLogin(
     return direct;
   }
   const fromClaims = extractAppSetupMetadata(claims, undefined, expectedAppSetup.claimsNamespace);
-  const claimsMissingSetup = !fromClaims.appSetupId && !fromClaims.appSetupSecret && !fromClaims.environment;
+  const claimsMissingSetup =
+    !fromClaims.appSetupId || !fromClaims.appSetupSecret || !fromClaims.environment;
   if (claimsMissingSetup && auth0.getUserMetadata && sub) {
     const metadata = await auth0.getUserMetadata(sub);
     return validateAppSetupMetadata(expectedAppSetup, claims, metadata ?? undefined);

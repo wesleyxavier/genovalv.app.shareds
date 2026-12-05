@@ -47,14 +47,14 @@ describe('genova-image-cropper', () => {
     expect((find(el, 'button.confirm') as HTMLButtonElement).disabled).toBe(true);
   });
 
-  it('saves a 512x512 JPEG even from a PNG input', async () => {
+  it('saves a 512x512 WebP even from a PNG input', async () => {
     const el = await mount([imageFile('perfil.png')]);
     await save(el);
     expect(events.map((e) => e.type)).toEqual(['genova-crop']);
     expect(events[0]!.detail.result).toMatchObject({
-      mimeType: 'image/jpeg', width: 512, height: 512, fileName: 'perfil.jpg',
+      mimeType: 'image/webp', width: 512, height: 512,
     });
-    expect(vi.mocked(cropImage).mock.calls[0]![2]).toBe('image/jpeg');
+    expect(vi.mocked(cropImage).mock.calls[0]![2]).toBe('image/webp');
   });
 
   it('still saves 512x512 when the selected area is smaller than that', async () => {

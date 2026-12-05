@@ -26,7 +26,7 @@ export function cropImage(
     canvas.toBlob(
       (blob) => (blob ? resolve(blob) : reject(new Error('Canvas export failed'))),
       mimeType,
-      0.9,
+      0.85,
     );
   });
 }

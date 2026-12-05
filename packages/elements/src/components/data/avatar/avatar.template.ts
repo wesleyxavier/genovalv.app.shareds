@@ -2,6 +2,7 @@ import { html, nothing, svg, type TemplateResult } from 'lit';
 import { clampUploadProgress, type PhotoUploadState } from '@genovalv/core';
 import type { Translate } from './crop-dialog.template';
 import { avatarIcon } from './avatar.icons';
+import { defaultAvatarSvg } from './avatar.default';
 
 export interface AvatarFace {
   name: string;
@@ -20,7 +21,7 @@ export function renderFace(face: AvatarFace, named: boolean): TemplateResult {
       <img src=${face.src} alt=${named ? face.name : ''} @error=${face.onImageError} /></span>`;
   }
   return html`<span class="avatar" style=${dimensions(face.size)} role=${named ? 'img' : nothing}
-    aria-label=${named ? face.name : nothing}><span class="initials">${face.initials}</span></span>`;
+    aria-label=${named ? face.name : nothing}>${defaultAvatarSvg(named)}</span>`;
 }
 
 export function renderUploadMarks(
