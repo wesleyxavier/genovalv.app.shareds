@@ -336,5 +336,17 @@
   "334": "SKILL.md",
   "335": "SKILL.md",
   "336": "SKILL.md",
-  "337": "SKILL.md"
+  "337": "SKILL.md",
+  "338": "Tasks",
+  "339": "concept.md",
+  "340": "concept.md",
+  "341": "Página de contexto de cada rota (esqueleto do módulo)",
+  "342": "design.md",
+  "343": "proposal.md",
+  "344": "design.md",
+  "345": "proposal.md",
+  "346": "Tabela de URLs servidas (host `erp`)",
+  "347": "http-fetch.dto.ts",
+  "348": "GenovaAuthCardElement",
+  "349": "BackchannelLogoutUseCase"
 }
