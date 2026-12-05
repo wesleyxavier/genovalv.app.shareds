@@ -1,0 +1,75 @@
+# Apps do E2E (spec 019): ERP API, Admin e ERP front. Incluido por docker-compose.e2e.yml.
+services:
+  erp-migrate:
+    build: { context: "${E2E_ERP_API_CONTEXT:-../../../Backend/genovalv.services.erp}" }
+    command: [migrate, up]
+    restart: on-failure:5
+    environment:
+      APP_ENV: development
+      MIGRATIONS_DATABASE_URL: postgres://genova:genova-e2e@postgres:5432/genova?sslmode=disable
+    depends_on: { postgres: { condition: service_healthy } }
+    networks: [e2e]
+
+  erp-api:
+    build: { context: "${E2E_ERP_API_CONTEXT:-../../../Backend/genovalv.services.erp}" }
+    command: [serve]
+    environment:
+      APP_ENV: development
+      HTTP_ADDR: ":8080"
+      DATABASE_URL: postgres://erp_app:erp-app-dev@postgres:5432/genova?sslmode=disable
+    ports: ["127.0.0.1:${E2E_API_PORT:-8081}:8080"]
+    depends_on: { erp-migrate: { condition: service_completed_successfully } }
+    networks: [e2e]
+
+  admin-migrate:
+    build: { context: "${E2E_ADMIN_CONTEXT:-../../../FrontEnd/genovalv.app.admin}", target: dev }
+    command: [npm, run, migrate]
+    env_file: ../../../FrontEnd/genovalv.app.admin/.env.test
+    environment: &admin-env
+      APP_BASE_URL: https://admin.genova.localhost:${EDGE_HTTPS_PORT:-3110}
+      AUTH0_MODE: simulator
+      AUTH0_DOMAIN: auth0-simulator:4400
+      AUTH0_CALLBACK_URL: https://admin.genova.localhost:${EDGE_HTTPS_PORT:-3110}/api/auth/callback
+      AUTH0_LOGOUT_RETURN_URL: https://admin.genova.localhost:${EDGE_HTTPS_PORT:-3110}/logout
+      NODE_TLS_REJECT_UNAUTHORIZED: "0"
+      SESSION_COOKIE_SECURE: "true"
+      DB_PROVIDER: postgres
+      DATABASE_URL: postgres://genova:genova-e2e@postgres:5432/genova
+      ERP_INTERNAL_URL: http://erp-api:8080
+      APP_SETUP_ID: ${E2E_SETUP_ID:-e2e-setup-id}
+      APP_SETUP_SECRET: ${E2E_SETUP_SECRET:-e2e-setup-secret}
+      ADMIN_INTERNAL_PRIVATE_KEY: ${E2E_ADMIN_PRIVATE_KEY:-}
+    depends_on: { postgres: { condition: service_healthy }, auth0-simulator: { condition: service_healthy } }
+    networks: [e2e]
+
+  admin:
+    build: { context: "${E2E_ADMIN_CONTEXT:-../../../FrontEnd/genovalv.app.admin}", target: dev }
+    env_file: ../../../FrontEnd/genovalv.app.admin/.env.test
+    environment: *admin-env
+    depends_on: { admin-migrate: { condition: service_completed_successfully } }
+    healthcheck: { test: [CMD-SHELL, "wget -qO- http://127.0.0.1:3103/ >/dev/null"], interval: 5s, timeout: 3s, retries: 40 }
+    networks: [e2e]
+
+  erp-front:
+    build: { context: "${E2E_ERP_FRONT_CONTEXT:-../../../FrontEnd/genovalv.app.erp}", target: dev }
+    environment:
+      APP_ENV: test
+      PORT: "3101"
+      AUTH0_MODE: simulator
+      AUTH0_DOMAIN: auth0-simulator:4400
+      AUTH0_CLIENT_ID: genova-erp-test-client
+      AUTH0_CLIENT_SECRET: genova-erp-test-secret
+      AUTH0_AUDIENCE: https://api.admin.genova.test
+      APP_BASE_URL: https://erp.genova.localhost:${EDGE_HTTPS_PORT:-3110}
+      ERP_BASE_URL: http://erp-api:8080
+      # DB legado do front (erp.users/companies/bindings); criado e populado pelo fixture e2e-flow/seed-master.ts
+      DATABASE_URL: postgres://genova:genova-e2e@postgres:5432/erp_front
+      AUTH0_CALLBACK_URL: https://erp.genova.localhost:${EDGE_HTTPS_PORT:-3110}/api/auth/callback
+      AUTH0_LOGOUT_RETURN_URL: https://erp.genova.localhost:${EDGE_HTTPS_PORT:-3110}/login
+      SESSION_COOKIE_SECURE: "true"
+      SESSION_SECRET: e2e-only-session-secret-32-chars-min
+      NODE_TLS_REJECT_UNAUTHORIZED: "0"
+    depends_on: { auth0-simulator: { condition: service_healthy } }
+    healthcheck: { test: [CMD-SHELL, "wget -qO- http://127.0.0.1:3101/ >/dev/null 2>&1 || wget -S -qO- http://127.0.0.1:3101/ 2>&1 | grep -q HTTP"], interval: 5s, timeout: 5s, retries: 60 }
+    networks: [e2e]
+
