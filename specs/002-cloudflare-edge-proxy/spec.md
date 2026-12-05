@@ -99,7 +99,7 @@ Como pessoa desenvolvedora, acesso o ERP e o FactoryFloor por hosts locais HTTPS
 - **FR-010**: O comportamento da borda DEVE ser coberto por testes automatizados escritos antes da configuração (redirecionamento, headers, cache hit/miss, 429 e bloqueio WAF).
 - **FR-011**: A documentação (README) DEVE declarar que é uma simulação de desenvolvimento, não equivalente funcional ao Cloudflare real.
 - **FR-012**: A borda DEVE rotear por host local distinto, no mínimo: ERP, FactoryFloor e playground, usando cada um como origem independente.
-- **FR-013**: O app FactoryFloor (`New/FactoryFloor/App/genovalv.app.factoryfloor`) DEVE ser executável em contêiner, seguindo o padrão já usado pelo ERP, com hot reload funcional através da borda.
+- **FR-013**: O app FactoryFloor (`New/FrontEnd/genovalv.app.factoryfloor`) DEVE ser executável em contêiner, seguindo o padrão já usado pelo ERP, com hot reload funcional através da borda.
 - **FR-014**: O Admin NÃO DEVE ser roteado pela borda; mantém URL própria.
 
 ### Key Entities
