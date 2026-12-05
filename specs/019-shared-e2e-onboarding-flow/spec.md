@@ -50,3 +50,11 @@
 - G3: o `@simulacrum/auth0-simulator` nao tem `/dbconnections/signup`, Management API nem grant password-realm, nem claims do Post-Login Action: `e2e-flow/simulator/server.mjs` e `rules/post-login.js` implementam o necessario.
 - Portas: edge do E2E em `3110` (3010 e do edge de dev em uso). `E2E_*_CONTEXT` permitem apontar builds para worktrees.
 - Gap G7 (fixture): master nao e criado no Auth0 pelo Admin, a ERP API nao provisiona e o front ERP le um DB legado `erp.*`; `e2e-flow/seed-master.ts` semeia isso (DB `erp_front`) para validar passos 7-9.
+
+## Decisoes da correcao (run 4)
+- Arquitetura do teste: hibrido da skill `playwright-best-practices` (POM + fixtures + helpers). `onboarding.spec.ts` so tem os 9 passos de negocio; sem seletores, `fetch` ou SQL inline. Web components `genova-*`: `#id input` e a excecao documentada a `getByRole`/`getByLabel`.
+- Sem `networkidle`: espera por sinal de hidratacao (Angular `ng.getComponent(app-root)` no build `dev`; React `__reactProps$*`) e `toBeEditable`.
+- Passo 1/2 real: o simulator gera o link de verificacao como o template do Auth0 (`{user_metadata.app_url_callback}?h={email_verify_hash}&u={ticket}`), formato lido do Admin (`/auth/verify-email`, `POST /api/auth/verify-email`, `admin.users.email_verify_hash`) e de `@genovalv/server` 0.9.0 (`VerifyEmailUseCase`, hash GUID + ticket em `/u/email-verification`). O teste le o link em `GET /__test/verification-link`, abre no browser e asserta 200 do BFF + redirect `/login` + `admin.users.email_verified`; abre o ticket (A1) e asserta `email_verified=true` no simulator.
+- G8 (contorno): o Admin develop nao dispara o e-mail de verificacao do admin criado no `/setup` (`management-api` ja cria `email_verified=true`); so o master (send-company-to-erp, depende da ERP API). O fixture `emailVerification` faz o que a spec 022 descreve (hash+expiracao no DB, metadados no Auth0, job `verification-email`).
+- Bug real achado e corrigido no Admin (spec 028): `ServerContainer` nao expunha `db`; `POST /api/auth/verify-email` dava 500 com link valido.
+- `masterSeed` (G7) virou fixture com teardown (`DROP DATABASE erp_front`). Simulator publicado so em `127.0.0.1:4400` (Management API para o teste).

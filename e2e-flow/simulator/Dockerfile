@@ -10,6 +10,6 @@ RUN mkdir -p /root/.simulacrum/certs \
       -out /root/.simulacrum/certs/localhost.pem \
       -subj "/CN=localhost" \
       -addext "subjectAltName=DNS:localhost,DNS:auth0-simulator,IP:127.0.0.1"
-COPY server.mjs ./
+COPY server.mjs verification.mjs ./
 COPY rules ./rules
 CMD ["node", "server.mjs"]

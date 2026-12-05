@@ -283,3 +283,11 @@ O certificado é **autoassinado** (gerado em `C:\Docker-Volumes\genova\new-edge\
 
 ## E2E do fluxo de onboarding (spec 019)
 `npm run test:flow`: gera chave ES256 de teste, sobe a stack Docker (`docker-compose.e2e.yml`, edge em `https://*.genova.localhost:3110`), roda Playwright (`playwright.flow.config.ts`), salva `playwright-report/flow-stack.log` e derruba a stack. `E2E_KEEP=1` mantem a stack. Detalhes: `specs/019-shared-e2e-onboarding-flow/`.
+
+Estrutura (Page Object Model + fixtures + helpers, skill `playwright-best-practices`):
+- `e2e-flow/onboarding.spec.ts`: so os 9 passos de negocio, sem seletores/fetch/SQL.
+- `e2e-flow/pages/{admin,erp}/*.page.ts`: Page Objects. Web components `genova-*` usam `#id input` (excecao a `getByRole`/`getByLabel`).
+- `e2e-flow/fixtures.ts`: `test.extend` (pages, `db`, `apiClient`, `auth0`, `emailVerification`, `masterSeed` com teardown).
+- `e2e-flow/support/`: helpers sem estado e clientes (Postgres, Management API do simulator).
+- `e2e-flow/simulator/`: Auth0 simulator; `POST /api/v2/jobs/verification-email` gera o link `{app_url_callback}?h=<hash>&u=<ticket>` lido em `GET /__test/verification-link` (porta 4400 so em loopback).
+- Contornos ainda existentes: G7 (`masterSeed`: master no simulator + DB `erp_front`) e G8 (`emailVerification`: o Admin nao pede o e-mail do admin do `/setup`).

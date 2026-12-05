@@ -8,9 +8,16 @@
 ## 2.1 Commit + push
 - [x] feito (run 2)
 ## 3. Rodar e reportar
-- [x] report-run-1.md, report-run-2.md
+- [x] report-run-1.md, report-run-2.md, report-run-3.md, report-run-4.md
 ## 4. Corrigir (por repo afetado: branch bug/* + spec) e retestar ate verde
-- [x] Admin (spec 025, 026), ERP front (spec 006); suite verde
+- [x] Admin (spec 025, 026, 027, 028), ERP front (spec 006); suite verde
+## 4.1 Refatoracao POM + fixtures + helpers (run 4)
+- [x] Page Objects `e2e-flow/pages/{admin,erp}`; fixtures `e2e-flow/fixtures.ts`; `support/`
+- [x] Remover `networkidle` (hidratacao por elemento/estado)
+- [x] Passo 1/2 real: simulator gera link de verificacao; teste abre e asserta sucesso
+- [x] AGENTS.md (secao E2E/Playwright) e README
+## 4.2 Commit + push (autorizado)
 ## 5. Pre-PR
-- [ ] README.md, versao semantica
+- [x] README.md
+- [ ] versao semantica
 ## 6. PR final (autorizacao explicita)

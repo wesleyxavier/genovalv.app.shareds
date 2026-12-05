@@ -300,13 +300,13 @@
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1796420384.0202813,
-    "ast_hash": "3753ac5f54b0b2edeac23418fe8ab695",
+    "mtime": 1796468620.5364292,
+    "ast_hash": "1497e4e0c98a35e40e26f2b923bef162",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1796423291.0657146,
-    "ast_hash": "a6fde2ce6c89742942efad0266883493",
+    "mtime": 1796468620.536949,
+    "ast_hash": "115d4604591ea2bf62afd7365b2b0a78",
     "semantic_hash": ""
   },
   "docker-compose.yml": {
@@ -3029,24 +3029,9 @@
     "ast_hash": "37d9a4949e94e096eb154b9d633866c4",
     "semantic_hash": ""
   },
-  "e2e-flow/db.ts": {
-    "mtime": 1796422927.3403928,
-    "ast_hash": "11cae39da62d098ce78b35b4b12c99a7",
-    "semantic_hash": ""
-  },
-  "e2e-flow/helpers.ts": {
-    "mtime": 1796422741.3086197,
-    "ast_hash": "361fb89ccd19b08a253675cc56e4a0c4",
-    "semantic_hash": ""
-  },
-  "e2e-flow/i18n.ts": {
-    "mtime": 1796421427.9756248,
-    "ast_hash": "035de9e2ec8197f03b9b12e5c7601e5e",
-    "semantic_hash": ""
-  },
   "e2e-flow/onboarding.spec.ts": {
-    "mtime": 1796423080.56544,
-    "ast_hash": "b48fb8d03daeee74261318f78f089541",
+    "mtime": 1796468466.185193,
+    "ast_hash": "373767791c9f32814ccd497751d6e35e",
     "semantic_hash": ""
   },
   "e2e-flow/scripts/prepare-env.mjs": {
@@ -3057,16 +3042,6 @@
   "e2e-flow/scripts/run-flow.mjs": {
     "mtime": 1796422355.5864422,
     "ast_hash": "7908e13d27ec9d5f87a4e358fef38502",
-    "semantic_hash": ""
-  },
-  "e2e-flow/seed-master.ts": {
-    "mtime": 1796422927.4130392,
-    "ast_hash": "3c04f1833d27465b77a5bf7ab9331462",
-    "semantic_hash": ""
-  },
-  "e2e-flow/setup-admin.ts": {
-    "mtime": 1796421664.4215157,
-    "ast_hash": "cb733fdb6606c12a7a949b0f34e25210",
     "semantic_hash": ""
   },
   "e2e-flow/simulator/rules/post-login.js": {
@@ -3080,8 +3055,8 @@
     "semantic_hash": ""
   },
   "e2e-flow/simulator/server.mjs": {
-    "mtime": 1796422457.1894011,
-    "ast_hash": "6ed1186ea4579e5be706076e2d28599e",
+    "mtime": 1796468301.4319556,
+    "ast_hash": "b67c16932a35bd2807caa44001235516",
     "semantic_hash": ""
   },
   "playwright.flow.config.ts": {
@@ -3095,13 +3070,13 @@
     "semantic_hash": ""
   },
   "docker-compose.e2e.yml": {
-    "mtime": 1796421244.9845679,
-    "ast_hash": "dd62c396261efdbce385560087cadb51",
+    "mtime": 1796468283.4085722,
+    "ast_hash": "e1a00bfccae1347ac6cdce46c0d9b333",
     "semantic_hash": ""
   },
   "specs/019-shared-e2e-onboarding-flow/plan.md": {
-    "mtime": 1796420428.0798223,
-    "ast_hash": "38af90c977a3905ffc4a939f7ac00110",
+    "mtime": 1796468633.7958877,
+    "ast_hash": "3519ebc86bd6100c315a60042a94bd8f",
     "semantic_hash": ""
   },
   "specs/019-shared-e2e-onboarding-flow/report-run-1.md": {
@@ -3115,18 +3090,113 @@
     "semantic_hash": ""
   },
   "specs/019-shared-e2e-onboarding-flow/spec.md": {
-    "mtime": 1796423290.9667118,
-    "ast_hash": "6c161699608de9ac907eeabc6cea4f13",
+    "mtime": 1796468633.7723093,
+    "ast_hash": "db9203223b1cf14185f8d3a75fe32550",
     "semantic_hash": ""
   },
   "specs/019-shared-e2e-onboarding-flow/tasks.md": {
-    "mtime": 1796423291.0053954,
-    "ast_hash": "f7e2ddaabbdcb3b9b3f3d7df03016d7d",
+    "mtime": 1796468633.8198495,
+    "ast_hash": "7de54e1dec83bc26ecf9632b8852d547",
     "semantic_hash": ""
   },
   "specs/019-shared-e2e-onboarding-flow/report-run-3.md": {
     "mtime": 1796425073.4489362,
     "ast_hash": "b9ad3049631f1bc2761ac128c82fb0cc",
+    "semantic_hash": ""
+  },
+  "e2e-flow/fixtures.ts": {
+    "mtime": 1796468474.1445553,
+    "ast_hash": "254f5d178a1855ee464c32b7a0861df2",
+    "semantic_hash": ""
+  },
+  "e2e-flow/pages/admin/companies.page.ts": {
+    "mtime": 1796468446.9516058,
+    "ast_hash": "27289e87d09b75ad4f077ac54d6f54d3",
+    "semantic_hash": ""
+  },
+  "e2e-flow/pages/admin/company-form.page.ts": {
+    "mtime": 1796468446.9994895,
+    "ast_hash": "c3fb68d22cc4d302b53256d4392480dc",
+    "semantic_hash": ""
+  },
+  "e2e-flow/pages/admin/login.page.ts": {
+    "mtime": 1796468446.857206,
+    "ast_hash": "b41f4abe7b182f6af52dfb470a2cda88",
+    "semantic_hash": ""
+  },
+  "e2e-flow/pages/admin/setup.page.ts": {
+    "mtime": 1796468446.8132813,
+    "ast_hash": "571e26d96f3b84bbe5b9bc3f31c72124",
+    "semantic_hash": ""
+  },
+  "e2e-flow/pages/admin/shell.page.ts": {
+    "mtime": 1796468446.9004593,
+    "ast_hash": "cc53becdac757e1f5ed69e3126f6e49c",
+    "semantic_hash": ""
+  },
+  "e2e-flow/pages/admin/verify-email.page.ts": {
+    "mtime": 1796468466.1161199,
+    "ast_hash": "b37ae6c5daf335ab20661e157c7eb101",
+    "semantic_hash": ""
+  },
+  "e2e-flow/pages/erp/home.page.ts": {
+    "mtime": 1796468447.086246,
+    "ast_hash": "cd247b180889b434c582008e931e0c01",
+    "semantic_hash": ""
+  },
+  "e2e-flow/pages/erp/login.page.ts": {
+    "mtime": 1796468447.040406,
+    "ast_hash": "6792026b8107b0641bc2ac15aed19243",
+    "semantic_hash": ""
+  },
+  "e2e-flow/simulator/verification.mjs": {
+    "mtime": 1796468296.2568693,
+    "ast_hash": "f2798d85917200129a591d98550fb4de",
+    "semantic_hash": ""
+  },
+  "e2e-flow/support/api-client.ts": {
+    "mtime": 1796468316.428267,
+    "ast_hash": "2877880ef36782d603222b69b94aa343",
+    "semantic_hash": ""
+  },
+  "e2e-flow/support/auth0-simulator.ts": {
+    "mtime": 1796468316.4520576,
+    "ast_hash": "6eb8f59175d94bb46ee17df5c00a3aba",
+    "semantic_hash": ""
+  },
+  "e2e-flow/support/db.ts": {
+    "mtime": 1796468316.3764894,
+    "ast_hash": "7723db7d8ed2d38e3b6ef671ee1864a0",
+    "semantic_hash": ""
+  },
+  "e2e-flow/support/email-verification.ts": {
+    "mtime": 1796468335.1108446,
+    "ast_hash": "26246053922e703f097abc1a8c7f9253",
+    "semantic_hash": ""
+  },
+  "e2e-flow/support/erp-front-schema.ts": {
+    "mtime": 1796468335.0472858,
+    "ast_hash": "86c8ec64b8dbcab12b005b67f0363520",
+    "semantic_hash": ""
+  },
+  "e2e-flow/support/helpers.ts": {
+    "mtime": 1796468316.40424,
+    "ast_hash": "d58defbf13c5daf539977367ce0d234a",
+    "semantic_hash": ""
+  },
+  "e2e-flow/support/hydration.ts": {
+    "mtime": 1796468446.7766573,
+    "ast_hash": "d910be00e453d73c874d7cb02c380884",
+    "semantic_hash": ""
+  },
+  "e2e-flow/support/master-seed.ts": {
+    "mtime": 1796468335.0788434,
+    "ast_hash": "e6319f236b6ca7f02db2810b09fa1877",
+    "semantic_hash": ""
+  },
+  "specs/019-shared-e2e-onboarding-flow/report-run-4.md": {
+    "mtime": 1796468762.0403063,
+    "ast_hash": "72beebce903441d6a583c75c983d5a1a",
     "semantic_hash": ""
   }
 }

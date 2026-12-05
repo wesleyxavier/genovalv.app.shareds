@@ -3,6 +3,7 @@
 // /dbconnections/signup, Management API (/api/v2/users, jobs, tickets) e grant password-realm.
 import { simulation } from '@simulacrum/auth0-simulator';
 import { randomBytes } from 'node:crypto';
+import { mountVerification } from './verification.mjs';
 
 const port = Number(process.env.SIM_PORT ?? 4400);
 const meta = new Map(); // userId -> { email_verified, app_metadata, user_metadata }
@@ -50,7 +51,7 @@ function extendRouter(router, sim) {
     meta.set(u.id, { ...m, ...b, app_metadata: { ...m.app_metadata, ...b.app_metadata }, user_metadata: { ...m.user_metadata, ...b.user_metadata } });
     res.json({ user_id: `auth0|${u.id}` });
   });
-  router.post('/api/v2/jobs/verification-email', (_req, res) => res.status(201).json({ status: 'pending' }));
+  mountVerification(router, { meta, byId, byEmail });
   router.post('/api/v2/tickets/password-change', (_req, res) => res.json({ ticket: `https://localhost/ticket/${randomBytes(6).toString('hex')}` }));
 }
 

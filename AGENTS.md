@@ -62,6 +62,17 @@ Monorepo `npm workspaces` (`packages/*` e `playground`):
 - **`@genovalv/server`:** `Vitest` em ambiente `node` cobrindo gateways Auth0/Jose/NodeHash, cookies, guards H3, casos de uso e controllers H3.
 - **`playground/`:** testes E2E Playwright cobrindo `chromium-desktop` e `chromium-mobile` (incluindo overflow horizontal, navegação por teclado, i18n ao vivo e estados de erro/sucesso).
 
+## E2E / Playwright
+
+- Ao escrever ou alterar testes Playwright (`playground/`, `e2e-flow/`), carregue e siga a skill `playwright-best-practices` (`.agents/skills/playwright-best-practices`).
+- Padrão híbrido (Page Object Model + fixtures + helpers) em `e2e-flow/`:
+  - `pages/<app>/*.page.ts`: Page Objects (ações de negócio; locators como propriedades `readonly`).
+  - `fixtures.ts`: `test.extend` injeta pages e recursos com ciclo de vida (`db`, `apiClient`, simulator Auth0, `masterSeed` com teardown).
+  - `support/`: utilitários sem estado e clientes (`helpers.ts`, `db.ts`, `auth0-simulator.ts`).
+- Regra: o `*.spec.ts` não contém seletores, `fetch` nem SQL; só passos de negócio via pages/fixtures.
+- Web components `genova-*`: o `<input>` real fica no host; `#id input` é a exceção documentada a `getByRole`/`getByLabel`. Fora disso, siga a prioridade de `core/locators.md`.
+- Sem `waitForLoadState('networkidle')`: espere elemento/estado (hidratação, `expect(...)` web-first).
+
 ## Do NOT
 
 - Não adicione dependências de React, Vue, Angular, Next.js, Nuxt ou AnalogJS dentro de `New/Shareds/`.
