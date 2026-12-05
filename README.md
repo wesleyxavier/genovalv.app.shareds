@@ -2,7 +2,7 @@
 
 Camada compartilhada multi-framework para os frontends **Admin** (`AnalogJS`), **ERP** (`Next.js`) e **FactoryFloor** (`Nuxt.js`), além do proxy de borda local (simulação Cloudflare).
 
-## Pacotes (`v0.9.0`)
+## Pacotes (`v0.10.0`)
 
 - **`@genovalv/core`** (`packages/core/`): TypeScript puro (SSR-safe, zero dependências de DOM/Node/framework) com `GENOVA_BRAND_NAME` (`'Genova Cloud'`), contratos puros de sessão/auth/repositórios base (`AppSetupContext`, `CreateManagementUserPayload`, `validateAppSetupMetadata`), normalização/validação (`email`, `password`, `mfaCode`, CPF/CNPJ/CEP e máscaras `formatCpf`, `formatCnpj`, `formatCep`, `isValidCep`), catálogo/resolução de módulos, `Money`, idempotência, `onExecutePostLogin`, `isTrustedVerifyUrl`, `IEmailVerificationRepository`, `IResendCounter`, `ClockPort`/`systemClock` e i18n padrão (`pt-BR`, `en-US`, `es-ES`).
 - **`@genovalv/server`** (`packages/server/`): Pacote BFF/Node compartilhado **agnóstico de framework** (zero dependência de `h3`, Next ou Nuxt) com `Auth0Gateway` (suporte a `app_setup_id`, `app_setup_secret`, `environment` em `app_metadata` e `genova_admin` em `user_metadata`, além de `getUserMetadata`), `JoseSessionTokenGateway`, `NodeHashService`, cookies `HttpOnly`, `loadEnvFile`, casos de uso de autenticação (`ResolvePostLoginUseCase`, `PasswordLoginUseCase`, `OAuthCallbackUseCase`, `BackchannelLogoutUseCase`, com validação opcional `expectedAppSetup`) e novos casos de uso de verificação de email e sessão (`VerifyEmailUseCase`, `ResendVerificationEmailUseCase`, `RefreshSessionUseCase`, `evaluateEmailVerified`, `buildVerifyResponse`, `JweTokenCookieGateway`, `buildTokenCookieHeaders`, `TokenSet`).
@@ -18,6 +18,14 @@ Camada compartilhada multi-framework para os frontends **Admin** (`AnalogJS`), *
 - Recusas, falhas de rede e respostas sem `expires_in` válido não são guardadas.
 - Em serverless (ex.: Vercel), cada instância ativa emite o próprio token. Crie o gateway uma vez por processo para aproveitar o cache.
 - Mudança de scopes ou revogação no Auth0 só vale após a renovação do token ou o reinício/redeploy do app. Não há invalidação em `401`/`403`.
+
+## Menus, treegrid e E2E de onboarding (v0.10.0)
+
+- **Menu do ERP** (`@genovalv/core`, spec 018): `ERP_MODULE_ROUTES` (`ErpModuleCode`, `ErpModuleRouteDefinition`) e `buildErpMenuItems(effectiveModuleCodes, { basePath, activePath })` montam o menu a partir dos módulos efetivos (fail-closed: lista vazia retorna `[]`).
+- **Menu do Admin** (`@genovalv/core`): `ADMIN_MENU_ROUTES` (`AdminMenuRouteDef`) e `buildAdminMenuItems()` retornam `AppHeaderNavItem[]`.
+- **`<genova-table>` treegrid**: modo árvore via `TableRow.parentId`; `TableRowAction` ganha `title` e `hidden`; novo ícone `building-plus`.
+- **E2E do onboarding** (spec 019): ver [seção abaixo](#e2e-do-fluxo-de-onboarding-spec-019).
+- Dependências internas `@genovalv/*` fixadas em `0.10.0` (peer de `@genovalv/server`: `^0.10.0`).
 
 ## Sessão, verificação de e-mail e avatar (v0.9.0)
 

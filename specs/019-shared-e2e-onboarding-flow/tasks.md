@@ -19,5 +19,5 @@
 ## 4.2 Commit + push (autorizado)
 ## 5. Pre-PR
 - [x] README.md
-- [ ] versao semantica
+- [x] versao semantica: 0.9.0 -> 0.10.0 (feat desde v0.9.0: treegrid, menus ERP/Admin; sem breaking)
 ## 6. PR final (autorizacao explicita)
