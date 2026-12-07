@@ -1,16 +1,16 @@
-# Graph Report - feature-docs-mandatory-update  (2026-12-06)
+# Graph Report - feature-remove-menu-data  (2026-12-07)
 
 ## Corpus Check
-- 664 files · ~280,667 words
+- 661 files · ~279,846 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 3450 nodes · 4616 edges · 340 communities (300 shown, 40 thin omitted)
+- 3435 nodes · 4584 edges · 343 communities (302 shown, 41 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 18 edges (avg confidence: 0.62)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f5615a25`
+- Built from commit: `6e0f1662`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -103,7 +103,6 @@
 - genova-stats.ts
 - genova-tag.ts
 - genova-circular-progress.ts
-- genova-progress.ts
 - SKILL.md
 - genova-spinner.ts
 - genova-textarea.ts
@@ -258,6 +257,7 @@
 - GenovaNumberInputElement
 - IdempotencyRecord
 - GenovaTooltipElement
+- GenovaCheckboxGroupElement
 - list-ui.helpers.ts
 - GenovaListToolbarElement
 - genova-accordion.ts
@@ -265,10 +265,10 @@
 - .execute
 - is-trusted-verify-url.ts
 - build-verify-response.ts
-- app-header.dto.ts
+- User Scenarios & Testing *(mandatory)*
 - AdminShell
 - agent-revisor-lit.md
-- Phase 4: User Story 2 - Cache de borda para ativos estáticos (Priority: P2)
+- catalog-validators.ts
 - BaseRefreshSessionUseCase
 - Implementation Strategy
 - GenovaAuthCardElement
@@ -280,6 +280,8 @@
 - app-header.helpers.ts
 - genova-loading-state.ts
 - GenovaCheckboxElement
+- GenovaFooterElement
+- User Scenarios & Testing *(mandatory)*
 - GenovaMfaSelectorElement
 - GenovaHeadingElement
 - GenovaPseudoBoxElement
@@ -288,6 +290,7 @@
 - tasks.md
 - i18n.ts
 - plan.md
+- build-verify-response.ts
 - Tasks
 - UC-01: Tipar dados de menu do app com MenuItem
 - MfaMethod
@@ -322,7 +325,6 @@
 - proposal.md
 - Tabela de URLs servidas (host `erp`)
 - GenovaAuthCardElement
-- BackchannelLogoutUseCase
 
 ## God Nodes (most connected - your core abstractions)
 1. `etapa1BaseStyles` - 52 edges
@@ -351,7 +353,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (340 total, 40 thin omitted)
+## Communities (343 total, 41 thin omitted)
 
 ### Community 0 - "types.ts"
 Cohesion: 0.06
@@ -469,6 +471,10 @@ Nodes (14): Achados da implementação (2026-11-23), D10 — Estratégia de test
 Cohesion: 0.07
 Nodes (28): Constitution Check, Documentation (this feature), Implementation Plan: Shared Auth0 App Setup Metadata & Login Guard (v0.5.0), Project Structure, Source Code (`New/Shareds/`), Summary, Technical Context, Edge Cases (+20 more)
 
+### Community 29 - "compilerOptions"
+Cohesion: 0.25
+Nodes (8): FileUploadRejectionReason, FileUploadValidationConfig, FileUploadValidationInput, FileUploadValidationResult, UploadedFileItem, DEFAULT_DOCUMENT_UPLOAD_CONFIG, formatFileSize(), validateUploadFile()
+
 ### Community 30 - "compilerOptions"
 Cohesion: 0.07
 Nodes (26): ADDED Requirements, Requirement: Atributos de entrada do remote, Requirement: Documentação normativa do contrato, Requirement: Eventos de saída do web component, Requirement: iframe same-origin com cookie HttpOnly, Requirement: Isolamento de falha do remote, Requirement: Lazy load por rota, Requirement: Passo E2E admin no ERP com tenant da matriz (+18 more)
@@ -491,7 +497,7 @@ Nodes (36): renderRowActions(), tableActionStyles, renderBody(), TableBody, Tran
 
 ### Community 35 - "[CHECKLIST TYPE] Checklist: [FEATURE NAME]"
 Cohesion: 0.21
-Nodes (14): LoginFieldName, LoginTranslationKey, LoginValidationResult, SupportedLocale, createTranslator(), resolveSupportedLocale(), formatMfaCodeDisplay(), getMfaGuidance() (+6 more)
+Nodes (14): LoginFieldName, LoginSubmissionInput, LoginTranslationKey, LoginValidationResult, createTranslator(), resolveSupportedLocale(), formatMfaCodeDisplay(), getMfaGuidance() (+6 more)
 
 ### Community 41 - "check-prerequisites.ps1"
 Cohesion: 0.33
@@ -526,8 +532,8 @@ Cohesion: 0.25
 Nodes (7): Edge Cases, Feature Specification: 008-shared-catalog-and-data-ui, Requirements *(mandatory)*, User Scenarios & Testing *(mandatory)*, User Story 1 - Catalog Modules, Effective Resolution & Money Contracts (`@genovalv/core`) (Priority: P1), User Story 2 - Generic List Toolbar & Pagination (`@genovalv/elements` + `@genovalv/core`) (Priority: P1), User Story 3 - Generic Drag-and-Drop File Dropzone & Enhanced Modal (`@genovalv/elements` + `@genovalv/core`) (Priority: P1)
 
 ### Community 51 - "auth-contracts.ts"
-Cohesion: 0.13
-Nodes (18): EmailCpfCompanyEntry, ListFilterConfig, ListFilterOption, PaginationSummary, computePaginationRange(), formatMaskedCpf(), extractCnpjRoot(), applyNumericMask() (+10 more)
+Cohesion: 0.14
+Nodes (17): EmailCpfCompanyEntry, ListFilterConfig, ListFilterOption, PaginationSummary, computePaginationRange(), formatMaskedCpf(), applyNumericMask(), formatCep() (+9 more)
 
 ### Community 52 - "identity.ts"
 Cohesion: 0.13
@@ -662,8 +668,8 @@ Cohesion: 0.50
 Nodes (3): Feature Specification: 004-shared-remove-h3, Overview, Requirements
 
 ### Community 89 - "genova-icon-button.ts"
-Cohesion: 0.19
-Nodes (11): ADMIN_MENU_ROUTES, AdminMenuRouteDef, AdminMenuSubRoute, AppHeaderNavItem, AppHeaderNavSubItem, AppHeaderSearchConfig, AppHeaderUserMenuIcon, AppHeaderUserMenuItem (+3 more)
+Cohesion: 0.33
+Nodes (5): AppHeaderNavItem, AppHeaderNavSubItem, AppHeaderSearchConfig, AppHeaderUserMenuIcon, AppHeaderUserMenuItem
 
 ### Community 90 - "genova-link.ts"
 Cohesion: 0.13
@@ -674,8 +680,8 @@ Cohesion: 0.15
 Nodes (13): R0. Correção do pedido da feature 019 (Admin), R10. Testes e playground, R11. Dívidas conhecidas (fora desta feature), R1. Mapa de cobertura (spec × código atual), R2. Grade: reaproveitar `genova-table`, R3. Ação bloqueada precisa continuar focável, R4. Variante de perigo, R5. Ícones: um catálogo só (+5 more)
 
 ### Community 92 - "genova-list.ts"
-Cohesion: 0.33
-Nodes (6): Cache de borda, Certificado local (LocalCertificate), Data Model: Proxy de Borda Local, Origem (Origin), Regra de borda (EdgeRule), Variáveis de configuração
+Cohesion: 0.27
+Nodes (3): BaseLogoutAuthUseCase, IAuthSessionWriter, ILogoutAuthUseCase
 
 ### Community 93 - "genova-stats.ts"
 Cohesion: 0.20
@@ -689,13 +695,9 @@ Nodes (6): columns, Default, meta, RowActions, rows, Story
 Cohesion: 0.29
 Nodes (7): Assumptions, Feature Specification: Proxy de Borda Local (Simulação Cloudflare), Functional Requirements, Key Entities, Measurable Outcomes, Requirements *(mandatory)*, Success Criteria *(mandatory)*
 
-### Community 96 - "genova-progress.ts"
-Cohesion: 0.18
-Nodes (5): Content Quality, Feature Readiness, Notes, Requirement Completeness, Specification Quality Checklist: Grade com ações, ícones, recorte de imagem e aviso com título
-
 ### Community 97 - "SKILL.md"
-Cohesion: 0.27
-Nodes (6): AuthSession, RememberedAuthSession, SessionUser, AuthCookieConfig, OAuthCallbackOutcome, PasswordLoginInput
+Cohesion: 0.22
+Nodes (8): AuthSession, RememberedAuthSession, SessionUser, AuthCookieConfig, OAuthCallbackOutcome, PasswordLoginInput, createUnauthenticatedSession(), UNAUTHENTICATED_SESSION
 
 ### Community 98 - "genova-spinner.ts"
 Cohesion: 0.29
@@ -922,8 +924,8 @@ Cohesion: 0.22
 Nodes (9): 1. Preparar o worktree, 2. Baseline antes das mudanças, 3. Ciclo TDD por área, 4. Build e tipos, 5. Playground: verificação visual e de teclado, 6. E2E, 7. Empacotamento para consumo pelos apps, 8. Checagens da constituição (+1 more)
 
 ### Community 157 - "Genova Shareds (`New/Shareds`)"
-Cohesion: 0.08
-Nodes (25): Avatar padrão e recorte WebP, Ações de linha do `<genova-table>`, Ações de linha, ícones, recorte e aviso (v0.8.0), Comandos, Cookies criptografados, E2E do fluxo de onboarding (spec 019), `<genova-app-header>`, `<genova-avatar>` (+17 more)
+Cohesion: 0.07
+Nodes (26): Avatar padrão e recorte WebP, Ações de linha do `<genova-table>`, Ações de linha, ícones, recorte e aviso (v0.8.0), Comandos, Cookies criptografados, E2E do fluxo de onboarding (spec 019), `<genova-app-header>`, `<genova-avatar>` (+18 more)
 
 ### Community 159 - "genova-radio.ts"
 Cohesion: 0.18
@@ -990,7 +992,7 @@ Cohesion: 0.22
 Nodes (8): Complexity Tracking, Constitution Check, Documentation (this feature), Implementation Plan: [FEATURE], Project Structure, Source Code (repository root), Summary, Technical Context
 
 ### Community 179 - "genova-spinner.ts"
-Cohesion: 0.25
+Cohesion: 0.29
 Nodes (7): 1. `genova-table`: ações de linha, 2. `genova-icon`, 3. `genova-image-cropper` (novo), 4. `genova-toast`, 5. `@genovalv/core`, 6. Versão e pacotes, Contrato: pacotes `@genovalv/*` 0.8.0
 
 ### Community 180 - "base-refresh-session.usecase.ts"
@@ -1023,7 +1025,7 @@ Nodes (7): Anti-Examples: What NOT To Do, Checklist Purpose: "Unit Tests for Eng
 
 ### Community 189 - "catalog-validators.ts"
 Cohesion: 0.16
-Nodes (5): AUTH0_PASSWORD_REALM_GRANT, buildSessionCookieHeader(), clearSessionCookieHeader(), JoseSessionTokenGateway, NodeHashService
+Nodes (4): buildSessionCookieHeader(), clearSessionCookieHeader(), JoseSessionTokenGateway, NodeHashService
 
 ### Community 190 - "GenovaAvatarElement"
 Cohesion: 0.11
@@ -1039,7 +1041,7 @@ Nodes (3): GenovaEditableElement, property, state
 
 ### Community 193 - "GenovaPaginationElement"
 Cohesion: 0.05
-Nodes (26): Auth0Gateway, buildManagementUserBody(), exchangeAuth0Token(), fetchManagementUser(), fetchUserEmailVerified(), ManagementTokenCache, ManagementTokenResult, postAuth0Json() (+18 more)
+Nodes (27): AUTH0_PASSWORD_REALM_GRANT, Auth0Gateway, buildManagementUserBody(), exchangeAuth0Token(), fetchManagementUser(), fetchUserEmailVerified(), ManagementTokenCache, ManagementTokenResult (+19 more)
 
 ### Community 194 - "genova-table.ts"
 Cohesion: 0.25
@@ -1078,8 +1080,8 @@ Cohesion: 0.33
 Nodes (5): Deprecation Notice, Outline, Post-Execution Checks, Pre-Execution Checks, User Input
 
 ### Community 206 - "foundation.ts"
-Cohesion: 0.16
-Nodes (11): MFA_GUIDANCE_MAP, HttpRequestInit, HttpResponseLike, LoginContextConfiguration, LoginLink, LoginRawInput, LoginSubmissionInput, MfaGuidance (+3 more)
+Cohesion: 0.22
+Nodes (8): MFA_GUIDANCE_MAP, LoginContextConfiguration, LoginLink, LoginRawInput, MfaGuidance, MfaMethod, MfaMode, SubmissionState
 
 ### Community 210 - "check-prerequisites.ps1"
 Cohesion: 0.29
@@ -1102,8 +1104,8 @@ Cohesion: 0.33
 Nodes (5): Outline, Post-Execution Checks, Pre-Execution Checks, Scope Guard, User Input
 
 ### Community 216 - "verify-email.usecase.ts"
-Cohesion: 0.19
-Nodes (9): onExecutePostLogin(), Auth0TokenClaims, BindingValidationResult, BranchType, CompanyBinding, PostLoginApi, PostLoginEvent, PostLoginUserMetadata (+1 more)
+Cohesion: 0.18
+Nodes (8): onExecutePostLogin(), Auth0TokenClaims, BindingValidationResult, BranchType, CompanyBinding, PostLoginApi, PostLoginEvent, PostLoginUserMetadata
 
 ### Community 217 - "GenovaControlBoxElement"
 Cohesion: 0.14
@@ -1114,16 +1116,12 @@ Cohesion: 0.33
 Nodes (4): Cropper, Default, meta, Story
 
 ### Community 220 - "application-and-ui.ts"
-Cohesion: 0.16
+Cohesion: 0.19
 Nodes (7): evaluateEmailVerified(), OAuthCallbackUseCase, PasswordLoginUseCase, ResolvePostLoginUseCase, verifyAppSetupLogin(), SHARED_AUTH_AUDIT_ACTIONS, expected
 
 ### Community 221 - "file-upload.dto.ts"
 Cohesion: 0.33
 Nodes (5): Content Quality, Feature Readiness, Notes, Requirement Completeness, Specification Quality Checklist: Sessão renovável, verificação de e-mail e avatar padrão no Shared
-
-### Community 222 - "IAuthSessionWriter"
-Cohesion: 0.14
-Nodes (7): BaseLogoutAuthUseCase, BaseRefreshSessionUseCase, IAuthSessionWriter, ILogoutAuthUseCase, IRefreshFromCookieAuthUseCase, createUnauthenticatedSession(), UNAUTHENTICATED_SESSION
 
 ### Community 223 - "index.ts"
 Cohesion: 0.33
@@ -1170,8 +1168,8 @@ Cohesion: 0.50
 Nodes (4): Commit do grupo US1, Implementação, Phase 3: US1 - Conteúdo rico, ações e paginação compacta (P1) 🎯 MVP, Testes primeiro
 
 ### Community 235 - "photo-crop.helpers.ts"
-Cohesion: 0.12
-Nodes (22): FileUploadRejectionReason, FileUploadValidationConfig, FileUploadValidationInput, FileUploadValidationResult, UploadedFileItem, CropInput, CropRect, PhotoBlob (+14 more)
+Cohesion: 0.20
+Nodes (14): CropInput, CropRect, PhotoBlob, PhotoCropResult, PhotoOutputMimeType, PhotoRejectReason, PhotoUploadState, AVATAR_UPLOAD_CONFIG (+6 more)
 
 ### Community 236 - "User Scenarios & Testing *(mandatory)*"
 Cohesion: 0.33
@@ -1234,16 +1232,20 @@ Cohesion: 0.50
 Nodes (3): dir, pem, { privateKey }
 
 ### Community 256 - "GenovaNumberInputElement"
-Cohesion: 0.50
-Nodes (4): LOGIN_TRANSLATIONS_EN, LOGIN_TRANSLATIONS_ES, LOGIN_TRANSLATIONS_PT, LoginDictionary
+Cohesion: 0.32
+Nodes (6): LOGIN_TRANSLATIONS_EN, LOGIN_TRANSLATIONS_ES, LOGIN_TRANSLATIONS, LOGIN_TRANSLATIONS_PT, LoginDictionary, SupportedLocale
 
 ### Community 257 - "IdempotencyRecord"
-Cohesion: 0.42
-Nodes (3): executeIdempotent(), IdempotencyRecord, IdempotencyStore
+Cohesion: 0.28
+Nodes (5): executeIdempotent(), IdempotencyRecord, IdempotencyStore, extractCnpjRoot(), validateActiveBindings()
 
 ### Community 258 - "GenovaTooltipElement"
+Cohesion: 0.24
+Nodes (5): BASE_MODULE_CATALOG, BaseModuleCatalogEntry, MenuItem, MenuItemKind, resolveEffectiveModules()
+
+### Community 259 - "GenovaCheckboxGroupElement"
 Cohesion: 0.33
-Nodes (6): Edge Cases, User Scenarios & Testing *(mandatory)*, User Story 1 - Acesso HTTPS local com headers de borda (Priority: P1), User Story 2 - Cache de borda para ativos estáticos (Priority: P2), User Story 3 - Rate limiting e WAF básico (Priority: P3), User Story 4 - Apps ERP e FactoryFloor atrás da borda (Priority: P2)
+Nodes (6): Cache de borda, Certificado local (LocalCertificate), Data Model: Proxy de Borda Local, Origem (Origin), Regra de borda (EdgeRule), Variáveis de configuração
 
 ### Community 261 - "GenovaListToolbarElement"
 Cohesion: 0.36
@@ -1261,15 +1263,15 @@ Nodes (16): cropDialogStyles, REJECT_KEYS, ARROWS, ImageSize, keyView(), panView
 Cohesion: 0.43
 Nodes (5): AUTH0_VERIFY_EMAIL_PATHS, isTrustedVerifyUrl(), normalizeDomain(), TrustedVerifyUrlOptions, OPTIONS
 
-### Community 267 - "app-header.dto.ts"
-Cohesion: 0.13
-Nodes (13): BASE_MODULE_CATALOG, BaseModuleCatalogEntry, ERP_MODULE_ROUTES, ErpModuleCode, ErpModuleRouteDefinition, ErpModuleSubRoute, buildErpMenuItems(), BuildErpMenuOptions (+5 more)
+### Community 267 - "User Scenarios & Testing *(mandatory)*"
+Cohesion: 0.33
+Nodes (6): Edge Cases, User Scenarios & Testing *(mandatory)*, User Story 1 - Acesso HTTPS local com headers de borda (Priority: P1), User Story 2 - Cache de borda para ativos estáticos (Priority: P2), User Story 3 - Rate limiting e WAF básico (Priority: P3), User Story 4 - Apps ERP e FactoryFloor atrás da borda (Priority: P2)
 
 ### Community 269 - "agent-revisor-lit.md"
 Cohesion: 0.40
 Nodes (4): Mandatory Execution Rules, Output Format, Review Criteria (Lit / TypeScript + Clean Code), Workflow & Spec/Worktree Checks
 
-### Community 270 - "Phase 4: User Story 2 - Cache de borda para ativos estáticos (Priority: P2)"
+### Community 270 - "catalog-validators.ts"
 Cohesion: 0.60
 Nodes (3): validateCatalogCode(), validateCatalogDescription(), validateCatalogName()
 
@@ -1282,8 +1284,8 @@ Cohesion: 0.17
 Nodes (11): Check for context, Ending Discovery, Guardrails, Handling Different Entry Points, OpenSpec Awareness, Planning a Change, The Stance, What You Don't Have To Do (+3 more)
 
 ### Community 276 - "validate-login-submission.ts"
-Cohesion: 0.15
-Nodes (4): Auth0JwtClaims, Auth0TokenExchangeResult, CreateManagementUserPayload, IAuth0Gateway
+Cohesion: 0.11
+Nodes (6): AuditLogger, Auth0JwtClaims, Auth0TokenExchangeResult, CreateManagementUserPayload, IAuth0Gateway, BackchannelLogoutUseCase
 
 ### Community 277 - "genova-app-header.ts"
 Cohesion: 0.17
@@ -1294,8 +1296,12 @@ Cohesion: 0.50
 Nodes (3): Falhas, Gaps, Report run 1 — stack não sobe; Playwright não rodou
 
 ### Community 279 - "app-header.helpers.ts"
-Cohesion: 0.24
-Nodes (5): DEFAULT_LOGIN_CONTEXT, LOGIN_TRANSLATIONS, formatEnvBadgeLabel(), getUserInitials(), HIDDEN_ENV_VALUES
+Cohesion: 0.28
+Nodes (4): DEFAULT_LOGIN_CONTEXT, formatEnvBadgeLabel(), getUserInitials(), HIDDEN_ENV_VALUES
+
+### Community 282 - "GenovaFooterElement"
+Cohesion: 0.40
+Nodes (5): Content Quality, Feature Readiness, Notes, Requirement Completeness, Specification Quality Checklist: Grade com ações, ícones, recorte de imagem e aviso com título
 
 ### Community 284 - "GenovaMfaSelectorElement"
 Cohesion: 0.40
@@ -1318,8 +1324,8 @@ Cohesion: 0.15
 Nodes (17): INITIAL_VIEW, CropOutput, cropImage(), decodeImage(), intakePhoto(), PhotoIntake, reject(), mount() (+9 more)
 
 ### Community 306 - "table-and-avatar.spec.ts"
-Cohesion: 0.17
-Nodes (8): ClockPort, systemClock, ResendVerificationEmailUseCase, ResendVerificationOutcome, FAILED, VerifyEmailInput, VerifyEmailOutcome, VerifyEmailUseCase
+Cohesion: 0.09
+Nodes (10): IEmailVerificationRepository, IResendCounter, ClockPort, systemClock, ResendVerificationEmailUseCase, ResendVerificationOutcome, FAILED, VerifyEmailInput (+2 more)
 
 ### Community 307 - "concept.md"
 Cohesion: 0.22
@@ -1366,8 +1372,8 @@ Cohesion: 0.29
 Nodes (6): Capabilities, Impact, Modified Capabilities, New Capabilities, What Changes, Why
 
 ### Community 320 - "CropSession"
-Cohesion: 0.29
-Nodes (5): AuditLogEntry, AuditLogInput, AuditLogLevel, AuditLogger, IAuditLogReader
+Cohesion: 0.36
+Nodes (4): AuditLogEntry, AuditLogInput, AuditLogLevel, IAuditLogReader
 
 ### Community 321 - "management-token-fixtures.ts"
 Cohesion: 0.24
@@ -1426,21 +1432,21 @@ Cohesion: 0.31
 Nodes (4): GenovaAuthCardElement, renderGenovaBrandSymbol(), renderGenovaCloudHorizontalDark(), GenovaHeaderElement
 
 ## Knowledge Gaps
-- **1638 isolated node(s):** `NewCompany`, `NewMaster`, `SetupCompany`, `SetupAdmin`, `dir` (+1633 more)
+- **1634 isolated node(s):** `NewCompany`, `NewMaster`, `SetupCompany`, `SetupAdmin`, `dir` (+1629 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **40 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **41 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `etapa1BaseStyles` connect `genova-menu.ts` to `genova-badge.ts`, `Genova Shareds (`New/Shareds`)`, `genova-avatar-crop-dialog.ts`, `GenovaListToolbarElement`, `.execute`, `genova-file-dropzone.ts`, `genova-tag.ts`, `genova-circular-progress.ts`, `genova-select.ts`, `GenovaAvatarElement`, `base-refresh-session.usecase.ts`, `Phase 5: US3 - Ordenação, seleção e estados (P3)`, `genova-pseudo-box.ts`, `genova-modal.ts`, `compilerOptions`, `GenovaAvatarElement`?**
+- **Why does `etapa1BaseStyles` connect `genova-menu.ts` to `genova-badge.ts`, `Genova Shareds (`New/Shareds`)`, `genova-avatar-crop-dialog.ts`, `GenovaListToolbarElement`, `.execute`, `genova-file-dropzone.ts`, `build-verify-response.ts`, `genova-circular-progress.ts`, `genova-select.ts`, `GenovaAvatarElement`, `base-refresh-session.usecase.ts`, `Phase 5: US3 - Ordenação, seleção e estados (P3)`, `genova-pseudo-box.ts`, `genova-modal.ts`, `GenovaAvatarElement`?**
   _High betweenness centrality (0.005) - this node is a cross-community bridge._
-- **Why does `GenovaInputElement` connect `GenovaInputElement` to `index.ts`?**
-  _High betweenness centrality (0.004) - this node is a cross-community bridge._
+- **Why does `verifyAppSetupLogin()` connect `application-and-ui.ts` to `management-token-fixtures.ts`, `validate-login-submission.ts`?**
+  _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **Why does `CompanyBinding` connect `verify-email.usecase.ts` to `IdempotencyRecord`, `Quickstart: validar a borda local`, `setup-plan.ps1`?**
-  _High betweenness centrality (0.004) - this node is a cross-community bridge._
+  _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **What connects `NewCompany`, `NewMaster`, `SetupCompany` to the rest of the system?**
-  _1638 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _1634 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `types.ts` be split into smaller, more focused modules?**
   _Cohesion score 0.05714285714285714 - nodes in this community are weakly interconnected._
 - **Should `Tasks: Shared Login Foundation & Base Components` be split into smaller, more focused modules?**

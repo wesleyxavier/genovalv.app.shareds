@@ -2406,7 +2406,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_logout_auth_usecase",
-      "community": 222,
+      "community": 92,
       "norm_label": "base-logout-auth.usecase.ts"
     },
     {
@@ -2416,7 +2416,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_logout_auth_usecase_baselogoutauthusecase",
-      "community": 222,
+      "community": 92,
       "norm_label": "baselogoutauthusecase"
     },
     {
@@ -2426,7 +2426,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_logout_auth_usecase_baselogoutauthusecase_constructor",
-      "community": 222,
+      "community": 92,
       "norm_label": ".constructor()"
     },
     {
@@ -2436,7 +2436,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_logout_auth_usecase_baselogoutauthusecase_logout",
-      "community": 222,
+      "community": 92,
       "norm_label": ".logout()"
     },
     {
@@ -2446,7 +2446,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_refresh_session_usecase",
-      "community": 222,
+      "community": 195,
       "norm_label": "base-refresh-session.usecase.ts"
     },
     {
@@ -2456,7 +2456,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_refresh_session_usecase_baserefreshsessionusecase",
-      "community": 222,
+      "community": 195,
       "norm_label": "baserefreshsessionusecase"
     },
     {
@@ -2466,7 +2466,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_refresh_session_usecase_baserefreshsessionusecase_constructor",
-      "community": 222,
+      "community": 195,
       "norm_label": ".constructor()"
     },
     {
@@ -2476,7 +2476,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_refresh_session_usecase_baserefreshsessionusecase_refreshfromcookie",
-      "community": 222,
+      "community": 195,
       "norm_label": ".refreshfromcookie()"
     },
     {
@@ -2520,53 +2520,13 @@
       "norm_label": "onexecutepostlogin()"
     },
     {
-      "label": "admin-menu-routes.ts",
-      "file_type": "code",
-      "source_file": "packages/core/src/domain/constants/admin-menu-routes.ts",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "packages_core_src_domain_constants_admin_menu_routes",
-      "community": 89,
-      "norm_label": "admin-menu-routes.ts"
-    },
-    {
-      "label": "AdminMenuSubRoute",
-      "file_type": "code",
-      "source_file": "packages/core/src/domain/constants/admin-menu-routes.ts",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "packages_core_src_domain_constants_admin_menu_routes_adminmenusubroute",
-      "community": 89,
-      "norm_label": "adminmenusubroute"
-    },
-    {
-      "label": "AdminMenuRouteDef",
-      "file_type": "code",
-      "source_file": "packages/core/src/domain/constants/admin-menu-routes.ts",
-      "source_location": "L10",
-      "_origin": "ast",
-      "id": "packages_core_src_domain_constants_admin_menu_routes_adminmenuroutedef",
-      "community": 89,
-      "norm_label": "adminmenuroutedef"
-    },
-    {
-      "label": "ADMIN_MENU_ROUTES",
-      "file_type": "code",
-      "source_file": "packages/core/src/domain/constants/admin-menu-routes.ts",
-      "source_location": "L19",
-      "_origin": "ast",
-      "id": "packages_core_src_domain_constants_admin_menu_routes_admin_menu_routes",
-      "community": 89,
-      "norm_label": "admin_menu_routes"
-    },
-    {
       "label": "base-module-catalog.ts",
       "file_type": "code",
       "source_file": "packages/core/src/domain/constants/base-module-catalog.ts",
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_base_module_catalog",
-      "community": 267,
+      "community": 258,
       "norm_label": "base-module-catalog.ts"
     },
     {
@@ -2576,7 +2536,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_base_module_catalog_basemodulecatalogentry",
-      "community": 267,
+      "community": 258,
       "norm_label": "basemodulecatalogentry"
     },
     {
@@ -2586,7 +2546,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_base_module_catalog_base_module_catalog",
-      "community": 267,
+      "community": 258,
       "norm_label": "base_module_catalog"
     },
     {
@@ -2646,7 +2606,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_default_locale",
-      "community": 35,
+      "community": 256,
       "norm_label": "default-locale.ts"
     },
     {
@@ -2668,56 +2628,6 @@
       "id": "packages_core_src_domain_constants_default_login_context_default_login_context",
       "community": 279,
       "norm_label": "default_login_context"
-    },
-    {
-      "label": "erp-module-routes.ts",
-      "file_type": "code",
-      "source_file": "packages/core/src/domain/constants/erp-module-routes.ts",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "packages_core_src_domain_constants_erp_module_routes",
-      "community": 267,
-      "norm_label": "erp-module-routes.ts"
-    },
-    {
-      "label": "ErpModuleCode",
-      "file_type": "code",
-      "source_file": "packages/core/src/domain/constants/erp-module-routes.ts",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "packages_core_src_domain_constants_erp_module_routes_erpmodulecode",
-      "community": 267,
-      "norm_label": "erpmodulecode"
-    },
-    {
-      "label": "ErpModuleSubRoute",
-      "file_type": "code",
-      "source_file": "packages/core/src/domain/constants/erp-module-routes.ts",
-      "source_location": "L12",
-      "_origin": "ast",
-      "id": "packages_core_src_domain_constants_erp_module_routes_erpmodulesubroute",
-      "community": 267,
-      "norm_label": "erpmodulesubroute"
-    },
-    {
-      "label": "ErpModuleRouteDefinition",
-      "file_type": "code",
-      "source_file": "packages/core/src/domain/constants/erp-module-routes.ts",
-      "source_location": "L18",
-      "_origin": "ast",
-      "id": "packages_core_src_domain_constants_erp_module_routes_erpmoduleroutedefinition",
-      "community": 267,
-      "norm_label": "erpmoduleroutedefinition"
-    },
-    {
-      "label": "ERP_MODULE_ROUTES",
-      "file_type": "code",
-      "source_file": "packages/core/src/domain/constants/erp-module-routes.ts",
-      "source_location": "L25",
-      "_origin": "ast",
-      "id": "packages_core_src_domain_constants_erp_module_routes_erp_module_routes",
-      "community": 267,
-      "norm_label": "erp_module_routes"
     },
     {
       "label": "login-translations.en.ts",
@@ -2796,7 +2706,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_login_translations_login_translations",
-      "community": 279,
+      "community": 256,
       "norm_label": "login_translations"
     },
     {
@@ -3276,7 +3186,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_file_upload_dto",
-      "community": 235,
+      "community": 29,
       "norm_label": "file-upload.dto.ts"
     },
     {
@@ -3286,7 +3196,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_file_upload_dto_uploadedfileitem",
-      "community": 235,
+      "community": 29,
       "norm_label": "uploadedfileitem"
     },
     {
@@ -3296,7 +3206,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_file_upload_dto_fileuploadvalidationconfig",
-      "community": 235,
+      "community": 29,
       "norm_label": "fileuploadvalidationconfig"
     },
     {
@@ -3306,7 +3216,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_file_upload_dto_fileuploadvalidationinput",
-      "community": 235,
+      "community": 29,
       "norm_label": "fileuploadvalidationinput"
     },
     {
@@ -3316,7 +3226,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_file_upload_dto_fileuploadrejectionreason",
-      "community": 235,
+      "community": 29,
       "norm_label": "fileuploadrejectionreason"
     },
     {
@@ -3326,7 +3236,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_file_upload_dto_fileuploadvalidationresult",
-      "community": 235,
+      "community": 29,
       "norm_label": "fileuploadvalidationresult"
     },
     {
@@ -3356,7 +3266,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_fetch_dto",
-      "community": 206,
+      "community": 222,
       "norm_label": "http-fetch.dto.ts"
     },
     {
@@ -3376,7 +3286,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_request_init_dto",
-      "community": 206,
+      "community": 222,
       "norm_label": "http-request-init.dto.ts"
     },
     {
@@ -3386,7 +3296,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_request_init_dto_httprequestinit",
-      "community": 206,
+      "community": 222,
       "norm_label": "httprequestinit"
     },
     {
@@ -3396,7 +3306,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_response_like_dto",
-      "community": 206,
+      "community": 222,
       "norm_label": "http-response-like.dto.ts"
     },
     {
@@ -3406,7 +3316,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_response_like_dto_httpresponselike",
-      "community": 206,
+      "community": 222,
       "norm_label": "httpresponselike"
     },
     {
@@ -3416,7 +3326,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_http_response_like_dto_httpresponselike_json",
-      "community": 206,
+      "community": 222,
       "norm_label": ".json()"
     },
     {
@@ -3596,7 +3506,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_submission_input_dto_loginsubmissioninput",
-      "community": 206,
+      "community": 35,
       "norm_label": "loginsubmissioninput"
     },
     {
@@ -3638,6 +3548,36 @@
       "id": "packages_core_src_domain_dtos_login_validation_result_dto_loginvalidationresult",
       "community": 35,
       "norm_label": "loginvalidationresult"
+    },
+    {
+      "label": "menu.dto.ts",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/dtos/menu.dto.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_dtos_menu_dto",
+      "community": 258,
+      "norm_label": "menu.dto.ts"
+    },
+    {
+      "label": "MenuItemKind",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/dtos/menu.dto.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_dtos_menu_dto_menuitemkind",
+      "community": 258,
+      "norm_label": "menuitemkind"
+    },
+    {
+      "label": "MenuItem",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/dtos/menu.dto.ts",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_dtos_menu_dto_menuitem",
+      "community": 258,
+      "norm_label": "menuitem"
     },
     {
       "label": "mfa-guidance.dto.ts",
@@ -3846,7 +3786,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_supported_locale_dto",
-      "community": 35,
+      "community": 256,
       "norm_label": "supported-locale.dto.ts"
     },
     {
@@ -3856,7 +3796,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_supported_locale_dto_supportedlocale",
-      "community": 35,
+      "community": 256,
       "norm_label": "supportedlocale"
     },
     {
@@ -4020,96 +3960,6 @@
       "norm_label": "formatenvbadgelabel()"
     },
     {
-      "label": "build-admin-menu.ts",
-      "file_type": "code",
-      "source_file": "packages/core/src/domain/helpers/build-admin-menu.ts",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "packages_core_src_domain_helpers_build_admin_menu",
-      "community": 89,
-      "norm_label": "build-admin-menu.ts"
-    },
-    {
-      "label": "BuildAdminMenuOptions",
-      "file_type": "code",
-      "source_file": "packages/core/src/domain/helpers/build-admin-menu.ts",
-      "source_location": "L4",
-      "_origin": "ast",
-      "id": "packages_core_src_domain_helpers_build_admin_menu_buildadminmenuoptions",
-      "community": 89,
-      "norm_label": "buildadminmenuoptions"
-    },
-    {
-      "label": "isPathActive()",
-      "file_type": "code",
-      "source_file": "packages/core/src/domain/helpers/build-admin-menu.ts",
-      "source_location": "L11",
-      "_origin": "ast",
-      "id": "packages_core_src_domain_helpers_build_admin_menu_ispathactive",
-      "community": 89,
-      "norm_label": "ispathactive()"
-    },
-    {
-      "label": "buildAdminMenuItems()",
-      "file_type": "code",
-      "source_file": "packages/core/src/domain/helpers/build-admin-menu.ts",
-      "source_location": "L19",
-      "_origin": "ast",
-      "id": "packages_core_src_domain_helpers_build_admin_menu_buildadminmenuitems",
-      "community": 89,
-      "norm_label": "buildadminmenuitems()"
-    },
-    {
-      "label": "build-erp-menu.ts",
-      "file_type": "code",
-      "source_file": "packages/core/src/domain/helpers/build-erp-menu.ts",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "packages_core_src_domain_helpers_build_erp_menu",
-      "community": 267,
-      "norm_label": "build-erp-menu.ts"
-    },
-    {
-      "label": "BuildErpMenuOptions",
-      "file_type": "code",
-      "source_file": "packages/core/src/domain/helpers/build-erp-menu.ts",
-      "source_location": "L5",
-      "_origin": "ast",
-      "id": "packages_core_src_domain_helpers_build_erp_menu_builderpmenuoptions",
-      "community": 267,
-      "norm_label": "builderpmenuoptions"
-    },
-    {
-      "label": "joinBasePath()",
-      "file_type": "code",
-      "source_file": "packages/core/src/domain/helpers/build-erp-menu.ts",
-      "source_location": "L10",
-      "_origin": "ast",
-      "id": "packages_core_src_domain_helpers_build_erp_menu_joinbasepath",
-      "community": 267,
-      "norm_label": "joinbasepath()"
-    },
-    {
-      "label": "isPathActive()",
-      "file_type": "code",
-      "source_file": "packages/core/src/domain/helpers/build-erp-menu.ts",
-      "source_location": "L16",
-      "_origin": "ast",
-      "id": "packages_core_src_domain_helpers_build_erp_menu_ispathactive",
-      "community": 267,
-      "norm_label": "ispathactive()"
-    },
-    {
-      "label": "buildErpMenuItems()",
-      "file_type": "code",
-      "source_file": "packages/core/src/domain/helpers/build-erp-menu.ts",
-      "source_location": "L25",
-      "_origin": "ast",
-      "id": "packages_core_src_domain_helpers_build_erp_menu_builderpmenuitems",
-      "community": 267,
-      "norm_label": "builderpmenuitems()"
-    },
-    {
       "label": "data-table.helpers.ts",
       "file_type": "code",
       "source_file": "packages/core/src/domain/helpers/data-table.helpers.ts",
@@ -4196,7 +4046,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_file_upload_helpers",
-      "community": 235,
+      "community": 29,
       "norm_label": "file-upload.helpers.ts"
     },
     {
@@ -4206,7 +4056,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_file_upload_helpers_default_document_upload_config",
-      "community": 235,
+      "community": 29,
       "norm_label": "default_document_upload_config"
     },
     {
@@ -4216,7 +4066,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_file_upload_helpers_formatfilesize",
-      "community": 235,
+      "community": 29,
       "norm_label": "formatfilesize()"
     },
     {
@@ -4226,7 +4076,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_file_upload_helpers_validateuploadfile",
-      "community": 235,
+      "community": 29,
       "norm_label": "validateuploadfile()"
     },
     {
@@ -4346,7 +4196,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_resolve_effective_modules",
-      "community": 267,
+      "community": 258,
       "norm_label": "resolve-effective-modules.ts"
     },
     {
@@ -4356,7 +4206,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_resolve_effective_modules_resolveeffectivemodules",
-      "community": 267,
+      "community": 258,
       "norm_label": "resolveeffectivemodules()"
     },
     {
@@ -4366,7 +4216,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_i18n_create_translator",
-      "community": 35,
+      "community": 256,
       "norm_label": "create-translator.ts"
     },
     {
@@ -4386,7 +4236,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_i18n_resolve_supported_locale",
-      "community": 35,
+      "community": 256,
       "norm_label": "resolve-supported-locale.ts"
     },
     {
@@ -4416,7 +4266,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iaudit_logger_auditlogger",
-      "community": 320,
+      "community": 276,
       "norm_label": "auditlogger"
     },
     {
@@ -4426,7 +4276,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iaudit_logger_auditlogger_log",
-      "community": 320,
+      "community": 276,
       "norm_label": ".log()"
     },
     {
@@ -4496,7 +4346,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iauth_session_writer_iauthsessionwriter",
-      "community": 222,
+      "community": 92,
       "norm_label": "iauthsessionwriter"
     },
     {
@@ -4506,7 +4356,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iauth_session_writer_iauthsessionwriter_setsession",
-      "community": 222,
+      "community": 92,
       "norm_label": ".setsession()"
     },
     {
@@ -4516,7 +4366,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iauth_session_writer_iauthsessionwriter_clearsession",
-      "community": 222,
+      "community": 92,
       "norm_label": ".clearsession()"
     },
     {
@@ -4596,7 +4446,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_ilogout_auth_use_case",
-      "community": 222,
+      "community": 92,
       "norm_label": "ilogout-auth-use-case.ts"
     },
     {
@@ -4606,7 +4456,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_ilogout_auth_use_case_ilogoutauthusecase",
-      "community": 222,
+      "community": 92,
       "norm_label": "ilogoutauthusecase"
     },
     {
@@ -4616,7 +4466,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_ilogout_auth_use_case_ilogoutauthusecase_logout",
-      "community": 222,
+      "community": 92,
       "norm_label": ".logout()"
     },
     {
@@ -4626,7 +4476,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_irefresh_from_cookie_auth_use_case",
-      "community": 222,
+      "community": 195,
       "norm_label": "irefresh-from-cookie-auth-use-case.ts"
     },
     {
@@ -4636,7 +4486,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_irefresh_from_cookie_auth_use_case_irefreshfromcookieauthusecase",
-      "community": 222,
+      "community": 195,
       "norm_label": "irefreshfromcookieauthusecase"
     },
     {
@@ -4646,7 +4496,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_irefresh_from_cookie_auth_use_case_irefreshfromcookieauthusecase_refreshfromcookie",
-      "community": 222,
+      "community": 195,
       "norm_label": ".refreshfromcookie()"
     },
     {
@@ -4926,7 +4776,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iauth0_gateway_iauth0gateway_requestverificationemail",
-      "community": 195,
+      "community": 306,
       "norm_label": ".requestverificationemail()"
     },
     {
@@ -4936,7 +4786,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iauth0_gateway_iauth0gateway_updateusermetadata",
-      "community": 195,
+      "community": 306,
       "norm_label": ".updateusermetadata()"
     },
     {
@@ -5016,7 +4866,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iemail_verification_repository",
-      "community": 195,
+      "community": 306,
       "norm_label": "iemail-verification-repository.ts"
     },
     {
@@ -5026,7 +4876,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iemail_verification_repository_iemailverificationrepository",
-      "community": 195,
+      "community": 306,
       "norm_label": "iemailverificationrepository"
     },
     {
@@ -5036,7 +4886,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iemail_verification_repository_iemailverificationrepository_findbyhash",
-      "community": 195,
+      "community": 306,
       "norm_label": ".findbyhash()"
     },
     {
@@ -5046,7 +4896,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iemail_verification_repository_iemailverificationrepository_markverified",
-      "community": 195,
+      "community": 306,
       "norm_label": ".markverified()"
     },
     {
@@ -5056,7 +4906,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iemail_verification_repository_iemailverificationrepository_issuenewhash",
-      "community": 195,
+      "community": 306,
       "norm_label": ".issuenewhash()"
     },
     {
@@ -5146,7 +4996,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iresend_counter",
-      "community": 195,
+      "community": 306,
       "norm_label": "iresend-counter.ts"
     },
     {
@@ -5156,7 +5006,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iresend_counter_iresendcounter",
-      "community": 195,
+      "community": 306,
       "norm_label": "iresendcounter"
     },
     {
@@ -5166,7 +5016,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iresend_counter_iresendcounter_tryconsume",
-      "community": 195,
+      "community": 306,
       "norm_label": ".tryconsume()"
     },
     {
@@ -5476,7 +5326,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_extract_cnpj_root",
-      "community": 51,
+      "community": 257,
       "norm_label": "extract-cnpj-root.ts"
     },
     {
@@ -5486,7 +5336,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_extract_cnpj_root_extractcnpjroot",
-      "community": 51,
+      "community": 257,
       "norm_label": "extractcnpjroot()"
     },
     {
@@ -5576,7 +5426,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_get_mfa_guidance",
-      "community": 35,
+      "community": 206,
       "norm_label": "get-mfa-guidance.ts"
     },
     {
@@ -5786,7 +5636,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_validate_active_bindings",
-      "community": 216,
+      "community": 257,
       "norm_label": "validate-active-bindings.ts"
     },
     {
@@ -5796,7 +5646,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_validate_active_bindings_validateactivebindings",
-      "community": 216,
+      "community": 257,
       "norm_label": "validateactivebindings()"
     },
     {
@@ -5896,7 +5746,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_value_objects_create_unauthenticated_session_vo_createunauthenticatedsession",
-      "community": 222,
+      "community": 97,
       "norm_label": "createunauthenticatedsession()"
     },
     {
@@ -5906,7 +5756,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_value_objects_money",
-      "community": 267,
+      "community": 283,
       "norm_label": "money.ts"
     },
     {
@@ -5916,7 +5766,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_value_objects_money_normalizemoneyinput",
-      "community": 267,
+      "community": 283,
       "norm_label": "normalizemoneyinput()"
     },
     {
@@ -5926,7 +5776,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "packages_core_src_domain_value_objects_money_money",
-      "community": 267,
+      "community": 283,
       "norm_label": "money"
     },
     {
@@ -5946,7 +5796,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_value_objects_unauthenticated_session_vo_unauthenticated_session",
-      "community": 222,
+      "community": 97,
       "norm_label": "unauthenticated_session"
     },
     {
@@ -5956,7 +5806,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_exports_application_and_ui",
-      "community": 267,
+      "community": 258,
       "norm_label": "application-and-ui.ts"
     },
     {
@@ -6106,7 +5956,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_auth_architecture_test",
-      "community": 222,
+      "community": 97,
       "norm_label": "auth-architecture.test.ts"
     },
     {
@@ -6146,7 +5996,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_catalog_modules_test",
-      "community": 267,
+      "community": 258,
       "norm_label": "catalog-modules.test.ts"
     },
     {
@@ -6190,33 +6040,13 @@
       "norm_label": "domain-and-idempotency.test.ts"
     },
     {
-      "label": "erp-menu.test.ts",
-      "file_type": "code",
-      "source_file": "packages/core/tests/erp-menu.test.ts",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "packages_core_tests_erp_menu_test",
-      "community": 267,
-      "norm_label": "erp-menu.test.ts"
-    },
-    {
-      "label": "ALL_ERP_MODULES",
-      "file_type": "code",
-      "source_file": "packages/core/tests/erp-menu.test.ts",
-      "source_location": "L4",
-      "_origin": "ast",
-      "id": "packages_core_tests_erp_menu_test_all_erp_modules",
-      "community": 267,
-      "norm_label": "all_erp_modules"
-    },
-    {
       "label": "file-upload.test.ts",
       "file_type": "code",
       "source_file": "packages/core/tests/file-upload.test.ts",
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_file_upload_test",
-      "community": 235,
+      "community": 29,
       "norm_label": "file-upload.test.ts"
     },
     {
@@ -6246,7 +6076,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_iemail_verification_repository_test",
-      "community": 195,
+      "community": 306,
       "norm_label": "iemail-verification-repository.test.ts"
     },
     {
@@ -6256,7 +6086,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_iresend_counter_test",
-      "community": 195,
+      "community": 306,
       "norm_label": "iresend-counter.test.ts"
     },
     {
@@ -6290,13 +6120,23 @@
       "norm_label": "list-ui.test.ts"
     },
     {
+      "label": "menu-contract.test.ts",
+      "file_type": "code",
+      "source_file": "packages/core/tests/menu-contract.test.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "packages_core_tests_menu_contract_test",
+      "community": 258,
+      "norm_label": "menu-contract.test.ts"
+    },
+    {
       "label": "money.test.ts",
       "file_type": "code",
       "source_file": "packages/core/tests/money.test.ts",
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_money_test",
-      "community": 267,
+      "community": 283,
       "norm_label": "money.test.ts"
     },
     {
@@ -8886,7 +8726,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_number_input",
-      "community": 29,
+      "community": 266,
       "norm_label": "genova-number-input.ts"
     },
     {
@@ -8896,7 +8736,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_number_input_genovanumberinputelement",
-      "community": 29,
+      "community": 266,
       "norm_label": "genovanumberinputelement"
     },
     {
@@ -8906,7 +8746,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_number_input_ts_property",
-      "community": 29,
+      "community": 266,
       "norm_label": "property"
     },
     {
@@ -8916,7 +8756,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_number_input_genovanumberinputelement_updateval",
-      "community": 29,
+      "community": 266,
       "norm_label": ".updateval()"
     },
     {
@@ -8926,7 +8766,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_number_input_genovanumberinputelement_onkeydown",
-      "community": 29,
+      "community": 266,
       "norm_label": ".onkeydown()"
     },
     {
@@ -8936,7 +8776,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_number_input_genovanumberinputelement_render",
-      "community": 29,
+      "community": 266,
       "norm_label": ".render()"
     },
     {
@@ -11396,7 +11236,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_selection_genova_select",
-      "community": 172,
+      "community": 82,
       "norm_label": "genova-select.ts"
     },
     {
@@ -13066,7 +12906,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_backchannel_logout_usecase",
-      "community": 349,
+      "community": 276,
       "norm_label": "backchannel-logout.usecase.ts"
     },
     {
@@ -13076,7 +12916,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_backchannel_logout_usecase_backchannellogoutusecase",
-      "community": 349,
+      "community": 276,
       "norm_label": "backchannellogoutusecase"
     },
     {
@@ -13086,7 +12926,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_backchannel_logout_usecase_backchannellogoutusecase_constructor",
-      "community": 349,
+      "community": 276,
       "norm_label": ".constructor()"
     },
     {
@@ -13126,7 +12966,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_clock_port_clockport_now",
-      "community": 195,
+      "community": 306,
       "norm_label": ".now()"
     },
     {
@@ -13236,7 +13076,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_password_login_usecase_passwordloginusecase_execute",
-      "community": 220,
+      "community": 276,
       "norm_label": ".execute()"
     },
     {
@@ -13356,7 +13196,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_resend_verification_email_usecase_resendverificationemailusecase_execute",
-      "community": 195,
+      "community": 306,
       "norm_label": ".execute()"
     },
     {
@@ -13486,7 +13326,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_verify_email_usecase_verifyemailusecase_execute",
-      "community": 195,
+      "community": 306,
       "norm_label": ".execute()"
     },
     {
@@ -13506,7 +13346,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_server_src_domain_constants_auth_cookie_constants_auth0_password_realm_grant",
-      "community": 189,
+      "community": 193,
       "norm_label": "auth0_password_realm_grant"
     },
     {
@@ -13536,7 +13376,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_index",
-      "community": 220,
+      "community": 189,
       "norm_label": "index.ts"
     },
     {
@@ -13996,7 +13836,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_config_load_env_file",
-      "community": 220,
+      "community": 189,
       "norm_label": "load-env-file.ts"
     },
     {
@@ -14006,7 +13846,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_config_load_env_file_loadenvfile",
-      "community": 220,
+      "community": 189,
       "norm_label": "loadenvfile()"
     },
     {
@@ -14086,7 +13926,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_http_build_verify_response",
-      "community": 266,
+      "community": 298,
       "norm_label": "build-verify-response.ts"
     },
     {
@@ -14096,7 +13936,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_http_build_verify_response_verify_security_headers",
-      "community": 266,
+      "community": 298,
       "norm_label": "verify_security_headers"
     },
     {
@@ -14106,7 +13946,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_http_build_verify_response_buildverifyresponse",
-      "community": 266,
+      "community": 298,
       "norm_label": "buildverifyresponse()"
     },
     {
@@ -14306,7 +14146,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_tests_build_verify_response_test",
-      "community": 266,
+      "community": 298,
       "norm_label": "build-verify-response.test.ts"
     },
     {
@@ -14426,7 +14266,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_tests_public_api_test",
-      "community": 220,
+      "community": 189,
       "norm_label": "public-api.test.ts"
     },
     {
@@ -22573,7 +22413,7 @@
       "label": "Qualidade de C\u00f3digo",
       "file_type": "document",
       "source_file": "AGENTS.md",
-      "source_location": "L87",
+      "source_location": "L88",
       "_origin": "ast",
       "id": "agents_qualidade_de_c\u00f3digo",
       "community": 57,
@@ -22583,7 +22423,7 @@
       "label": "Documenta\u00e7\u00e3o obrigat\u00f3ria a cada feature ou corre\u00e7\u00e3o",
       "file_type": "document",
       "source_file": "AGENTS.md",
-      "source_location": "L91",
+      "source_location": "L92",
       "_origin": "ast",
       "id": "agents_documenta\u00e7\u00e3o_obrigat\u00f3ria_a_cada_feature_ou_corre\u00e7\u00e3o",
       "community": 57,
@@ -22610,14 +22450,14 @@
       "norm_label": "genova shareds (`new/shareds`)"
     },
     {
-      "label": "Pacotes (`v0.10.0`)",
+      "label": "Pacotes (`v0.11.0`)",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "readme_pacotes_v0_10_0",
+      "id": "readme_pacotes_v0_11_0",
       "community": 157,
-      "norm_label": "pacotes (`v0.10.0`)"
+      "norm_label": "pacotes (`v0.11.0`)"
     },
     {
       "label": "Reaproveitamento do Management token (`Auth0Gateway`)",
@@ -22630,20 +22470,30 @@
       "norm_label": "reaproveitamento do management token (`auth0gateway`)"
     },
     {
-      "label": "Menus, treegrid e E2E de onboarding (v0.10.0)",
+      "label": "Menu: Shareds s\u00f3 tem o contrato (v0.11.0)",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L22",
       "_origin": "ast",
-      "id": "readme_menus_treegrid_e_e2e_de_onboarding_v0_10_0",
+      "id": "readme_menu_shareds_s\u00f3_tem_o_contrato_v0_11_0",
       "community": 157,
-      "norm_label": "menus, treegrid e e2e de onboarding (v0.10.0)"
+      "norm_label": "menu: shareds so tem o contrato (v0.11.0)"
+    },
+    {
+      "label": "Treegrid e E2E de onboarding (v0.10.0)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L37",
+      "_origin": "ast",
+      "id": "readme_treegrid_e_e2e_de_onboarding_v0_10_0",
+      "community": 157,
+      "norm_label": "treegrid e e2e de onboarding (v0.10.0)"
     },
     {
       "label": "Sess\u00e3o, verifica\u00e7\u00e3o de e-mail e avatar (v0.9.0)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L30",
+      "source_location": "L42",
       "_origin": "ast",
       "id": "readme_sess\u00e3o_verifica\u00e7\u00e3o_de_e_mail_e_avatar_v0_9_0",
       "community": 157,
@@ -22653,7 +22503,7 @@
       "label": "Tabela, pagina\u00e7\u00e3o e avatar (v0.7.0)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L38",
+      "source_location": "L50",
       "_origin": "ast",
       "id": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
       "community": 157,
@@ -22663,7 +22513,7 @@
       "label": "`<genova-table>`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L47",
+      "source_location": "L59",
       "_origin": "ast",
       "id": "readme_genova_table",
       "community": 157,
@@ -22673,7 +22523,7 @@
       "label": "`<genova-pagination>`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L76",
+      "source_location": "L88",
       "_origin": "ast",
       "id": "readme_genova_pagination",
       "community": 157,
@@ -22683,7 +22533,7 @@
       "label": "`<genova-avatar>`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L86",
+      "source_location": "L98",
       "_origin": "ast",
       "id": "readme_genova_avatar",
       "community": 157,
@@ -22693,7 +22543,7 @@
       "label": "`<genova-app-header>`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L116",
+      "source_location": "L128",
       "_origin": "ast",
       "id": "readme_genova_app_header",
       "community": 157,
@@ -22703,7 +22553,7 @@
       "label": "A\u00e7\u00f5es de linha, \u00edcones, recorte e aviso (v0.8.0)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L122",
+      "source_location": "L134",
       "_origin": "ast",
       "id": "readme_a\u00e7\u00f5es_de_linha_\u00edcones_recorte_e_aviso_v0_8_0",
       "community": 157,
@@ -22713,7 +22563,7 @@
       "label": "A\u00e7\u00f5es de linha do `<genova-table>`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L127",
+      "source_location": "L139",
       "_origin": "ast",
       "id": "readme_a\u00e7\u00f5es_de_linha_do_genova_table",
       "community": 157,
@@ -22723,7 +22573,7 @@
       "label": "`<genova-icon>`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L135",
+      "source_location": "L147",
       "_origin": "ast",
       "id": "readme_genova_icon",
       "community": 157,
@@ -22733,7 +22583,7 @@
       "label": "`<genova-image-cropper>` (novo)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L141",
+      "source_location": "L153",
       "_origin": "ast",
       "id": "readme_genova_image_cropper_novo",
       "community": 157,
@@ -22743,7 +22593,7 @@
       "label": "`<genova-toast>`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L161",
+      "source_location": "L173",
       "_origin": "ast",
       "id": "readme_genova_toast",
       "community": 157,
@@ -22753,7 +22603,7 @@
       "label": "Verifica\u00e7\u00e3o de email e sess\u00e3o (v0.9.0)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L166",
+      "source_location": "L178",
       "_origin": "ast",
       "id": "readme_verifica\u00e7\u00e3o_de_email_e_sess\u00e3o_v0_9_0",
       "community": 157,
@@ -22763,7 +22613,7 @@
       "label": "`@genovalv/server` \u2014 novos exports",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L171",
+      "source_location": "L183",
       "_origin": "ast",
       "id": "readme_genovalv_server_novos_exports",
       "community": 157,
@@ -22773,7 +22623,7 @@
       "label": "Uso \u2014 Verifica\u00e7\u00e3o de email",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L185",
+      "source_location": "L197",
       "_origin": "ast",
       "id": "readme_uso_verifica\u00e7\u00e3o_de_email",
       "community": 157,
@@ -22783,7 +22633,7 @@
       "label": "Uso \u2014 Renova\u00e7\u00e3o de sess\u00e3o",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L204",
+      "source_location": "L216",
       "_origin": "ast",
       "id": "readme_uso_renova\u00e7\u00e3o_de_sess\u00e3o",
       "community": 157,
@@ -22793,7 +22643,7 @@
       "label": "Cookies criptografados",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L215",
+      "source_location": "L227",
       "_origin": "ast",
       "id": "readme_cookies_criptografados",
       "community": 157,
@@ -22803,7 +22653,7 @@
       "label": "Avatar padr\u00e3o e recorte WebP",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L224",
+      "source_location": "L236",
       "_origin": "ast",
       "id": "readme_avatar_padr\u00e3o_e_recorte_webp",
       "community": 157,
@@ -22813,7 +22663,7 @@
       "label": "Teste real Auth0",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L230",
+      "source_location": "L242",
       "_origin": "ast",
       "id": "readme_teste_real_auth0",
       "community": 157,
@@ -22823,7 +22673,7 @@
       "label": "Comandos",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L240",
+      "source_location": "L252",
       "_origin": "ast",
       "id": "readme_comandos",
       "community": 157,
@@ -22833,7 +22683,7 @@
       "label": "Proxy de borda local (simula\u00e7\u00e3o Cloudflare)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L256",
+      "source_location": "L268",
       "_origin": "ast",
       "id": "readme_proxy_de_borda_local_simula\u00e7\u00e3o_cloudflare",
       "community": 157,
@@ -22843,7 +22693,7 @@
       "label": "E2E do fluxo de onboarding (spec 019)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L292",
+      "source_location": "L304",
       "_origin": "ast",
       "id": "readme_e2e_do_fluxo_de_onboarding_spec_019",
       "community": 157,
@@ -27186,7 +27036,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_data_model_data_model_proxy_de_borda_local",
-      "community": 92,
+      "community": 259,
       "norm_label": "data model: proxy de borda local"
     },
     {
@@ -27196,7 +27046,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_data_model_regra_de_borda_edgerule",
-      "community": 92,
+      "community": 259,
       "norm_label": "regra de borda (edgerule)"
     },
     {
@@ -27206,7 +27056,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_data_model_origem_origin",
-      "community": 92,
+      "community": 259,
       "norm_label": "origem (origin)"
     },
     {
@@ -27216,7 +27066,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_data_model_certificado_local_localcertificate",
-      "community": 92,
+      "community": 259,
       "norm_label": "certificado local (localcertificate)"
     },
     {
@@ -27226,7 +27076,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_data_model_cache_de_borda",
-      "community": 92,
+      "community": 259,
       "norm_label": "cache de borda"
     },
     {
@@ -27236,7 +27086,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_data_model_vari\u00e1veis_de_configura\u00e7\u00e3o",
-      "community": 92,
+      "community": 259,
       "norm_label": "variaveis de configuracao"
     },
     {
@@ -27696,7 +27546,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_spec_user_scenarios_testing_mandatory",
-      "community": 258,
+      "community": 267,
       "norm_label": "user scenarios & testing *(mandatory)*"
     },
     {
@@ -27706,7 +27556,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_spec_user_story_1_acesso_https_local_com_headers_de_borda_priority_p1",
-      "community": 258,
+      "community": 267,
       "norm_label": "user story 1 - acesso https local com headers de borda (priority: p1)"
     },
     {
@@ -27716,7 +27566,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_spec_user_story_2_cache_de_borda_para_ativos_est\u00e1ticos_priority_p2",
-      "community": 258,
+      "community": 267,
       "norm_label": "user story 2 - cache de borda para ativos estaticos (priority: p2)"
     },
     {
@@ -27726,7 +27576,7 @@
       "source_location": "L45",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_spec_user_story_3_rate_limiting_e_waf_b\u00e1sico_priority_p3",
-      "community": 258,
+      "community": 267,
       "norm_label": "user story 3 - rate limiting e waf basico (priority: p3)"
     },
     {
@@ -27736,7 +27586,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_spec_user_story_4_apps_erp_e_factoryfloor_atr\u00e1s_da_borda_priority_p2",
-      "community": 258,
+      "community": 267,
       "norm_label": "user story 4 - apps erp e factoryfloor atras da borda (priority: p2)"
     },
     {
@@ -27746,7 +27596,7 @@
       "source_location": "L78",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_spec_edge_cases",
-      "community": 258,
+      "community": 267,
       "norm_label": "edge cases"
     },
     {
@@ -32226,7 +32076,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "specs_016_shared_profile_and_admin_data_ui_checklists_requirements_specification_quality_checklist_grade_com_a\u00e7\u00f5es_\u00edcones_recorte_de_imagem_e_aviso_com_t\u00edtulo",
-      "community": 96,
+      "community": 282,
       "norm_label": "specification quality checklist: grade com acoes, icones, recorte de imagem e aviso com titulo"
     },
     {
@@ -32236,7 +32086,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "specs_016_shared_profile_and_admin_data_ui_checklists_requirements_content_quality",
-      "community": 96,
+      "community": 282,
       "norm_label": "content quality"
     },
     {
@@ -32246,7 +32096,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "specs_016_shared_profile_and_admin_data_ui_checklists_requirements_requirement_completeness",
-      "community": 96,
+      "community": 282,
       "norm_label": "requirement completeness"
     },
     {
@@ -32256,7 +32106,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "specs_016_shared_profile_and_admin_data_ui_checklists_requirements_feature_readiness",
-      "community": 96,
+      "community": 282,
       "norm_label": "feature readiness"
     },
     {
@@ -32266,7 +32116,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "specs_016_shared_profile_and_admin_data_ui_checklists_requirements_notes",
-      "community": 96,
+      "community": 282,
       "norm_label": "notes"
     },
     {
@@ -32276,7 +32126,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "specs_016_shared_profile_and_admin_data_ui_contracts_shared_elements_0_8",
-      "community": 179,
+      "community": 96,
       "norm_label": "shared-elements-0.8.md"
     },
     {
@@ -39044,69 +38894,6 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/constants/admin-menu-routes.ts",
-      "source_location": "L19",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_constants_admin_menu_routes",
-      "target": "packages_core_src_domain_constants_admin_menu_routes_admin_menu_routes",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/constants/admin-menu-routes.ts",
-      "source_location": "L10",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_constants_admin_menu_routes",
-      "target": "packages_core_src_domain_constants_admin_menu_routes_adminmenuroutedef",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/constants/admin-menu-routes.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_constants_admin_menu_routes",
-      "target": "packages_core_src_domain_constants_admin_menu_routes_adminmenusubroute",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-admin-menu.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_admin_menu",
-      "target": "packages_core_src_domain_constants_admin_menu_routes",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "re_exports",
-      "context": "export",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/exports/application-and-ui.ts",
-      "source_location": "L9",
-      "weight": 1.0,
-      "source": "packages_core_src_exports_application_and_ui",
-      "target": "packages_core_src_domain_constants_admin_menu_routes",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-admin-menu.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_admin_menu",
-      "target": "packages_core_src_domain_constants_admin_menu_routes_admin_menu_routes",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
       "source_file": "packages/core/src/domain/constants/base-module-catalog.ts",
       "source_location": "L9",
       "weight": 1.0,
@@ -39125,17 +38912,6 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-erp-menu.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_erp_menu",
-      "target": "packages_core_src_domain_constants_base_module_catalog",
-      "confidence_score": 1.0
-    },
-    {
       "relation": "re_exports",
       "context": "export",
       "confidence": "EXTRACTED",
@@ -39144,17 +38920,6 @@
       "weight": 1.0,
       "source": "packages_core_src_exports_application_and_ui",
       "target": "packages_core_src_domain_constants_base_module_catalog",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-erp-menu.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_erp_menu",
-      "target": "packages_core_src_domain_constants_base_module_catalog_base_module_catalog",
       "confidence_score": 1.0
     },
     {
@@ -39405,112 +39170,6 @@
       "weight": 1.0,
       "source": "packages_core_tests_auth_context_test",
       "target": "packages_core_src_domain_constants_default_login_context_default_login_context",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/constants/erp-module-routes.ts",
-      "source_location": "L25",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_constants_erp_module_routes",
-      "target": "packages_core_src_domain_constants_erp_module_routes_erp_module_routes",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/constants/erp-module-routes.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_constants_erp_module_routes",
-      "target": "packages_core_src_domain_constants_erp_module_routes_erpmodulecode",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/constants/erp-module-routes.ts",
-      "source_location": "L18",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_constants_erp_module_routes",
-      "target": "packages_core_src_domain_constants_erp_module_routes_erpmoduleroutedefinition",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/constants/erp-module-routes.ts",
-      "source_location": "L12",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_constants_erp_module_routes",
-      "target": "packages_core_src_domain_constants_erp_module_routes_erpmodulesubroute",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-erp-menu.ts",
-      "source_location": "L2",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_erp_menu",
-      "target": "packages_core_src_domain_constants_erp_module_routes",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "re_exports",
-      "context": "export",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/exports/application-and-ui.ts",
-      "source_location": "L8",
-      "weight": 1.0,
-      "source": "packages_core_src_exports_application_and_ui",
-      "target": "packages_core_src_domain_constants_erp_module_routes",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-erp-menu.ts",
-      "source_location": "L2",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_erp_menu",
-      "target": "packages_core_src_domain_constants_erp_module_routes_erpmodulecode",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/tests/erp-menu.test.ts",
-      "source_location": "L2",
-      "weight": 1.0,
-      "source": "packages_core_tests_erp_menu_test",
-      "target": "packages_core_src_domain_constants_erp_module_routes_erpmodulecode",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-erp-menu.ts",
-      "source_location": "L2",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_erp_menu",
-      "target": "packages_core_src_domain_constants_erp_module_routes_erp_module_routes",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/tests/erp-menu.test.ts",
-      "source_location": "L2",
-      "weight": 1.0,
-      "source": "packages_core_tests_erp_menu_test",
-      "target": "packages_core_src_domain_constants_erp_module_routes_erp_module_routes",
       "confidence_score": 1.0
     },
     {
@@ -39943,28 +39602,6 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-admin-menu.ts",
-      "source_location": "L2",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_admin_menu",
-      "target": "packages_core_src_domain_dtos_app_header_dto",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-erp-menu.ts",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_erp_menu",
-      "target": "packages_core_src_domain_dtos_app_header_dto",
-      "confidence_score": 1.0
-    },
-    {
       "relation": "re_exports",
       "context": "export",
       "confidence": "EXTRACTED",
@@ -39973,50 +39610,6 @@
       "weight": 1.0,
       "source": "packages_core_src_exports_foundation",
       "target": "packages_core_src_domain_dtos_app_header_dto",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-admin-menu.ts",
-      "source_location": "L2",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_admin_menu",
-      "target": "packages_core_src_domain_dtos_app_header_dto_appheadernavsubitem",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-erp-menu.ts",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_erp_menu",
-      "target": "packages_core_src_domain_dtos_app_header_dto_appheadernavsubitem",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-admin-menu.ts",
-      "source_location": "L2",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_admin_menu",
-      "target": "packages_core_src_domain_dtos_app_header_dto_appheadernavitem",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-erp-menu.ts",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_erp_menu",
-      "target": "packages_core_src_domain_dtos_app_header_dto_appheadernavitem",
       "confidence_score": 1.0
     },
     {
@@ -40894,7 +40487,7 @@
       "context": "export",
       "confidence": "EXTRACTED",
       "source_file": "packages/core/src/exports/application-and-ui.ts",
-      "source_location": "L19",
+      "source_location": "L15",
       "weight": 1.0,
       "source": "packages_core_src_exports_application_and_ui",
       "target": "packages_core_src_domain_dtos_data_table_dto",
@@ -41173,7 +40766,7 @@
       "context": "export",
       "confidence": "EXTRACTED",
       "source_file": "packages/core/src/exports/application-and-ui.ts",
-      "source_location": "L17",
+      "source_location": "L13",
       "weight": 1.0,
       "source": "packages_core_src_exports_application_and_ui",
       "target": "packages_core_src_domain_dtos_file_upload_dto",
@@ -41549,7 +41142,7 @@
       "context": "export",
       "confidence": "EXTRACTED",
       "source_file": "packages/core/src/exports/application-and-ui.ts",
-      "source_location": "L15",
+      "source_location": "L11",
       "weight": 1.0,
       "source": "packages_core_src_exports_application_and_ui",
       "target": "packages_core_src_domain_dtos_list_ui_dto",
@@ -42188,6 +41781,59 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/dtos/menu.dto.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_dtos_menu_dto",
+      "target": "packages_core_src_domain_dtos_menu_dto_menuitem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/dtos/menu.dto.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_dtos_menu_dto",
+      "target": "packages_core_src_domain_dtos_menu_dto_menuitemkind",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "re_exports",
+      "context": "export",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/exports/application-and-ui.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "packages_core_src_exports_application_and_ui",
+      "target": "packages_core_src_domain_dtos_menu_dto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/tests/menu-contract.test.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "packages_core_tests_menu_contract_test",
+      "target": "packages_core_src_domain_dtos_menu_dto_menuitemkind",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/tests/menu-contract.test.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "packages_core_tests_menu_contract_test",
+      "target": "packages_core_src_domain_dtos_menu_dto_menuitem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "packages/core/src/domain/dtos/mfa-guidance.dto.ts",
       "source_location": "L3",
       "weight": 1.0,
@@ -42455,7 +42101,7 @@
       "context": "export",
       "confidence": "EXTRACTED",
       "source_file": "packages/core/src/exports/application-and-ui.ts",
-      "source_location": "L21",
+      "source_location": "L17",
       "weight": 1.0,
       "source": "packages_core_src_exports_application_and_ui",
       "target": "packages_core_src_domain_dtos_photo_dto",
@@ -43496,142 +43142,6 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-admin-menu.ts",
-      "source_location": "L19",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_admin_menu",
-      "target": "packages_core_src_domain_helpers_build_admin_menu_buildadminmenuitems",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-admin-menu.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_admin_menu",
-      "target": "packages_core_src_domain_helpers_build_admin_menu_buildadminmenuoptions",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-admin-menu.ts",
-      "source_location": "L11",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_admin_menu",
-      "target": "packages_core_src_domain_helpers_build_admin_menu_ispathactive",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "re_exports",
-      "context": "export",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/exports/application-and-ui.ts",
-      "source_location": "L12",
-      "weight": 1.0,
-      "source": "packages_core_src_exports_application_and_ui",
-      "target": "packages_core_src_domain_helpers_build_admin_menu",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-admin-menu.ts",
-      "source_location": "L40",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_admin_menu_buildadminmenuitems",
-      "target": "packages_core_src_domain_helpers_build_admin_menu_ispathactive",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-erp-menu.ts",
-      "source_location": "L25",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_erp_menu",
-      "target": "packages_core_src_domain_helpers_build_erp_menu_builderpmenuitems",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-erp-menu.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_erp_menu",
-      "target": "packages_core_src_domain_helpers_build_erp_menu_builderpmenuoptions",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-erp-menu.ts",
-      "source_location": "L16",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_erp_menu",
-      "target": "packages_core_src_domain_helpers_build_erp_menu_ispathactive",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-erp-menu.ts",
-      "source_location": "L10",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_erp_menu",
-      "target": "packages_core_src_domain_helpers_build_erp_menu_joinbasepath",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "re_exports",
-      "context": "export",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/exports/application-and-ui.ts",
-      "source_location": "L11",
-      "weight": 1.0,
-      "source": "packages_core_src_exports_application_and_ui",
-      "target": "packages_core_src_domain_helpers_build_erp_menu",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-erp-menu.ts",
-      "source_location": "L45",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_erp_menu_builderpmenuitems",
-      "target": "packages_core_src_domain_helpers_build_erp_menu_joinbasepath",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/src/domain/helpers/build-erp-menu.ts",
-      "source_location": "L52",
-      "weight": 1.0,
-      "source": "packages_core_src_domain_helpers_build_erp_menu_builderpmenuitems",
-      "target": "packages_core_src_domain_helpers_build_erp_menu_ispathactive",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/tests/erp-menu.test.ts",
-      "source_location": "L2",
-      "weight": 1.0,
-      "source": "packages_core_tests_erp_menu_test",
-      "target": "packages_core_src_domain_helpers_build_erp_menu_builderpmenuitems",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
       "source_file": "packages/core/src/domain/helpers/data-table.helpers.ts",
       "source_location": "L12",
       "weight": 1.0,
@@ -43704,7 +43214,7 @@
       "context": "export",
       "confidence": "EXTRACTED",
       "source_file": "packages/core/src/exports/application-and-ui.ts",
-      "source_location": "L20",
+      "source_location": "L16",
       "weight": 1.0,
       "source": "packages_core_src_exports_application_and_ui",
       "target": "packages_core_src_domain_helpers_data_table_helpers",
@@ -43822,7 +43332,7 @@
       "context": "export",
       "confidence": "EXTRACTED",
       "source_file": "packages/core/src/exports/application-and-ui.ts",
-      "source_location": "L18",
+      "source_location": "L14",
       "weight": 1.0,
       "source": "packages_core_src_exports_application_and_ui",
       "target": "packages_core_src_domain_helpers_file_upload_helpers",
@@ -43908,7 +43418,7 @@
       "context": "export",
       "confidence": "EXTRACTED",
       "source_file": "packages/core/src/exports/application-and-ui.ts",
-      "source_location": "L16",
+      "source_location": "L12",
       "weight": 1.0,
       "source": "packages_core_src_exports_application_and_ui",
       "target": "packages_core_src_domain_helpers_list_ui_helpers",
@@ -44022,7 +43532,7 @@
       "context": "export",
       "confidence": "EXTRACTED",
       "source_file": "packages/core/src/exports/application-and-ui.ts",
-      "source_location": "L22",
+      "source_location": "L18",
       "weight": 1.0,
       "source": "packages_core_src_exports_application_and_ui",
       "target": "packages_core_src_domain_helpers_photo_crop_helpers",
@@ -44153,7 +43663,7 @@
       "context": "export",
       "confidence": "EXTRACTED",
       "source_file": "packages/core/src/exports/application-and-ui.ts",
-      "source_location": "L10",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "packages_core_src_exports_application_and_ui",
       "target": "packages_core_src_domain_helpers_resolve_effective_modules",
@@ -46209,7 +45719,7 @@
       "context": "export",
       "confidence": "EXTRACTED",
       "source_file": "packages/core/src/exports/application-and-ui.ts",
-      "source_location": "L13",
+      "source_location": "L9",
       "weight": 1.0,
       "source": "packages_core_src_exports_application_and_ui",
       "target": "packages_core_src_domain_validators_catalog_validators",
@@ -47501,7 +47011,7 @@
       "context": "export",
       "confidence": "EXTRACTED",
       "source_file": "packages/core/src/exports/application-and-ui.ts",
-      "source_location": "L14",
+      "source_location": "L10",
       "weight": 1.0,
       "source": "packages_core_src_exports_application_and_ui",
       "target": "packages_core_src_domain_value_objects_money",
@@ -47569,6 +47079,17 @@
       "source_location": "L4",
       "weight": 1.0,
       "source": "packages_core_src_index",
+      "target": "packages_core_src_exports_application_and_ui",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/tests/menu-contract.test.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "packages_core_tests_menu_contract_test",
       "target": "packages_core_src_exports_application_and_ui",
       "confidence_score": 1.0
     },
@@ -47723,17 +47244,6 @@
       "source_location": "L2",
       "weight": 1.0,
       "source": "packages_core_tests_domain_and_idempotency_test",
-      "target": "packages_core_src_index",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/tests/erp-menu.test.ts",
-      "source_location": "L2",
-      "weight": 1.0,
-      "source": "packages_core_tests_erp_menu_test",
       "target": "packages_core_src_index",
       "confidence_score": 1.0
     },
@@ -47926,16 +47436,6 @@
       "weight": 1.0,
       "source": "packages_core_tests_app_setup_validation_test",
       "target": "packages_core_tests_app_setup_validation_test_basectx",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "packages/core/tests/erp-menu.test.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "source": "packages_core_tests_erp_menu_test",
-      "target": "packages_core_tests_erp_menu_test_all_erp_modules",
       "confidence_score": 1.0
     },
     {
@@ -71088,7 +70588,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "AGENTS.md",
-      "source_location": "L91",
+      "source_location": "L92",
       "weight": 1.0,
       "source": "agents_agents_md_new_shareds_genovalv_shareds",
       "target": "agents_documenta\u00e7\u00e3o_obrigat\u00f3ria_a_cada_feature_ou_corre\u00e7\u00e3o",
@@ -71108,7 +70608,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "AGENTS.md",
-      "source_location": "L87",
+      "source_location": "L88",
       "weight": 1.0,
       "source": "agents_agents_md_new_shareds_genovalv_shareds",
       "target": "agents_qualidade_de_c\u00f3digo",
@@ -71158,7 +70658,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L122",
+      "source_location": "L134",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_a\u00e7\u00f5es_de_linha_\u00edcones_recorte_e_aviso_v0_8_0",
@@ -71168,7 +70668,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L240",
+      "source_location": "L252",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_comandos",
@@ -71178,7 +70678,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L292",
+      "source_location": "L304",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_e2e_do_fluxo_de_onboarding_spec_019",
@@ -71191,7 +70691,7 @@
       "source_location": "L22",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
-      "target": "readme_menus_treegrid_e_e2e_de_onboarding_v0_10_0",
+      "target": "readme_menu_shareds_s\u00f3_tem_o_contrato_v0_11_0",
       "confidence_score": 1.0
     },
     {
@@ -71201,14 +70701,14 @@
       "source_location": "L5",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
-      "target": "readme_pacotes_v0_10_0",
+      "target": "readme_pacotes_v0_11_0",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L256",
+      "source_location": "L268",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_proxy_de_borda_local_simula\u00e7\u00e3o_cloudflare",
@@ -71218,7 +70718,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L30",
+      "source_location": "L42",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_sess\u00e3o_verifica\u00e7\u00e3o_de_e_mail_e_avatar_v0_9_0",
@@ -71228,7 +70728,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L38",
+      "source_location": "L50",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
@@ -71238,7 +70738,17 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L166",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "readme_genova_shareds_new_shareds",
+      "target": "readme_treegrid_e_e2e_de_onboarding_v0_10_0",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L178",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_verifica\u00e7\u00e3o_de_email_e_sess\u00e3o_v0_9_0",
@@ -71250,7 +70760,7 @@
       "source_file": "README.md",
       "source_location": "L13",
       "weight": 1.0,
-      "source": "readme_pacotes_v0_10_0",
+      "source": "readme_pacotes_v0_11_0",
       "target": "readme_reaproveitamento_do_management_token_auth0gateway",
       "confidence_score": 1.0
     },
@@ -71258,7 +70768,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L116",
+      "source_location": "L128",
       "weight": 1.0,
       "source": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
       "target": "readme_genova_app_header",
@@ -71268,7 +70778,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L86",
+      "source_location": "L98",
       "weight": 1.0,
       "source": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
       "target": "readme_genova_avatar",
@@ -71278,7 +70788,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L76",
+      "source_location": "L88",
       "weight": 1.0,
       "source": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
       "target": "readme_genova_pagination",
@@ -71288,7 +70798,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L47",
+      "source_location": "L59",
       "weight": 1.0,
       "source": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
       "target": "readme_genova_table",
@@ -71298,7 +70808,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L127",
+      "source_location": "L139",
       "weight": 1.0,
       "source": "readme_a\u00e7\u00f5es_de_linha_\u00edcones_recorte_e_aviso_v0_8_0",
       "target": "readme_a\u00e7\u00f5es_de_linha_do_genova_table",
@@ -71308,7 +70818,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L135",
+      "source_location": "L147",
       "weight": 1.0,
       "source": "readme_a\u00e7\u00f5es_de_linha_\u00edcones_recorte_e_aviso_v0_8_0",
       "target": "readme_genova_icon",
@@ -71318,7 +70828,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L141",
+      "source_location": "L153",
       "weight": 1.0,
       "source": "readme_a\u00e7\u00f5es_de_linha_\u00edcones_recorte_e_aviso_v0_8_0",
       "target": "readme_genova_image_cropper_novo",
@@ -71328,7 +70838,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L161",
+      "source_location": "L173",
       "weight": 1.0,
       "source": "readme_a\u00e7\u00f5es_de_linha_\u00edcones_recorte_e_aviso_v0_8_0",
       "target": "readme_genova_toast",
@@ -71338,7 +70848,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L224",
+      "source_location": "L236",
       "weight": 1.0,
       "source": "readme_verifica\u00e7\u00e3o_de_email_e_sess\u00e3o_v0_9_0",
       "target": "readme_avatar_padr\u00e3o_e_recorte_webp",
@@ -71348,7 +70858,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L215",
+      "source_location": "L227",
       "weight": 1.0,
       "source": "readme_verifica\u00e7\u00e3o_de_email_e_sess\u00e3o_v0_9_0",
       "target": "readme_cookies_criptografados",
@@ -71358,7 +70868,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L171",
+      "source_location": "L183",
       "weight": 1.0,
       "source": "readme_verifica\u00e7\u00e3o_de_email_e_sess\u00e3o_v0_9_0",
       "target": "readme_genovalv_server_novos_exports",
@@ -71368,7 +70878,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L230",
+      "source_location": "L242",
       "weight": 1.0,
       "source": "readme_verifica\u00e7\u00e3o_de_email_e_sess\u00e3o_v0_9_0",
       "target": "readme_teste_real_auth0",
@@ -71378,7 +70888,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L204",
+      "source_location": "L216",
       "weight": 1.0,
       "source": "readme_verifica\u00e7\u00e3o_de_email_e_sess\u00e3o_v0_9_0",
       "target": "readme_uso_renova\u00e7\u00e3o_de_sess\u00e3o",
@@ -71388,7 +70898,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L185",
+      "source_location": "L197",
       "weight": 1.0,
       "source": "readme_verifica\u00e7\u00e3o_de_email_e_sess\u00e3o_v0_9_0",
       "target": "readme_uso_verifica\u00e7\u00e3o_de_email",
@@ -82486,5 +81996,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "f5615a2578f5861ca0bab50878be33b09709486f"
+  "built_at_commit": "6e0f1662e9b3ca27f63173b53f499a4514773fcb"
 }
