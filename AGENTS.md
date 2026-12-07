@@ -88,3 +88,10 @@ Monorepo `npm workspaces` (`packages/*` e `playground`):
 ## Qualidade de Código
 
 - Ao implementar ou revisar código (specs/tasks), carregue e siga a skill `clean-code` (`~/.gemini/config/skills/clean-code/SKILL.md` ou `.agents/skills/clean-code/SKILL.md`).
+
+## Documentação obrigatória a cada feature ou correção
+
+- **Obrigatório** em toda feature ou bug fix: atualizar, no mesmo change, `README.md` (comportamento, comandos, rotas) e este `AGENTS.md` (invariantes, rotas/contratos novos, estrutura de testes). Sem isso a task não está concluída.
+- Rotas de menu/frontend e API pertencem a cada app (Admin, shell do ERP, módulos), nunca ao Shareds (que fica genérico: UI, tokens e contrato `MenuItem`). Registrar rotas novas no README do repo dono.
+- Gravar decisão/achado no MemoryGraph (`project:genovalv-app-shareds`).
+- Checklist pré-PR (`tasks.md`): README + AGENTS.md atualizados.
