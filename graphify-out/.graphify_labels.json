@@ -266,10 +266,8 @@
   "264": ".execute",
   "265": "is-trusted-verify-url.ts",
   "266": "build-verify-response.ts",
-  "267": "app-header.dto.ts",
   "268": "AdminShell",
   "269": "agent-revisor-lit.md",
-  "270": "Phase 4: User Story 2 - Cache de borda para ativos estáticos (Priority: P2)",
   "271": "BaseRefreshSessionUseCase",
   "272": "Implementation Strategy",
   "273": "GenovaAuthCardElement",
@@ -297,7 +295,6 @@
   "295": "setup-tasks.ps1",
   "296": "post-login.js",
   "297": "playwright.flow.config.ts",
-  "298": "money.ts",
   "299": "GenovaLocaleSelectorElement",
   "300": "GenovaMfaSelectorElement",
   "301": "Implementation Strategy",
@@ -313,7 +310,6 @@
   "311": "Answers to common questions",
   "312": "Slot de remote no ERP shell",
   "313": "Header com menu (inalterado)",
-  "314": "genova-image-cropper.ts",
   "315": "GenovaImageCropperElement",
   "316": "design.md",
   "317": "proposal.md",
@@ -323,7 +319,6 @@
   "321": "management-token-fixtures.ts",
   "322": "pagination.test.ts",
   "323": "GenovaFooterElement",
-  "324": "GenovaLocaleSelectorElement",
   "325": "GenovaMfaSelectorElement",
   "326": "where-things-stand.md",
   "327": "where-things-stand.md",
@@ -346,7 +341,5 @@
   "344": "design.md",
   "345": "proposal.md",
   "346": "Tabela de URLs servidas (host `erp`)",
-  "347": "http-fetch.dto.ts",
-  "348": "GenovaAuthCardElement",
-  "349": "BackchannelLogoutUseCase"
+  "348": "GenovaAuthCardElement"
 }
