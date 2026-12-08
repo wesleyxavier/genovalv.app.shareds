@@ -76,6 +76,7 @@ Monorepo `npm workspaces` (`packages/*` e `playground`):
 ## Do NOT
 
 - Não coloque dados de menu, rotas ou builders de menu de apps no `@genovalv/core`: o Shareds só exporta o contrato `MenuItem`/`MenuItemKind` e os tipos visuais `AppHeaderNav*`. Cada app (Admin, shell ERP) é dono do seu menu.
+- Contrato shell ↔ remotes (atributos, eventos, `postMessage` só de UI, sem token) vive no core (`remote-contract.*`, `remote-message.helpers`) e em `docs/remote-contract.md`; mudar o contrato exige atualizar os dois, o README e bump de versão.
 - Não adicione dependências de React, Vue, Angular, Next.js, Nuxt ou AnalogJS dentro de `New/Shareds/`.
 - Não acesse `window`, `document` ou `customElements` no escopo top-level de módulos.
 - Não duplique regras de validação, sanitização ou dicionários i18n fora de `@genovalv/core`.
