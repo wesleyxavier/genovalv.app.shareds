@@ -1,0 +1,58 @@
+# Remotes (10) e API Fiscal do E2E: build Docker, servidor estatico/Next, healthcheck. Incluido por docker-compose.e2e.yml.
+# Contexto de cada modulo sobrescrevivel por E2E_REMOTE_<ID>_CONTEXT. Portas internas = as do Dockerfile de cada modulo; nada e publicado no host.
+# O edge remove o prefixo /_remotes/<id>/ e espera remote-entry.js na raiz do upstream (web components).
+services:
+  registrations:
+    build: { context: "${E2E_REMOTE_REGISTRATIONS_CONTEXT:-../../../FrontEnd/genovalv.app.registrations}" }
+    healthcheck: { test: [CMD-SHELL, "wget -qO- http://127.0.0.1:80/ >/dev/null"], interval: 5s, timeout: 3s, retries: 40 }
+    networks: [e2e]
+
+  finance:
+    build: { context: "${E2E_REMOTE_FINANCE_CONTEXT:-../../../FrontEnd/genovalv.app.finance}" }
+    healthcheck: { test: [CMD-SHELL, "wget -qO- http://127.0.0.1:3105/ >/dev/null"], interval: 5s, timeout: 3s, retries: 40 }
+    networks: [e2e]
+
+  factoryfloor:
+    build: { context: "${E2E_REMOTE_FACTORYFLOOR_CONTEXT:-../../../FrontEnd/genovalv.app.factoryfloor}" }
+    healthcheck: { test: [CMD-SHELL, "wget -qO- http://127.0.0.1:3102/ >/dev/null"], interval: 5s, timeout: 3s, retries: 40 }
+    networks: [e2e]
+
+  sales:
+    build: { context: "${E2E_REMOTE_SALES_CONTEXT:-../../../FrontEnd/genovalv.app.sales}" }
+    healthcheck: { test: [CMD-SHELL, "wget -qO- http://127.0.0.1:3103/ >/dev/null"], interval: 5s, timeout: 3s, retries: 40 }
+    networks: [e2e]
+
+  purchasinginventory:
+    build: { context: "${E2E_REMOTE_PURCHASINGINVENTORY_CONTEXT:-../../../FrontEnd/genovalv.app.purchasinginventory}" }
+    healthcheck: { test: [CMD-SHELL, "wget -qO- http://127.0.0.1:80/ >/dev/null"], interval: 5s, timeout: 3s, retries: 40 }
+    networks: [e2e]
+
+  fiscal:
+    build: { context: "${E2E_REMOTE_FISCAL_CONTEXT:-../../../FrontEnd/genovalv.app.fiscal}" }
+    healthcheck: { test: [CMD-SHELL, "wget -qO- http://127.0.0.1:80/ >/dev/null"], interval: 5s, timeout: 3s, retries: 40 }
+    networks: [e2e]
+
+  transport:
+    build: { context: "${E2E_REMOTE_TRANSPORT_CONTEXT:-../../../FrontEnd/genovalv.app.transport}" }
+    healthcheck: { test: [CMD-SHELL, "wget -qO- http://127.0.0.1:80/ >/dev/null"], interval: 5s, timeout: 3s, retries: 40 }
+    networks: [e2e]
+
+  hr:
+    build: { context: "${E2E_REMOTE_HR_CONTEXT:-../../../FrontEnd/genovalv.app.hr}" }
+    healthcheck: { test: [CMD-SHELL, "wget -qO- http://127.0.0.1:80/ >/dev/null"], interval: 5s, timeout: 3s, retries: 40 }
+    networks: [e2e]
+
+  dashboards:
+    build: { context: "${E2E_REMOTE_DASHBOARDS_CONTEXT:-../../../FrontEnd/genovalv.app.dashboards}" }
+    healthcheck: { test: [CMD-SHELL, "wget -qO- http://127.0.0.1:3001/ >/dev/null"], interval: 5s, timeout: 3s, retries: 40 }
+    networks: [e2e]
+
+  reports:
+    build: { context: "${E2E_REMOTE_REPORTS_CONTEXT:-../../../FrontEnd/genovalv.app.reports}" }
+    healthcheck: { test: [CMD-SHELL, "wget -qO- http://127.0.0.1:3000/ >/dev/null"], interval: 5s, timeout: 3s, retries: 40 }
+    networks: [e2e]
+
+  fiscal-api:
+    build: { context: "${E2E_FISCAL_API_CONTEXT:-../../../Backend/genovalv.services.fiscal}" }
+    healthcheck: { test: [CMD-SHELL, "wget -qO- http://127.0.0.1:80/health >/dev/null"], interval: 5s, timeout: 3s, retries: 40 }
+    networks: [e2e]

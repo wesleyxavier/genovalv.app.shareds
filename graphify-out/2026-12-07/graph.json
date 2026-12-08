@@ -284,6 +284,16 @@
       "norm_label": "setup-tasks.ps1"
     },
     {
+      "label": "admin-enters-erp.spec.ts",
+      "file_type": "code",
+      "source_file": "e2e-flow/admin-enters-erp.spec.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "e2e_flow_admin_enters_erp_spec",
+      "community": 217,
+      "norm_label": "admin-enters-erp.spec.ts"
+    },
+    {
       "label": "data.ts",
       "file_type": "code",
       "source_file": "e2e-flow/data.ts",
@@ -360,7 +370,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "e2e_flow_fixtures_fixtures",
-      "community": 217,
+      "community": 90,
       "norm_label": "fixtures"
     },
     {
@@ -370,7 +380,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "e2e_flow_fixtures_test",
-      "community": 69,
+      "community": 217,
       "norm_label": "test"
     },
     {
@@ -450,7 +460,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "e2e_flow_pages_admin_company_form_page",
-      "community": 217,
+      "community": 282,
       "norm_label": "company-form.page.ts"
     },
     {
@@ -460,7 +470,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "e2e_flow_pages_admin_company_form_page_newcompany",
-      "community": 217,
+      "community": 282,
       "norm_label": "newcompany"
     },
     {
@@ -470,7 +480,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "e2e_flow_pages_admin_company_form_page_newmaster",
-      "community": 217,
+      "community": 282,
       "norm_label": "newmaster"
     },
     {
@@ -480,7 +490,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "e2e_flow_pages_admin_company_form_page_companyformpage",
-      "community": 217,
+      "community": 282,
       "norm_label": "companyformpage"
     },
     {
@@ -490,7 +500,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "e2e_flow_pages_admin_company_form_page_companyformpage_constructor",
-      "community": 217,
+      "community": 282,
       "norm_label": ".constructor()"
     },
     {
@@ -500,7 +510,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "e2e_flow_pages_admin_company_form_page_companyformpage_goto",
-      "community": 217,
+      "community": 282,
       "norm_label": ".goto()"
     },
     {
@@ -510,7 +520,7 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "e2e_flow_pages_admin_company_form_page_companyformpage_create",
-      "community": 217,
+      "community": 282,
       "norm_label": ".create()"
     },
     {
@@ -2446,7 +2456,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_refresh_session_usecase",
-      "community": 195,
+      "community": 3,
       "norm_label": "base-refresh-session.usecase.ts"
     },
     {
@@ -2456,7 +2466,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_refresh_session_usecase_baserefreshsessionusecase",
-      "community": 195,
+      "community": 3,
       "norm_label": "baserefreshsessionusecase"
     },
     {
@@ -2466,7 +2476,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_refresh_session_usecase_baserefreshsessionusecase_constructor",
-      "community": 195,
+      "community": 3,
       "norm_label": ".constructor()"
     },
     {
@@ -2476,7 +2486,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "packages_core_src_application_use_cases_base_refresh_session_usecase_baserefreshsessionusecase_refreshfromcookie",
-      "community": 195,
+      "community": 3,
       "norm_label": ".refreshfromcookie()"
     },
     {
@@ -2606,7 +2616,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_default_locale",
-      "community": 256,
+      "community": 35,
       "norm_label": "default-locale.ts"
     },
     {
@@ -2706,7 +2716,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_login_translations_login_translations",
-      "community": 256,
+      "community": 279,
       "norm_label": "login_translations"
     },
     {
@@ -2726,8 +2736,38 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_constants_mfa_guidance_map_mfa_guidance_map",
-      "community": 206,
+      "community": 35,
       "norm_label": "mfa_guidance_map"
+    },
+    {
+      "label": "remote-contract.constants.ts",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/constants/remote-contract.constants.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_constants_remote_contract_constants",
+      "community": 192,
+      "norm_label": "remote-contract.constants.ts"
+    },
+    {
+      "label": "GENOVA_REMOTE_ATTRIBUTES",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/constants/remote-contract.constants.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_constants_remote_contract_constants_genova_remote_attributes",
+      "community": 192,
+      "norm_label": "genova_remote_attributes"
+    },
+    {
+      "label": "GENOVA_REMOTE_EVENTS",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/constants/remote-contract.constants.ts",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_constants_remote_contract_constants_genova_remote_events",
+      "community": 192,
+      "norm_label": "genova_remote_events"
     },
     {
       "label": "admin-profile-role.dto.ts",
@@ -2816,7 +2856,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_entry_dto",
-      "community": 320,
+      "community": 276,
       "norm_label": "audit-log-entry.dto.ts"
     },
     {
@@ -2826,7 +2866,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_entry_dto_auditlogentry",
-      "community": 320,
+      "community": 276,
       "norm_label": "auditlogentry"
     },
     {
@@ -2836,7 +2876,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_input_dto",
-      "community": 320,
+      "community": 276,
       "norm_label": "audit-log-input.dto.ts"
     },
     {
@@ -2846,7 +2886,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_input_dto_auditloginput",
-      "community": 320,
+      "community": 276,
       "norm_label": "auditloginput"
     },
     {
@@ -2856,7 +2896,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_level_dto",
-      "community": 320,
+      "community": 276,
       "norm_label": "audit-log-level.dto.ts"
     },
     {
@@ -2866,7 +2906,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_audit_log_level_dto_auditloglevel",
-      "community": 320,
+      "community": 276,
       "norm_label": "auditloglevel"
     },
     {
@@ -3146,7 +3186,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_document_type_dto",
-      "community": 58,
+      "community": 253,
       "norm_label": "document-type.dto.ts"
     },
     {
@@ -3156,7 +3196,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_document_type_dto_documenttype",
-      "community": 58,
+      "community": 253,
       "norm_label": "documenttype"
     },
     {
@@ -3356,7 +3396,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_list_ui_dto",
-      "community": 51,
+      "community": 267,
       "norm_label": "list-ui.dto.ts"
     },
     {
@@ -3366,7 +3406,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_list_ui_dto_listfilteroption",
-      "community": 51,
+      "community": 267,
       "norm_label": "listfilteroption"
     },
     {
@@ -3376,7 +3416,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_list_ui_dto_listfilterconfig",
-      "community": 51,
+      "community": 267,
       "norm_label": "listfilterconfig"
     },
     {
@@ -3386,7 +3426,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_list_ui_dto_paginationsummary",
-      "community": 51,
+      "community": 267,
       "norm_label": "paginationsummary"
     },
     {
@@ -3436,7 +3476,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_field_name_dto",
-      "community": 35,
+      "community": 283,
       "norm_label": "login-field-name.dto.ts"
     },
     {
@@ -3446,7 +3486,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_field_name_dto_loginfieldname",
-      "community": 35,
+      "community": 283,
       "norm_label": "loginfieldname"
     },
     {
@@ -3506,7 +3546,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_submission_input_dto_loginsubmissioninput",
-      "community": 35,
+      "community": 283,
       "norm_label": "loginsubmissioninput"
     },
     {
@@ -3516,7 +3556,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_translation_key_dto",
-      "community": 35,
+      "community": 283,
       "norm_label": "login-translation-key.dto.ts"
     },
     {
@@ -3526,7 +3566,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_translation_key_dto_logintranslationkey",
-      "community": 35,
+      "community": 283,
       "norm_label": "logintranslationkey"
     },
     {
@@ -3536,7 +3576,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_validation_result_dto",
-      "community": 35,
+      "community": 283,
       "norm_label": "login-validation-result.dto.ts"
     },
     {
@@ -3546,7 +3586,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_login_validation_result_dto_loginvalidationresult",
-      "community": 35,
+      "community": 283,
       "norm_label": "loginvalidationresult"
     },
     {
@@ -3760,6 +3800,76 @@
       "norm_label": "profilescope"
     },
     {
+      "label": "remote-contract.dto.ts",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/dtos/remote-contract.dto.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_dtos_remote_contract_dto",
+      "community": 192,
+      "norm_label": "remote-contract.dto.ts"
+    },
+    {
+      "label": "GenovaRemoteKind",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/dtos/remote-contract.dto.ts",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_dtos_remote_contract_dto_genovaremotekind",
+      "community": 192,
+      "norm_label": "genovaremotekind"
+    },
+    {
+      "label": "GenovaRemoteTheme",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/dtos/remote-contract.dto.ts",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_dtos_remote_contract_dto_genovaremotetheme",
+      "community": 192,
+      "norm_label": "genovaremotetheme"
+    },
+    {
+      "label": "GenovaRemoteContext",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/dtos/remote-contract.dto.ts",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_dtos_remote_contract_dto_genovaremotecontext",
+      "community": 192,
+      "norm_label": "genovaremotecontext"
+    },
+    {
+      "label": "GenovaRemoteEventDetailMap",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/dtos/remote-contract.dto.ts",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_dtos_remote_contract_dto_genovaremoteeventdetailmap",
+      "community": 192,
+      "norm_label": "genovaremoteeventdetailmap"
+    },
+    {
+      "label": "GenovaRemoteEventName",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/dtos/remote-contract.dto.ts",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_dtos_remote_contract_dto_genovaremoteeventname",
+      "community": 192,
+      "norm_label": "genovaremoteeventname"
+    },
+    {
+      "label": "GenovaRemoteMessage",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/dtos/remote-contract.dto.ts",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_dtos_remote_contract_dto_genovaremotemessage",
+      "community": 192,
+      "norm_label": "genovaremotemessage"
+    },
+    {
       "label": "submission-state.dto.ts",
       "file_type": "code",
       "source_file": "packages/core/src/domain/dtos/submission-state.dto.ts",
@@ -3786,7 +3896,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_supported_locale_dto",
-      "community": 256,
+      "community": 35,
       "norm_label": "supported-locale.dto.ts"
     },
     {
@@ -3796,7 +3906,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_dtos_supported_locale_dto_supportedlocale",
-      "community": 256,
+      "community": 35,
       "norm_label": "supportedlocale"
     },
     {
@@ -4086,7 +4196,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_list_ui_helpers",
-      "community": 51,
+      "community": 267,
       "norm_label": "list-ui.helpers.ts"
     },
     {
@@ -4096,7 +4206,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_list_ui_helpers_computepaginationrange",
-      "community": 51,
+      "community": 267,
       "norm_label": "computepaginationrange()"
     },
     {
@@ -4106,7 +4216,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "packages_core_src_domain_helpers_list_ui_helpers_formatmaskedcpf",
-      "community": 51,
+      "community": 267,
       "norm_label": "formatmaskedcpf()"
     },
     {
@@ -4190,6 +4300,106 @@
       "norm_label": "clampuploadprogress()"
     },
     {
+      "label": "remote-message.helpers.ts",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_helpers_remote_message_helpers",
+      "community": 195,
+      "norm_label": "remote-message.helpers.ts"
+    },
+    {
+      "label": "EVENT_NAMES",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_helpers_remote_message_helpers_event_names",
+      "community": 195,
+      "norm_label": "event_names"
+    },
+    {
+      "label": "isPlainObject()",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_helpers_remote_message_helpers_isplainobject",
+      "community": 195,
+      "norm_label": "isplainobject()"
+    },
+    {
+      "label": "hasOnlyKeys()",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_helpers_remote_message_helpers_hasonlykeys",
+      "community": 195,
+      "norm_label": "hasonlykeys()"
+    },
+    {
+      "label": "isSafeRemotePath()",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_helpers_remote_message_helpers_issaferemotepath",
+      "community": 195,
+      "norm_label": "issaferemotepath()"
+    },
+    {
+      "label": "isValidDetail()",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_helpers_remote_message_helpers_isvaliddetail",
+      "community": 195,
+      "norm_label": "isvaliddetail()"
+    },
+    {
+      "label": "isGenovaRemoteMessage()",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L35",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_helpers_remote_message_helpers_isgenovaremotemessage",
+      "community": 195,
+      "norm_label": "isgenovaremotemessage()"
+    },
+    {
+      "label": "isAllowedRemoteOrigin()",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L42",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_helpers_remote_message_helpers_isallowedremoteorigin",
+      "community": 195,
+      "norm_label": "isallowedremoteorigin()"
+    },
+    {
+      "label": "genovaRemoteTagName()",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L47",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_helpers_remote_message_helpers_genovaremotetagname",
+      "community": 195,
+      "norm_label": "genovaremotetagname()"
+    },
+    {
+      "label": "genovaRemoteEntryUrl()",
+      "file_type": "code",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L52",
+      "_origin": "ast",
+      "id": "packages_core_src_domain_helpers_remote_message_helpers_genovaremoteentryurl",
+      "community": 195,
+      "norm_label": "genovaremoteentryurl()"
+    },
+    {
       "label": "resolve-effective-modules.ts",
       "file_type": "code",
       "source_file": "packages/core/src/domain/helpers/resolve-effective-modules.ts",
@@ -4216,7 +4426,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_i18n_create_translator",
-      "community": 256,
+      "community": 35,
       "norm_label": "create-translator.ts"
     },
     {
@@ -4236,7 +4446,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_i18n_resolve_supported_locale",
-      "community": 256,
+      "community": 35,
       "norm_label": "resolve-supported-locale.ts"
     },
     {
@@ -4256,7 +4466,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_iaudit_logger",
-      "community": 320,
+      "community": 276,
       "norm_label": "iaudit-logger.ts"
     },
     {
@@ -4476,7 +4686,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_irefresh_from_cookie_auth_use_case",
-      "community": 195,
+      "community": 3,
       "norm_label": "irefresh-from-cookie-auth-use-case.ts"
     },
     {
@@ -4486,7 +4696,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_irefresh_from_cookie_auth_use_case_irefreshfromcookieauthusecase",
-      "community": 195,
+      "community": 3,
       "norm_label": "irefreshfromcookieauthusecase"
     },
     {
@@ -4496,7 +4706,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "packages_core_src_domain_interfaces_irefresh_from_cookie_auth_use_case_irefreshfromcookieauthusecase_refreshfromcookie",
-      "community": 195,
+      "community": 3,
       "norm_label": ".refreshfromcookie()"
     },
     {
@@ -4506,7 +4716,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_app_setup_context",
-      "community": 321,
+      "community": 276,
       "norm_label": "app-setup-context.ts"
     },
     {
@@ -4516,7 +4726,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_app_setup_context_appsetupcontext",
-      "community": 321,
+      "community": 276,
       "norm_label": "appsetupcontext"
     },
     {
@@ -4526,7 +4736,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_app_setup_context_auth0usermetadatasnapshot",
-      "community": 321,
+      "community": 276,
       "norm_label": "auth0usermetadatasnapshot"
     },
     {
@@ -4616,7 +4826,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iaudit_log_reader",
-      "community": 320,
+      "community": 276,
       "norm_label": "iaudit-log-reader.ts"
     },
     {
@@ -4626,7 +4836,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iaudit_log_reader_iauditlogreader",
-      "community": 320,
+      "community": 276,
       "norm_label": "iauditlogreader"
     },
     {
@@ -4636,7 +4846,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iaudit_log_reader_iauditlogreader_listrecent",
-      "community": 320,
+      "community": 276,
       "norm_label": ".listrecent()"
     },
     {
@@ -4766,7 +4976,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_iauth0_gateway_iauth0gateway_getusermetadata",
-      "community": 321,
+      "community": 276,
       "norm_label": ".getusermetadata()"
     },
     {
@@ -5226,7 +5436,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_validate_app_setup_metadata",
-      "community": 321,
+      "community": 276,
       "norm_label": "validate-app-setup-metadata.ts"
     },
     {
@@ -5236,7 +5446,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_validate_app_setup_metadata_appsetupvalidationsuccess",
-      "community": 321,
+      "community": 276,
       "norm_label": "appsetupvalidationsuccess"
     },
     {
@@ -5246,7 +5456,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_validate_app_setup_metadata_appsetupvalidationfailure",
-      "community": 321,
+      "community": 276,
       "norm_label": "appsetupvalidationfailure"
     },
     {
@@ -5256,7 +5466,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_validate_app_setup_metadata_readstring",
-      "community": 321,
+      "community": 276,
       "norm_label": "readstring()"
     },
     {
@@ -5266,7 +5476,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_validate_app_setup_metadata_extractappsetupmetadata",
-      "community": 321,
+      "community": 276,
       "norm_label": "extractappsetupmetadata()"
     },
     {
@@ -5276,7 +5486,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "packages_core_src_domain_server_auth_validate_app_setup_metadata_validateappsetupmetadata",
-      "community": 321,
+      "community": 276,
       "norm_label": "validateappsetupmetadata()"
     },
     {
@@ -5326,7 +5536,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_extract_cnpj_root",
-      "community": 257,
+      "community": 51,
       "norm_label": "extract-cnpj-root.ts"
     },
     {
@@ -5336,7 +5546,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_extract_cnpj_root_extractcnpjroot",
-      "community": 257,
+      "community": 51,
       "norm_label": "extractcnpjroot()"
     },
     {
@@ -5426,7 +5636,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_get_mfa_guidance",
-      "community": 206,
+      "community": 35,
       "norm_label": "get-mfa-guidance.ts"
     },
     {
@@ -5636,7 +5846,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_validate_active_bindings",
-      "community": 257,
+      "community": 216,
       "norm_label": "validate-active-bindings.ts"
     },
     {
@@ -5646,7 +5856,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_core_src_domain_validators_validate_active_bindings_validateactivebindings",
-      "community": 257,
+      "community": 216,
       "norm_label": "validateactivebindings()"
     },
     {
@@ -5756,7 +5966,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_src_domain_value_objects_money",
-      "community": 283,
+      "community": 258,
       "norm_label": "money.ts"
     },
     {
@@ -5766,7 +5976,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_core_src_domain_value_objects_money_normalizemoneyinput",
-      "community": 283,
+      "community": 258,
       "norm_label": "normalizemoneyinput()"
     },
     {
@@ -5776,7 +5986,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "packages_core_src_domain_value_objects_money_money",
-      "community": 283,
+      "community": 258,
       "norm_label": "money"
     },
     {
@@ -5936,7 +6146,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_app_setup_validation_test",
-      "community": 321,
+      "community": 276,
       "norm_label": "app-setup-validation.test.ts"
     },
     {
@@ -5946,7 +6156,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_core_tests_app_setup_validation_test_basectx",
-      "community": 321,
+      "community": 276,
       "norm_label": "basectx"
     },
     {
@@ -6116,7 +6326,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_list_ui_test",
-      "community": 51,
+      "community": 267,
       "norm_label": "list-ui.test.ts"
     },
     {
@@ -6136,7 +6346,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_core_tests_money_test",
-      "community": 283,
+      "community": 258,
       "norm_label": "money.test.ts"
     },
     {
@@ -6188,6 +6398,36 @@
       "id": "packages_core_tests_post_login_action_test_binding",
       "community": 216,
       "norm_label": "binding()"
+    },
+    {
+      "label": "remote-contract.test.ts",
+      "file_type": "code",
+      "source_file": "packages/core/tests/remote-contract.test.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "packages_core_tests_remote_contract_test",
+      "community": 192,
+      "norm_label": "remote-contract.test.ts"
+    },
+    {
+      "label": "Unknown",
+      "file_type": "code",
+      "source_file": "packages/core/tests/remote-contract.test.ts",
+      "source_location": "L56",
+      "_origin": "ast",
+      "id": "packages_core_tests_remote_contract_test_unknown",
+      "community": 192,
+      "norm_label": "unknown"
+    },
+    {
+      "label": "remote-message.helpers.test.ts",
+      "file_type": "code",
+      "source_file": "packages/core/tests/remote-message.helpers.test.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "packages_core_tests_remote_message_helpers_test",
+      "community": 195,
+      "norm_label": "remote-message.helpers.test.ts"
     },
     {
       "label": "tsconfig.json",
@@ -6746,7 +6986,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_avatar_button_template",
-      "community": 174,
+      "community": 274,
       "norm_label": "avatar-button.template.ts"
     },
     {
@@ -6756,7 +6996,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_avatar_button_template_avatarbutton",
-      "community": 174,
+      "community": 274,
       "norm_label": "avatarbutton"
     },
     {
@@ -6776,7 +7016,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_avatar_drag",
-      "community": 174,
+      "community": 274,
       "norm_label": "avatar-drag.ts"
     },
     {
@@ -6786,7 +7026,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_avatar_drag_isfiledrag",
-      "community": 174,
+      "community": 274,
       "norm_label": "isfiledrag()"
     },
     {
@@ -6796,7 +7036,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_avatar_drag_isleaving",
-      "community": 174,
+      "community": 274,
       "norm_label": "isleaving()"
     },
     {
@@ -6806,7 +7046,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_avatar_drag_avatardragtarget",
-      "community": 174,
+      "community": 274,
       "norm_label": "avatardragtarget"
     },
     {
@@ -6816,7 +7056,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_avatar_drag_avatardraghandlers",
-      "community": 174,
+      "community": 274,
       "norm_label": "avatardraghandlers()"
     },
     {
@@ -6846,7 +7086,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_avatar_upload",
-      "community": 174,
+      "community": 248,
       "norm_label": "avatar-upload.ts"
     },
     {
@@ -6856,7 +7096,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_avatar_upload_uploadhost",
-      "community": 174,
+      "community": 248,
       "norm_label": "uploadhost"
     },
     {
@@ -6866,7 +7106,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_avatar_upload_uploadsettlecontroller",
-      "community": 174,
+      "community": 248,
       "norm_label": "uploadsettlecontroller"
     },
     {
@@ -6876,7 +7116,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_avatar_upload_uploadsettlecontroller_constructor",
-      "community": 174,
+      "community": 248,
       "norm_label": ".constructor()"
     },
     {
@@ -6886,7 +7126,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_avatar_upload_uploadsettlecontroller_hostupdated",
-      "community": 174,
+      "community": 248,
       "norm_label": ".hostupdated()"
     },
     {
@@ -6896,7 +7136,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_avatar_upload_uploadsettlecontroller_hostconnected",
-      "community": 174,
+      "community": 248,
       "norm_label": ".hostconnected()"
     },
     {
@@ -6906,7 +7146,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_avatar_upload_uploadsettlecontroller_hostdisconnected",
-      "community": 174,
+      "community": 248,
       "norm_label": ".hostdisconnected()"
     },
     {
@@ -6916,7 +7156,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_avatar_upload_uploadsettlecontroller_settle",
-      "community": 174,
+      "community": 248,
       "norm_label": ".settle()"
     },
     {
@@ -6926,7 +7166,7 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_avatar_upload_uploadsettlecontroller_clear",
-      "community": 174,
+      "community": 248,
       "norm_label": ".clear()"
     },
     {
@@ -7016,7 +7256,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_avatar_template_avatarface",
-      "community": 174,
+      "community": 274,
       "norm_label": "avatarface"
     },
     {
@@ -7066,7 +7306,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_crop_dialog_styles",
-      "community": 264,
+      "community": 220,
       "norm_label": "crop-dialog.styles.ts"
     },
     {
@@ -7076,7 +7316,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_crop_dialog_styles_cropdialogstyles",
-      "community": 264,
+      "community": 220,
       "norm_label": "cropdialogstyles"
     },
     {
@@ -7086,7 +7326,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_crop_dialog_template",
-      "community": 174,
+      "community": 281,
       "norm_label": "crop-dialog.template.ts"
     },
     {
@@ -7096,7 +7336,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_crop_dialog_template_pickerhandlers",
-      "community": 174,
+      "community": 281,
       "norm_label": "pickerhandlers"
     },
     {
@@ -7106,7 +7346,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_crop_dialog_template_renderpicker",
-      "community": 174,
+      "community": 281,
       "norm_label": "renderpicker()"
     },
     {
@@ -7116,7 +7356,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_genova_avatar_crop_dialog",
-      "community": 264,
+      "community": 220,
       "norm_label": "genova-avatar-crop-dialog.ts"
     },
     {
@@ -7126,7 +7366,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_genova_avatar_crop_dialog_reject_keys",
-      "community": 264,
+      "community": 220,
       "norm_label": "reject_keys"
     },
     {
@@ -7136,7 +7376,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_genova_avatar_crop_dialog_genovaavatarcropdialogelement",
-      "community": 174,
+      "community": 259,
       "norm_label": "genovaavatarcropdialogelement"
     },
     {
@@ -7146,7 +7386,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_genova_avatar_crop_dialog_ts_property",
-      "community": 174,
+      "community": 259,
       "norm_label": "property"
     },
     {
@@ -7156,7 +7396,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_genova_avatar_crop_dialog_genovaavatarcropdialogelement_dialog",
-      "community": 174,
+      "community": 259,
       "norm_label": ".dialog()"
     },
     {
@@ -7166,7 +7406,7 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_genova_avatar_crop_dialog_genovaavatarcropdialogelement_open",
-      "community": 174,
+      "community": 259,
       "norm_label": ".open()"
     },
     {
@@ -7176,7 +7416,7 @@
       "source_location": "L45",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_genova_avatar_crop_dialog_genovaavatarcropdialogelement_acceptfiles",
-      "community": 174,
+      "community": 259,
       "norm_label": ".acceptfiles()"
     },
     {
@@ -7186,7 +7426,7 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_genova_avatar_crop_dialog_genovaavatarcropdialogelement_close",
-      "community": 174,
+      "community": 259,
       "norm_label": ".close()"
     },
     {
@@ -7196,7 +7436,7 @@
       "source_location": "L59",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_genova_avatar_crop_dialog_genovaavatarcropdialogelement_confirm",
-      "community": 174,
+      "community": 259,
       "norm_label": ".confirm()"
     },
     {
@@ -7206,7 +7446,7 @@
       "source_location": "L73",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_genova_avatar_crop_dialog_genovaavatarcropdialogelement_updated",
-      "community": 264,
+      "community": 259,
       "norm_label": ".updated()"
     },
     {
@@ -7216,7 +7456,7 @@
       "source_location": "L77",
       "_origin": "ast",
       "id": "packages_elements_src_components_data_avatar_genova_avatar_crop_dialog_genovaavatarcropdialogelement_render",
-      "community": 174,
+      "community": 259,
       "norm_label": ".render()"
     },
     {
@@ -8506,7 +8746,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_editable",
-      "community": 192,
+      "community": 82,
       "norm_label": "genova-editable.ts"
     },
     {
@@ -8516,7 +8756,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_editable_genovaeditableelement",
-      "community": 192,
+      "community": 82,
       "norm_label": "genovaeditableelement"
     },
     {
@@ -8526,7 +8766,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_editable_ts_property",
-      "community": 192,
+      "community": 82,
       "norm_label": "property"
     },
     {
@@ -8536,7 +8776,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_editable_ts_state",
-      "community": 192,
+      "community": 82,
       "norm_label": "state"
     },
     {
@@ -8546,7 +8786,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_editable_genovaeditableelement_commit",
-      "community": 192,
+      "community": 82,
       "norm_label": ".commit()"
     },
     {
@@ -8556,7 +8796,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "packages_elements_src_components_forms_genova_editable_genovaeditableelement_render",
-      "community": 192,
+      "community": 82,
       "norm_label": ".render()"
     },
     {
@@ -8886,7 +9126,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_action_button_genovaactionbuttonelement",
-      "community": 323,
+      "community": 1,
       "norm_label": "genovaactionbuttonelement"
     },
     {
@@ -8896,7 +9136,7 @@
       "source_location": "L80",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_action_button_genovaactionbuttonelement_handleclick",
-      "community": 323,
+      "community": 1,
       "norm_label": ".handleclick()"
     },
     {
@@ -8906,7 +9146,7 @@
       "source_location": "L95",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_action_button_genovaactionbuttonelement_render",
-      "community": 323,
+      "community": 1,
       "norm_label": ".render()"
     },
     {
@@ -8956,7 +9196,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_auth_card",
-      "community": 348,
+      "community": 1,
       "norm_label": "genova-auth-card.ts"
     },
     {
@@ -8966,7 +9206,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_auth_card_genovaauthcardelement",
-      "community": 348,
+      "community": 1,
       "norm_label": "genovaauthcardelement"
     },
     {
@@ -8976,7 +9216,7 @@
       "source_location": "L125",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_auth_card_genovaauthcardelement_handlesupportclick",
-      "community": 348,
+      "community": 1,
       "norm_label": ".handlesupportclick()"
     },
     {
@@ -8986,7 +9226,7 @@
       "source_location": "L138",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_auth_card_genovaauthcardelement_render",
-      "community": 348,
+      "community": 1,
       "norm_label": ".render()"
     },
     {
@@ -8996,7 +9236,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_auth_shell",
-      "community": 348,
+      "community": 1,
       "norm_label": "genova-auth-shell.ts"
     },
     {
@@ -9006,7 +9246,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_auth_shell_genovaauthshellelement",
-      "community": 323,
+      "community": 1,
       "norm_label": "genovaauthshellelement"
     },
     {
@@ -9016,7 +9256,7 @@
       "source_location": "L200",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_auth_shell_genovaauthshellelement_render",
-      "community": 323,
+      "community": 1,
       "norm_label": ".render()"
     },
     {
@@ -9026,7 +9266,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_brand_logo",
-      "community": 348,
+      "community": 1,
       "norm_label": "genova-brand-logo.ts"
     },
     {
@@ -9036,7 +9276,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_brand_logo_rendergenovabrandsymbol",
-      "community": 348,
+      "community": 1,
       "norm_label": "rendergenovabrandsymbol()"
     },
     {
@@ -9046,7 +9286,7 @@
       "source_location": "L64",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_brand_logo_rendergenovacloudhorizontaldark",
-      "community": 348,
+      "community": 1,
       "norm_label": "rendergenovacloudhorizontaldark()"
     },
     {
@@ -9066,7 +9306,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_checkbox_genovacheckboxelement",
-      "community": 281,
+      "community": 1,
       "norm_label": "genovacheckboxelement"
     },
     {
@@ -9076,7 +9316,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_checkbox_genovacheckboxelement_constructor",
-      "community": 281,
+      "community": 1,
       "norm_label": ".constructor()"
     },
     {
@@ -9086,7 +9326,7 @@
       "source_location": "L62",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_checkbox_genovacheckboxelement_handlechange",
-      "community": 281,
+      "community": 1,
       "norm_label": ".handlechange()"
     },
     {
@@ -9096,7 +9336,7 @@
       "source_location": "L75",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_checkbox_genovacheckboxelement_render",
-      "community": 281,
+      "community": 1,
       "norm_label": ".render()"
     },
     {
@@ -9116,7 +9356,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_footer_genovafooterelement",
-      "community": 323,
+      "community": 1,
       "norm_label": "genovafooterelement"
     },
     {
@@ -9126,7 +9366,7 @@
       "source_location": "L66",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_footer_genovafooterelement_handlelinkclick",
-      "community": 323,
+      "community": 1,
       "norm_label": ".handlelinkclick()"
     },
     {
@@ -9136,7 +9376,7 @@
       "source_location": "L79",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_footer_genovafooterelement_render",
-      "community": 323,
+      "community": 1,
       "norm_label": ".render()"
     },
     {
@@ -9146,7 +9386,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_header_brand",
-      "community": 180,
+      "community": 19,
       "norm_label": "genova-header-brand.ts"
     },
     {
@@ -9156,7 +9396,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_header_brand_rendergenovaheaderlogo",
-      "community": 180,
+      "community": 19,
       "norm_label": "rendergenovaheaderlogo()"
     },
     {
@@ -9166,7 +9406,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_header",
-      "community": 348,
+      "community": 1,
       "norm_label": "genova-header.ts"
     },
     {
@@ -9176,7 +9416,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_header_genovaheaderelement",
-      "community": 348,
+      "community": 1,
       "norm_label": "genovaheaderelement"
     },
     {
@@ -9186,7 +9426,7 @@
       "source_location": "L100",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_header_genovaheaderelement_render",
-      "community": 348,
+      "community": 1,
       "norm_label": ".render()"
     },
     {
@@ -9496,7 +9736,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_mfa_selector_genovamfaselectorelement",
-      "community": 323,
+      "community": 1,
       "norm_label": "genovamfaselectorelement"
     },
     {
@@ -9506,7 +9746,7 @@
       "source_location": "L79",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_mfa_selector_genovamfaselectorelement_selectmethod",
-      "community": 323,
+      "community": 1,
       "norm_label": ".selectmethod()"
     },
     {
@@ -9516,7 +9756,7 @@
       "source_location": "L91",
       "_origin": "ast",
       "id": "packages_elements_src_components_genova_mfa_selector_genovamfaselectorelement_render",
-      "community": 323,
+      "community": 1,
       "norm_label": ".render()"
     },
     {
@@ -9536,7 +9776,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_gestures_cropview",
-      "community": 247,
+      "community": 264,
       "norm_label": "cropview"
     },
     {
@@ -9556,7 +9796,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_gestures_initial_view",
-      "community": 305,
+      "community": 264,
       "norm_label": "initial_view"
     },
     {
@@ -9616,7 +9856,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_session",
-      "community": 305,
+      "community": 264,
       "norm_label": "crop-session.ts"
     },
     {
@@ -9626,7 +9866,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_session_cropoutput",
-      "community": 305,
+      "community": 264,
       "norm_label": "cropoutput"
     },
     {
@@ -9636,7 +9876,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_session_cropsession",
-      "community": 247,
+      "community": 264,
       "norm_label": "cropsession"
     },
     {
@@ -9646,7 +9886,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_session_cropsession_constructor",
-      "community": 247,
+      "community": 264,
       "norm_label": ".constructor()"
     },
     {
@@ -9656,7 +9896,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_session_cropsession_hostdisconnected",
-      "community": 247,
+      "community": 264,
       "norm_label": ".hostdisconnected()"
     },
     {
@@ -9666,7 +9906,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_session_cropsession_reset",
-      "community": 247,
+      "community": 264,
       "norm_label": ".reset()"
     },
     {
@@ -9676,7 +9916,7 @@
       "source_location": "L47",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_session_cropsession_setview",
-      "community": 247,
+      "community": 264,
       "norm_label": ".setview()"
     },
     {
@@ -9686,7 +9926,7 @@
       "source_location": "L53",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_session_cropsession_load",
-      "community": 247,
+      "community": 264,
       "norm_label": ".load()"
     },
     {
@@ -9696,7 +9936,7 @@
       "source_location": "L72",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_session_cropsession_crop",
-      "community": 305,
+      "community": 264,
       "norm_label": ".crop()"
     },
     {
@@ -9706,7 +9946,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_stage_styles",
-      "community": 264,
+      "community": 220,
       "norm_label": "crop-stage.styles.ts"
     },
     {
@@ -9716,7 +9956,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_stage_styles_cropstagestyles",
-      "community": 264,
+      "community": 220,
       "norm_label": "cropstagestyles"
     },
     {
@@ -9726,7 +9966,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_stage_template",
-      "community": 264,
+      "community": 281,
       "norm_label": "crop-stage.template.ts"
     },
     {
@@ -9736,7 +9976,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_stage_template_translate",
-      "community": 174,
+      "community": 281,
       "norm_label": "translate"
     },
     {
@@ -9746,7 +9986,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_stage_template_stagehandlers",
-      "community": 264,
+      "community": 281,
       "norm_label": "stagehandlers"
     },
     {
@@ -9756,7 +9996,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_stage_template_stagelabels",
-      "community": 264,
+      "community": 281,
       "norm_label": "stagelabels"
     },
     {
@@ -9766,7 +10006,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_crop_crop_stage_template_renderstage",
-      "community": 264,
+      "community": 281,
       "norm_label": "renderstage()"
     },
     {
@@ -9876,7 +10116,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_genova_image_cropper_styles",
-      "community": 264,
+      "community": 220,
       "norm_label": "genova-image-cropper.styles.ts"
     },
     {
@@ -9886,7 +10126,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_genova_image_cropper_styles_imagecropperstyles",
-      "community": 264,
+      "community": 220,
       "norm_label": "imagecropperstyles"
     },
     {
@@ -9896,7 +10136,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_genova_image_cropper",
-      "community": 264,
+      "community": 220,
       "norm_label": "genova-image-cropper.ts"
     },
     {
@@ -9906,7 +10146,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_genova_image_cropper_reject_keys",
-      "community": 264,
+      "community": 220,
       "norm_label": "reject_keys"
     },
     {
@@ -9986,7 +10226,7 @@
       "source_location": "L62",
       "_origin": "ast",
       "id": "packages_elements_src_components_media_genova_image_cropper_genovaimagecropperelement_updated",
-      "community": 264,
+      "community": 315,
       "norm_label": ".updated()"
     },
     {
@@ -10006,7 +10246,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_app_header_genova_app_header_menu_styles",
-      "community": 180,
+      "community": 19,
       "norm_label": "genova-app-header-menu.styles.ts"
     },
     {
@@ -10016,7 +10256,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_app_header_genova_app_header_menu_styles_appheadermenustyles",
-      "community": 180,
+      "community": 19,
       "norm_label": "appheadermenustyles"
     },
     {
@@ -10256,7 +10496,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_app_header_genova_app_header_styles",
-      "community": 180,
+      "community": 19,
       "norm_label": "genova-app-header.styles.ts"
     },
     {
@@ -10266,7 +10506,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_app_header_genova_app_header_styles_appheaderlayoutstyles",
-      "community": 180,
+      "community": 19,
       "norm_label": "appheaderlayoutstyles"
     },
     {
@@ -10276,7 +10516,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_navigation_app_header_genova_app_header",
-      "community": 180,
+      "community": 19,
       "norm_label": "genova-app-header.ts"
     },
     {
@@ -10736,7 +10976,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_tooltip",
-      "community": 173,
+      "community": 286,
       "norm_label": "genova-tooltip.ts"
     },
     {
@@ -10746,7 +10986,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_tooltip_genovatooltipelement",
-      "community": 173,
+      "community": 286,
       "norm_label": "genovatooltipelement"
     },
     {
@@ -10756,7 +10996,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_tooltip_ts_property",
-      "community": 173,
+      "community": 286,
       "norm_label": "property"
     },
     {
@@ -10766,7 +11006,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_tooltip_ts_state",
-      "community": 173,
+      "community": 286,
       "norm_label": "state"
     },
     {
@@ -10776,7 +11016,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "packages_elements_src_components_overlays_genova_tooltip_genovatooltipelement_render",
-      "community": 173,
+      "community": 286,
       "norm_label": ".render()"
     },
     {
@@ -10786,7 +11026,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_box",
-      "community": 173,
+      "community": 49,
       "norm_label": "genova-box.ts"
     },
     {
@@ -10826,7 +11066,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_control_box",
-      "community": 173,
+      "community": 1,
       "norm_label": "genova-control-box.ts"
     },
     {
@@ -10836,7 +11076,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_control_box_genovacontrolboxelement",
-      "community": 248,
+      "community": 1,
       "norm_label": "genovacontrolboxelement"
     },
     {
@@ -10846,7 +11086,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_control_box_ts_property",
-      "community": 248,
+      "community": 1,
       "norm_label": "property"
     },
     {
@@ -10856,7 +11096,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_control_box_genovacontrolboxelement_render",
-      "community": 248,
+      "community": 1,
       "norm_label": ".render()"
     },
     {
@@ -10866,7 +11106,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_divider",
-      "community": 173,
+      "community": 49,
       "norm_label": "genova-divider.ts"
     },
     {
@@ -10876,7 +11116,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_divider_genovadividerelement",
-      "community": 274,
+      "community": 49,
       "norm_label": "genovadividerelement"
     },
     {
@@ -10886,7 +11126,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_divider_ts_property",
-      "community": 274,
+      "community": 49,
       "norm_label": "property"
     },
     {
@@ -10896,7 +11136,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_divider_genovadividerelement_render",
-      "community": 274,
+      "community": 49,
       "norm_label": ".render()"
     },
     {
@@ -10906,7 +11146,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_heading",
-      "community": 173,
+      "community": 49,
       "norm_label": "genova-heading.ts"
     },
     {
@@ -10916,7 +11156,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_heading_genovaheadingelement",
-      "community": 285,
+      "community": 49,
       "norm_label": "genovaheadingelement"
     },
     {
@@ -10926,7 +11166,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_heading_ts_property",
-      "community": 285,
+      "community": 49,
       "norm_label": "property"
     },
     {
@@ -10936,7 +11176,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_heading_genovaheadingelement_render",
-      "community": 285,
+      "community": 49,
       "norm_label": ".render()"
     },
     {
@@ -11016,7 +11256,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_image",
-      "community": 173,
+      "community": 15,
       "norm_label": "genova-image.ts"
     },
     {
@@ -11066,7 +11306,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_pseudo_box",
-      "community": 173,
+      "community": 1,
       "norm_label": "genova-pseudo-box.ts"
     },
     {
@@ -11076,7 +11316,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_pseudo_box_genovapseudoboxelement",
-      "community": 286,
+      "community": 1,
       "norm_label": "genovapseudoboxelement"
     },
     {
@@ -11086,7 +11326,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_pseudo_box_ts_property",
-      "community": 286,
+      "community": 1,
       "norm_label": "property"
     },
     {
@@ -11096,7 +11336,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "packages_elements_src_components_primitives_genova_pseudo_box_genovapseudoboxelement_render",
-      "community": 286,
+      "community": 1,
       "norm_label": ".render()"
     },
     {
@@ -11566,7 +11806,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_src_styles_etapa1_base_css",
-      "community": 173,
+      "community": 82,
       "norm_label": "etapa1-base.css.ts"
     },
     {
@@ -11576,7 +11816,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_elements_src_styles_etapa1_base_css_etapa1basestyles",
-      "community": 173,
+      "community": 82,
       "norm_label": "etapa1basestyles"
     },
     {
@@ -12176,7 +12416,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_elements_tests_elements_ssr_test",
-      "community": 323,
+      "community": 1,
       "norm_label": "elements.ssr.test.ts"
     },
     {
@@ -12986,7 +13226,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_evaluate_email_verified",
-      "community": 220,
+      "community": 276,
       "norm_label": "evaluate-email-verified.ts"
     },
     {
@@ -12996,7 +13236,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_evaluate_email_verified_evaluateemailverified",
-      "community": 220,
+      "community": 276,
       "norm_label": "evaluateemailverified()"
     },
     {
@@ -13006,7 +13246,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_oauth_callback_usecase",
-      "community": 220,
+      "community": 276,
       "norm_label": "oauth-callback.usecase.ts"
     },
     {
@@ -13016,7 +13256,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_oauth_callback_usecase_oauthcallbackusecase",
-      "community": 220,
+      "community": 276,
       "norm_label": "oauthcallbackusecase"
     },
     {
@@ -13026,7 +13266,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_oauth_callback_usecase_oauthcallbackusecase_constructor",
-      "community": 220,
+      "community": 276,
       "norm_label": ".constructor()"
     },
     {
@@ -13046,7 +13286,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_password_login_usecase",
-      "community": 220,
+      "community": 276,
       "norm_label": "password-login.usecase.ts"
     },
     {
@@ -13056,7 +13296,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_password_login_usecase_passwordloginusecase",
-      "community": 220,
+      "community": 276,
       "norm_label": "passwordloginusecase"
     },
     {
@@ -13066,7 +13306,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_password_login_usecase_passwordloginusecase_constructor",
-      "community": 220,
+      "community": 276,
       "norm_label": ".constructor()"
     },
     {
@@ -13206,7 +13446,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_resolve_post_login_usecase",
-      "community": 220,
+      "community": 276,
       "norm_label": "resolve-post-login.usecase.ts"
     },
     {
@@ -13216,7 +13456,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_resolve_post_login_usecase_resolvepostloginusecase",
-      "community": 220,
+      "community": 276,
       "norm_label": "resolvepostloginusecase"
     },
     {
@@ -13226,7 +13466,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_resolve_post_login_usecase_resolvepostloginusecase_constructor",
-      "community": 220,
+      "community": 276,
       "norm_label": ".constructor()"
     },
     {
@@ -13246,7 +13486,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_verify_app_setup_login",
-      "community": 220,
+      "community": 276,
       "norm_label": "verify-app-setup-login.ts"
     },
     {
@@ -13256,7 +13496,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "packages_server_src_application_use_cases_auth_verify_app_setup_login_verifyappsetuplogin",
-      "community": 220,
+      "community": 276,
       "norm_label": "verifyappsetuplogin()"
     },
     {
@@ -13346,7 +13586,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_server_src_domain_constants_auth_cookie_constants_auth0_password_realm_grant",
-      "community": 193,
+      "community": 189,
       "norm_label": "auth0_password_realm_grant"
     },
     {
@@ -13356,7 +13596,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_domain_constants_shared_auth_audit_actions",
-      "community": 220,
+      "community": 276,
       "norm_label": "shared-auth-audit-actions.ts"
     },
     {
@@ -13366,7 +13606,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_domain_constants_shared_auth_audit_actions_shared_auth_audit_actions",
-      "community": 220,
+      "community": 276,
       "norm_label": "shared_auth_audit_actions"
     },
     {
@@ -13386,7 +13626,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway",
-      "community": 193,
+      "community": 180,
       "norm_label": "auth0.gateway.ts"
     },
     {
@@ -13406,7 +13646,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_constructor",
-      "community": 193,
+      "community": 180,
       "norm_label": ".constructor()"
     },
     {
@@ -13486,7 +13726,7 @@
       "source_location": "L62",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_auth0_gateway_auth0gateway_createmanagementuser",
-      "community": 193,
+      "community": 180,
       "norm_label": ".createmanagementuser()"
     },
     {
@@ -13556,7 +13796,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_build_management_user_body",
-      "community": 193,
+      "community": 180,
       "norm_label": "build-management-user-body.ts"
     },
     {
@@ -13566,7 +13806,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_build_management_user_body_buildmanagementuserbody",
-      "community": 193,
+      "community": 180,
       "norm_label": "buildmanagementuserbody()"
     },
     {
@@ -13636,7 +13876,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_management_token_cache",
-      "community": 193,
+      "community": 180,
       "norm_label": "management-token-cache.ts"
     },
     {
@@ -13646,7 +13886,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokenresult",
-      "community": 193,
+      "community": 180,
       "norm_label": "managementtokenresult"
     },
     {
@@ -13656,7 +13896,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache",
-      "community": 193,
+      "community": 180,
       "norm_label": "managementtokencache"
     },
     {
@@ -13666,7 +13906,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache_constructor",
-      "community": 193,
+      "community": 180,
       "norm_label": ".constructor()"
     },
     {
@@ -13676,7 +13916,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache_get",
-      "community": 193,
+      "community": 180,
       "norm_label": ".get()"
     },
     {
@@ -13686,7 +13926,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache_refresh",
-      "community": 193,
+      "community": 180,
       "norm_label": ".refresh()"
     },
     {
@@ -13696,7 +13936,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_management_token_cache_managementtokencache_store",
-      "community": 193,
+      "community": 180,
       "norm_label": ".store()"
     },
     {
@@ -13706,7 +13946,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_post_auth0_json",
-      "community": 193,
+      "community": 180,
       "norm_label": "post-auth0-json.ts"
     },
     {
@@ -13716,7 +13956,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_post_auth0_json_postauth0json",
-      "community": 193,
+      "community": 180,
       "norm_label": "postauth0json()"
     },
     {
@@ -13726,7 +13966,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_request_management_token",
-      "community": 193,
+      "community": 180,
       "norm_label": "request-management-token.ts"
     },
     {
@@ -13736,7 +13976,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_request_management_token_issuedmanagementtoken",
-      "community": 193,
+      "community": 180,
       "norm_label": "issuedmanagementtoken"
     },
     {
@@ -13746,7 +13986,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_request_management_token_requestmanagementtoken",
-      "community": 193,
+      "community": 180,
       "norm_label": "requestmanagementtoken()"
     },
     {
@@ -13756,7 +13996,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_resolve_auth0_base_url",
-      "community": 193,
+      "community": 180,
       "norm_label": "resolve-auth0-base-url.ts"
     },
     {
@@ -13766,7 +14006,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_auth0_resolve_auth0_base_url_resolveauth0baseurl",
-      "community": 193,
+      "community": 180,
       "norm_label": "resolveauth0baseurl()"
     },
     {
@@ -13816,7 +14056,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_config_auth0_gateway_config",
-      "community": 193,
+      "community": 180,
       "norm_label": "auth0-gateway-config.ts"
     },
     {
@@ -13826,7 +14066,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_src_infrastructure_config_auth0_gateway_config_auth0gatewayconfig",
-      "community": 193,
+      "community": 180,
       "norm_label": "auth0gatewayconfig"
     },
     {
@@ -14116,7 +14356,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_tests_auth_usecases_test",
-      "community": 220,
+      "community": 276,
       "norm_label": "auth-usecases.test.ts"
     },
     {
@@ -14156,7 +14396,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_tests_email_verify_usecases_test",
-      "community": 220,
+      "community": 276,
       "norm_label": "email-verify-usecases.test.ts"
     },
     {
@@ -14186,7 +14426,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_tests_management_token_cache_test",
-      "community": 193,
+      "community": 285,
       "norm_label": "management-token-cache.test.ts"
     },
     {
@@ -14196,7 +14436,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_tests_management_token_failures_test",
-      "community": 193,
+      "community": 285,
       "norm_label": "management-token-failures.test.ts"
     },
     {
@@ -14206,7 +14446,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_tests_management_token_fixtures",
-      "community": 193,
+      "community": 285,
       "norm_label": "management-token-fixtures.ts"
     },
     {
@@ -14216,7 +14456,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "packages_server_tests_management_token_fixtures_config",
-      "community": 193,
+      "community": 285,
       "norm_label": "config"
     },
     {
@@ -14226,7 +14466,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "packages_server_tests_management_token_fixtures_ok",
-      "community": 193,
+      "community": 285,
       "norm_label": "ok()"
     },
     {
@@ -14236,7 +14476,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "packages_server_tests_management_token_fixtures_issued",
-      "community": 193,
+      "community": 285,
       "norm_label": "issued()"
     },
     {
@@ -14246,7 +14486,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "packages_server_tests_management_token_fixtures_setup",
-      "community": 193,
+      "community": 285,
       "norm_label": "setup()"
     },
     {
@@ -14256,7 +14496,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_tests_password_login_tokenset_test",
-      "community": 220,
+      "community": 276,
       "norm_label": "password-login-tokenset.test.ts"
     },
     {
@@ -14346,7 +14586,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "packages_server_tests_verify_app_setup_login_test",
-      "community": 220,
+      "community": 276,
       "norm_label": "verify-app-setup-login.test.ts"
     },
     {
@@ -14356,7 +14596,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "packages_server_tests_verify_app_setup_login_test_expected",
-      "community": 220,
+      "community": 276,
       "norm_label": "expected"
     },
     {
@@ -14366,7 +14606,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "packages_server_tests_verify_app_setup_login_test_makeauth0",
-      "community": 220,
+      "community": 276,
       "norm_label": "makeauth0()"
     },
     {
@@ -14716,7 +14956,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "playground_e2e_table_and_avatar_spec",
-      "community": 193,
+      "community": 247,
       "norm_label": "table-and-avatar.spec.ts"
     },
     {
@@ -14726,7 +14966,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "playground_e2e_table_and_avatar_spec_story",
-      "community": 193,
+      "community": 247,
       "norm_label": "story()"
     },
     {
@@ -14736,7 +14976,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "playground_e2e_table_and_avatar_spec_list",
-      "community": 193,
+      "community": 247,
       "norm_label": "list"
     },
     {
@@ -14746,7 +14986,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "playground_e2e_table_and_avatar_spec_sorting",
-      "community": 193,
+      "community": 247,
       "norm_label": "sorting"
     },
     {
@@ -14756,7 +14996,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "playground_e2e_table_and_avatar_spec_states",
-      "community": 193,
+      "community": 247,
       "norm_label": "states"
     },
     {
@@ -14766,7 +15006,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "playground_e2e_table_and_avatar_spec_photo",
-      "community": 193,
+      "community": 247,
       "norm_label": "photo"
     },
     {
@@ -14776,7 +15016,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "playground_e2e_table_and_avatar_spec_record",
-      "community": 193,
+      "community": 247,
       "norm_label": "record()"
     },
     {
@@ -14786,7 +15026,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "playground_e2e_table_and_avatar_spec_press",
-      "community": 193,
+      "community": 247,
       "norm_label": "press()"
     },
     {
@@ -14796,7 +15036,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "playground_e2e_table_and_avatar_spec_hasoverflow",
-      "community": 193,
+      "community": 247,
       "norm_label": "hasoverflow()"
     },
     {
@@ -14806,7 +15046,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "playground_e2e_table_and_avatar_spec_openphotodialog",
-      "community": 193,
+      "community": 247,
       "norm_label": "openphotodialog()"
     },
     {
@@ -22413,7 +22653,7 @@
       "label": "Qualidade de C\u00f3digo",
       "file_type": "document",
       "source_file": "AGENTS.md",
-      "source_location": "L88",
+      "source_location": "L89",
       "_origin": "ast",
       "id": "agents_qualidade_de_c\u00f3digo",
       "community": 57,
@@ -22423,7 +22663,7 @@
       "label": "Documenta\u00e7\u00e3o obrigat\u00f3ria a cada feature ou corre\u00e7\u00e3o",
       "file_type": "document",
       "source_file": "AGENTS.md",
-      "source_location": "L92",
+      "source_location": "L93",
       "_origin": "ast",
       "id": "agents_documenta\u00e7\u00e3o_obrigat\u00f3ria_a_cada_feature_ou_corre\u00e7\u00e3o",
       "community": 57,
@@ -22450,14 +22690,14 @@
       "norm_label": "genova shareds (`new/shareds`)"
     },
     {
-      "label": "Pacotes (`v0.11.0`)",
+      "label": "Pacotes (`v0.12.0`)",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "readme_pacotes_v0_11_0",
+      "id": "readme_pacotes_v0_12_0",
       "community": 157,
-      "norm_label": "pacotes (`v0.11.0`)"
+      "norm_label": "pacotes (`v0.12.0`)"
     },
     {
       "label": "Reaproveitamento do Management token (`Auth0Gateway`)",
@@ -22470,10 +22710,20 @@
       "norm_label": "reaproveitamento do management token (`auth0gateway`)"
     },
     {
-      "label": "Menu: Shareds s\u00f3 tem o contrato (v0.11.0)",
+      "label": "Contrato shell \u2194 remotes (v0.12.0)",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L22",
+      "_origin": "ast",
+      "id": "readme_contrato_shell_remotes_v0_12_0",
+      "community": 157,
+      "norm_label": "contrato shell \u2194 remotes (v0.12.0)"
+    },
+    {
+      "label": "Menu: Shareds s\u00f3 tem o contrato (v0.11.0)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L26",
       "_origin": "ast",
       "id": "readme_menu_shareds_s\u00f3_tem_o_contrato_v0_11_0",
       "community": 157,
@@ -22483,7 +22733,7 @@
       "label": "Treegrid e E2E de onboarding (v0.10.0)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L37",
+      "source_location": "L41",
       "_origin": "ast",
       "id": "readme_treegrid_e_e2e_de_onboarding_v0_10_0",
       "community": 157,
@@ -22493,7 +22743,7 @@
       "label": "Sess\u00e3o, verifica\u00e7\u00e3o de e-mail e avatar (v0.9.0)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L42",
+      "source_location": "L46",
       "_origin": "ast",
       "id": "readme_sess\u00e3o_verifica\u00e7\u00e3o_de_e_mail_e_avatar_v0_9_0",
       "community": 157,
@@ -22503,7 +22753,7 @@
       "label": "Tabela, pagina\u00e7\u00e3o e avatar (v0.7.0)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L50",
+      "source_location": "L54",
       "_origin": "ast",
       "id": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
       "community": 157,
@@ -22513,7 +22763,7 @@
       "label": "`<genova-table>`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L59",
+      "source_location": "L63",
       "_origin": "ast",
       "id": "readme_genova_table",
       "community": 157,
@@ -22523,7 +22773,7 @@
       "label": "`<genova-pagination>`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L88",
+      "source_location": "L92",
       "_origin": "ast",
       "id": "readme_genova_pagination",
       "community": 157,
@@ -22533,7 +22783,7 @@
       "label": "`<genova-avatar>`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L98",
+      "source_location": "L102",
       "_origin": "ast",
       "id": "readme_genova_avatar",
       "community": 157,
@@ -22543,7 +22793,7 @@
       "label": "`<genova-app-header>`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L128",
+      "source_location": "L132",
       "_origin": "ast",
       "id": "readme_genova_app_header",
       "community": 157,
@@ -22553,7 +22803,7 @@
       "label": "A\u00e7\u00f5es de linha, \u00edcones, recorte e aviso (v0.8.0)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L134",
+      "source_location": "L138",
       "_origin": "ast",
       "id": "readme_a\u00e7\u00f5es_de_linha_\u00edcones_recorte_e_aviso_v0_8_0",
       "community": 157,
@@ -22563,7 +22813,7 @@
       "label": "A\u00e7\u00f5es de linha do `<genova-table>`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L139",
+      "source_location": "L143",
       "_origin": "ast",
       "id": "readme_a\u00e7\u00f5es_de_linha_do_genova_table",
       "community": 157,
@@ -22573,7 +22823,7 @@
       "label": "`<genova-icon>`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L147",
+      "source_location": "L151",
       "_origin": "ast",
       "id": "readme_genova_icon",
       "community": 157,
@@ -22583,7 +22833,7 @@
       "label": "`<genova-image-cropper>` (novo)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L153",
+      "source_location": "L157",
       "_origin": "ast",
       "id": "readme_genova_image_cropper_novo",
       "community": 157,
@@ -22593,7 +22843,7 @@
       "label": "`<genova-toast>`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L173",
+      "source_location": "L177",
       "_origin": "ast",
       "id": "readme_genova_toast",
       "community": 157,
@@ -22603,7 +22853,7 @@
       "label": "Verifica\u00e7\u00e3o de email e sess\u00e3o (v0.9.0)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L178",
+      "source_location": "L182",
       "_origin": "ast",
       "id": "readme_verifica\u00e7\u00e3o_de_email_e_sess\u00e3o_v0_9_0",
       "community": 157,
@@ -22613,7 +22863,7 @@
       "label": "`@genovalv/server` \u2014 novos exports",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L183",
+      "source_location": "L187",
       "_origin": "ast",
       "id": "readme_genovalv_server_novos_exports",
       "community": 157,
@@ -22623,7 +22873,7 @@
       "label": "Uso \u2014 Verifica\u00e7\u00e3o de email",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L197",
+      "source_location": "L201",
       "_origin": "ast",
       "id": "readme_uso_verifica\u00e7\u00e3o_de_email",
       "community": 157,
@@ -22633,7 +22883,7 @@
       "label": "Uso \u2014 Renova\u00e7\u00e3o de sess\u00e3o",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L216",
+      "source_location": "L220",
       "_origin": "ast",
       "id": "readme_uso_renova\u00e7\u00e3o_de_sess\u00e3o",
       "community": 157,
@@ -22643,7 +22893,7 @@
       "label": "Cookies criptografados",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L227",
+      "source_location": "L231",
       "_origin": "ast",
       "id": "readme_cookies_criptografados",
       "community": 157,
@@ -22653,7 +22903,7 @@
       "label": "Avatar padr\u00e3o e recorte WebP",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L236",
+      "source_location": "L240",
       "_origin": "ast",
       "id": "readme_avatar_padr\u00e3o_e_recorte_webp",
       "community": 157,
@@ -22663,7 +22913,7 @@
       "label": "Teste real Auth0",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L242",
+      "source_location": "L246",
       "_origin": "ast",
       "id": "readme_teste_real_auth0",
       "community": 157,
@@ -22673,7 +22923,7 @@
       "label": "Comandos",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L252",
+      "source_location": "L256",
       "_origin": "ast",
       "id": "readme_comandos",
       "community": 157,
@@ -22683,7 +22933,7 @@
       "label": "Proxy de borda local (simula\u00e7\u00e3o Cloudflare)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L268",
+      "source_location": "L272",
       "_origin": "ast",
       "id": "readme_proxy_de_borda_local_simula\u00e7\u00e3o_cloudflare",
       "community": 157,
@@ -22693,11 +22943,101 @@
       "label": "E2E do fluxo de onboarding (spec 019)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L304",
+      "source_location": "L308",
       "_origin": "ast",
       "id": "readme_e2e_do_fluxo_de_onboarding_spec_019",
       "community": 157,
       "norm_label": "e2e do fluxo de onboarding (spec 019)"
+    },
+    {
+      "label": "remote-contract.md",
+      "file_type": "document",
+      "source_file": "docs/remote-contract.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_remote_contract",
+      "community": 157,
+      "norm_label": "remote-contract.md"
+    },
+    {
+      "label": "Contrato shell \u2194 remotes",
+      "file_type": "document",
+      "source_file": "docs/remote-contract.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_remote_contract_contrato_shell_remotes",
+      "community": 157,
+      "norm_label": "contrato shell \u2194 remotes"
+    },
+    {
+      "label": "Remotes e transporte",
+      "file_type": "document",
+      "source_file": "docs/remote-contract.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "docs_remote_contract_remotes_e_transporte",
+      "community": 157,
+      "norm_label": "remotes e transporte"
+    },
+    {
+      "label": "Atributos de entrada (web component)",
+      "file_type": "document",
+      "source_file": "docs/remote-contract.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "docs_remote_contract_atributos_de_entrada_web_component",
+      "community": 157,
+      "norm_label": "atributos de entrada (web component)"
+    },
+    {
+      "label": "`tenant-id` n\u00e3o \u00e9 confi\u00e1vel",
+      "file_type": "document",
+      "source_file": "docs/remote-contract.md",
+      "source_location": "L32",
+      "_origin": "ast",
+      "id": "docs_remote_contract_tenant_id_n\u00e3o_\u00e9_confi\u00e1vel",
+      "community": 157,
+      "norm_label": "`tenant-id` nao e confiavel"
+    },
+    {
+      "label": "Eventos de sa\u00edda",
+      "file_type": "document",
+      "source_file": "docs/remote-contract.md",
+      "source_location": "L36",
+      "_origin": "ast",
+      "id": "docs_remote_contract_eventos_de_sa\u00edda",
+      "community": 157,
+      "norm_label": "eventos de saida"
+    },
+    {
+      "label": "iframe: same-origin, cookie HttpOnly, postMessage",
+      "file_type": "document",
+      "source_file": "docs/remote-contract.md",
+      "source_location": "L47",
+      "_origin": "ast",
+      "id": "docs_remote_contract_iframe_same_origin_cookie_httponly_postmessage",
+      "community": 157,
+      "norm_label": "iframe: same-origin, cookie httponly, postmessage"
+    },
+    {
+      "label": "Carregamento e falha",
+      "file_type": "document",
+      "source_file": "docs/remote-contract.md",
+      "source_location": "L62",
+      "_origin": "ast",
+      "id": "docs_remote_contract_carregamento_e_falha",
+      "community": 157,
+      "norm_label": "carregamento e falha"
+    },
+    {
+      "label": "Fora deste contrato",
+      "file_type": "document",
+      "source_file": "docs/remote-contract.md",
+      "source_location": "L68",
+      "_origin": "ast",
+      "id": "docs_remote_contract_fora_deste_contrato",
+      "community": 157,
+      "norm_label": "fora deste contrato"
     },
     {
       "label": "concept.md",
@@ -23703,7 +24043,7 @@
       "label": "Capabilities",
       "file_type": "document",
       "source_file": "openspec/changes/platform-remote-contract/proposal.md",
-      "source_location": "L15",
+      "source_location": "L16",
       "_origin": "ast",
       "id": "openspec_changes_platform_remote_contract_proposal_capabilities",
       "community": 317,
@@ -23713,7 +24053,7 @@
       "label": "New Capabilities",
       "file_type": "document",
       "source_file": "openspec/changes/platform-remote-contract/proposal.md",
-      "source_location": "L17",
+      "source_location": "L18",
       "_origin": "ast",
       "id": "openspec_changes_platform_remote_contract_proposal_new_capabilities",
       "community": 317,
@@ -23723,7 +24063,7 @@
       "label": "Modified Capabilities",
       "file_type": "document",
       "source_file": "openspec/changes/platform-remote-contract/proposal.md",
-      "source_location": "L20",
+      "source_location": "L21",
       "_origin": "ast",
       "id": "openspec_changes_platform_remote_contract_proposal_modified_capabilities",
       "community": 317,
@@ -23733,7 +24073,7 @@
       "label": "Impact",
       "file_type": "document",
       "source_file": "openspec/changes/platform-remote-contract/proposal.md",
-      "source_location": "L23",
+      "source_location": "L24",
       "_origin": "ast",
       "id": "openspec_changes_platform_remote_contract_proposal_impact",
       "community": 317,
@@ -23850,10 +24190,20 @@
       "norm_label": "scenario: navegacao atravessa shadow dom"
     },
     {
-      "label": "Scenario: Evento fora do contrato",
+      "label": "Scenario: Path de navega\u00e7\u00e3o inseguro",
       "file_type": "document",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
       "source_location": "L36",
+      "_origin": "ast",
+      "id": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_path_de_navega\u00e7\u00e3o_inseguro",
+      "community": 30,
+      "norm_label": "scenario: path de navegacao inseguro"
+    },
+    {
+      "label": "Scenario: Evento fora do contrato",
+      "file_type": "document",
+      "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
+      "source_location": "L40",
       "_origin": "ast",
       "id": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_evento_fora_do_contrato",
       "community": 30,
@@ -23863,7 +24213,7 @@
       "label": "Requirement: iframe same-origin com cookie HttpOnly",
       "file_type": "document",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L40",
+      "source_location": "L44",
       "_origin": "ast",
       "id": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_iframe_same_origin_com_cookie_httponly",
       "community": 30,
@@ -23873,7 +24223,7 @@
       "label": "Scenario: Sandbox incompleto",
       "file_type": "document",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L43",
+      "source_location": "L47",
       "_origin": "ast",
       "id": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_sandbox_incompleto",
       "community": 30,
@@ -23883,7 +24233,7 @@
       "label": "Requirement: postMessage apenas de UI com origin validado",
       "file_type": "document",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L47",
+      "source_location": "L51",
       "_origin": "ast",
       "id": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_postmessage_apenas_de_ui_com_origin_validado",
       "community": 30,
@@ -23893,7 +24243,7 @@
       "label": "Scenario: Mensagem v\u00e1lida de origem permitida",
       "file_type": "document",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L50",
+      "source_location": "L54",
       "_origin": "ast",
       "id": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_mensagem_v\u00e1lida_de_origem_permitida",
       "community": 30,
@@ -23903,7 +24253,7 @@
       "label": "Scenario: Origem n\u00e3o permitida",
       "file_type": "document",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L54",
+      "source_location": "L58",
       "_origin": "ast",
       "id": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_origem_n\u00e3o_permitida",
       "community": 30,
@@ -23913,7 +24263,7 @@
       "label": "Scenario: Payload fora do contrato",
       "file_type": "document",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L58",
+      "source_location": "L62",
       "_origin": "ast",
       "id": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_payload_fora_do_contrato",
       "community": 30,
@@ -23923,17 +24273,37 @@
       "label": "Scenario: Mensagem com campo extra de credencial",
       "file_type": "document",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L62",
+      "source_location": "L66",
       "_origin": "ast",
       "id": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_mensagem_com_campo_extra_de_credencial",
       "community": 30,
       "norm_label": "scenario: mensagem com campo extra de credencial"
     },
     {
+      "label": "Requirement: Conven\u00e7\u00e3o de entrada e timeout",
+      "file_type": "document",
+      "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
+      "source_location": "L70",
+      "_origin": "ast",
+      "id": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_conven\u00e7\u00e3o_de_entrada_e_timeout",
+      "community": 30,
+      "norm_label": "requirement: convencao de entrada e timeout"
+    },
+    {
+      "label": "Scenario: Deriva\u00e7\u00e3o por id",
+      "file_type": "document",
+      "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
+      "source_location": "L73",
+      "_origin": "ast",
+      "id": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_deriva\u00e7\u00e3o_por_id",
+      "community": 30,
+      "norm_label": "scenario: derivacao por id"
+    },
+    {
       "label": "Requirement: Lazy load por rota",
       "file_type": "document",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L66",
+      "source_location": "L77",
       "_origin": "ast",
       "id": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_lazy_load_por_rota",
       "community": 30,
@@ -23943,7 +24313,7 @@
       "label": "Scenario: Rota de outro m\u00f3dulo",
       "file_type": "document",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L69",
+      "source_location": "L80",
       "_origin": "ast",
       "id": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_rota_de_outro_m\u00f3dulo",
       "community": 30,
@@ -23953,7 +24323,7 @@
       "label": "Requirement: Isolamento de falha do remote",
       "file_type": "document",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L73",
+      "source_location": "L84",
       "_origin": "ast",
       "id": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_isolamento_de_falha_do_remote",
       "community": 30,
@@ -23963,7 +24333,7 @@
       "label": "Scenario: Bundle indispon\u00edvel",
       "file_type": "document",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L76",
+      "source_location": "L87",
       "_origin": "ast",
       "id": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_bundle_indispon\u00edvel",
       "community": 30,
@@ -23973,7 +24343,7 @@
       "label": "Requirement: Documenta\u00e7\u00e3o normativa do contrato",
       "file_type": "document",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L80",
+      "source_location": "L91",
       "_origin": "ast",
       "id": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_documenta\u00e7\u00e3o_normativa_do_contrato",
       "community": 30,
@@ -23983,7 +24353,7 @@
       "label": "Scenario: Doc publicado",
       "file_type": "document",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L83",
+      "source_location": "L94",
       "_origin": "ast",
       "id": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_doc_publicado",
       "community": 30,
@@ -23993,7 +24363,7 @@
       "label": "Requirement: Passo E2E admin no ERP com tenant da matriz",
       "file_type": "document",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L87",
+      "source_location": "L98",
       "_origin": "ast",
       "id": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_passo_e2e_admin_no_erp_com_tenant_da_matriz",
       "community": 30,
@@ -24003,7 +24373,7 @@
       "label": "Scenario: Passo registrado",
       "file_type": "document",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L90",
+      "source_location": "L101",
       "_origin": "ast",
       "id": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_passo_registrado",
       "community": 30,
@@ -27036,7 +27406,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_data_model_data_model_proxy_de_borda_local",
-      "community": 259,
+      "community": 105,
       "norm_label": "data model: proxy de borda local"
     },
     {
@@ -27046,7 +27416,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_data_model_regra_de_borda_edgerule",
-      "community": 259,
+      "community": 105,
       "norm_label": "regra de borda (edgerule)"
     },
     {
@@ -27056,7 +27426,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_data_model_origem_origin",
-      "community": 259,
+      "community": 105,
       "norm_label": "origem (origin)"
     },
     {
@@ -27066,7 +27436,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_data_model_certificado_local_localcertificate",
-      "community": 259,
+      "community": 105,
       "norm_label": "certificado local (localcertificate)"
     },
     {
@@ -27076,7 +27446,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_data_model_cache_de_borda",
-      "community": 259,
+      "community": 105,
       "norm_label": "cache de borda"
     },
     {
@@ -27086,7 +27456,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_data_model_vari\u00e1veis_de_configura\u00e7\u00e3o",
-      "community": 259,
+      "community": 105,
       "norm_label": "variaveis de configuracao"
     },
     {
@@ -27376,7 +27746,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_research",
-      "community": 105,
+      "community": 27,
       "norm_label": "research.md"
     },
     {
@@ -27546,7 +27916,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_spec_user_scenarios_testing_mandatory",
-      "community": 267,
+      "community": 95,
       "norm_label": "user scenarios & testing *(mandatory)*"
     },
     {
@@ -27556,7 +27926,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_spec_user_story_1_acesso_https_local_com_headers_de_borda_priority_p1",
-      "community": 267,
+      "community": 95,
       "norm_label": "user story 1 - acesso https local com headers de borda (priority: p1)"
     },
     {
@@ -27566,7 +27936,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_spec_user_story_2_cache_de_borda_para_ativos_est\u00e1ticos_priority_p2",
-      "community": 267,
+      "community": 95,
       "norm_label": "user story 2 - cache de borda para ativos estaticos (priority: p2)"
     },
     {
@@ -27576,7 +27946,7 @@
       "source_location": "L45",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_spec_user_story_3_rate_limiting_e_waf_b\u00e1sico_priority_p3",
-      "community": 267,
+      "community": 95,
       "norm_label": "user story 3 - rate limiting e waf basico (priority: p3)"
     },
     {
@@ -27586,7 +27956,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_spec_user_story_4_apps_erp_e_factoryfloor_atr\u00e1s_da_borda_priority_p2",
-      "community": 267,
+      "community": 95,
       "norm_label": "user story 4 - apps erp e factoryfloor atras da borda (priority: p2)"
     },
     {
@@ -27596,7 +27966,7 @@
       "source_location": "L78",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_spec_edge_cases",
-      "community": 267,
+      "community": 95,
       "norm_label": "edge cases"
     },
     {
@@ -27726,7 +28096,7 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_tasks_phase_2_foundational_blocking_prerequisites",
-      "community": 2,
+      "community": 299,
       "norm_label": "phase 2: foundational (blocking prerequisites)"
     },
     {
@@ -27736,7 +28106,7 @@
       "source_location": "L56",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_tasks_tests_escrever_primeiro_devem_falhar",
-      "community": 2,
+      "community": 299,
       "norm_label": "tests (escrever primeiro, devem falhar)"
     },
     {
@@ -27746,7 +28116,7 @@
       "source_location": "L62",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_tasks_implementation",
-      "community": 2,
+      "community": 299,
       "norm_label": "implementation"
     },
     {
@@ -27756,7 +28126,7 @@
       "source_location": "L71",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_tasks_2_1_commit_group_foundational",
-      "community": 2,
+      "community": 299,
       "norm_label": "2.1 commit group \u2014 foundational"
     },
     {
@@ -27766,7 +28136,7 @@
       "source_location": "L79",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_tasks_phase_3_user_story_1_acesso_https_local_com_headers_de_borda_priority_p1_mvp",
-      "community": 2,
+      "community": 300,
       "norm_label": "phase 3: user story 1 - acesso https local com headers de borda (priority: p1) \ud83c\udfaf mvp"
     },
     {
@@ -27776,7 +28146,7 @@
       "source_location": "L85",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_tasks_tests_for_user_story_1_escrever_primeiro_devem_falhar",
-      "community": 2,
+      "community": 300,
       "norm_label": "tests for user story 1 (escrever primeiro, devem falhar) \u26a0\ufe0f"
     },
     {
@@ -27786,7 +28156,7 @@
       "source_location": "L92",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_tasks_implementation_for_user_story_1",
-      "community": 2,
+      "community": 300,
       "norm_label": "implementation for user story 1"
     },
     {
@@ -27796,7 +28166,7 @@
       "source_location": "L99",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_tasks_3_1_commit_group_us1",
-      "community": 2,
+      "community": 300,
       "norm_label": "3.1 commit group \u2014 us1"
     },
     {
@@ -27806,7 +28176,7 @@
       "source_location": "L107",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_tasks_phase_4_user_story_2_cache_de_borda_para_ativos_est\u00e1ticos_priority_p2",
-      "community": 2,
+      "community": 301,
       "norm_label": "phase 4: user story 2 - cache de borda para ativos estaticos (priority: p2)"
     },
     {
@@ -27816,7 +28186,7 @@
       "source_location": "L113",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_tasks_tests_for_user_story_2_escrever_primeiro_devem_falhar",
-      "community": 2,
+      "community": 301,
       "norm_label": "tests for user story 2 (escrever primeiro, devem falhar) \u26a0\ufe0f"
     },
     {
@@ -27826,7 +28196,7 @@
       "source_location": "L118",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_tasks_implementation_for_user_story_2",
-      "community": 2,
+      "community": 301,
       "norm_label": "implementation for user story 2"
     },
     {
@@ -27836,7 +28206,7 @@
       "source_location": "L124",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_tasks_4_1_commit_group_us2",
-      "community": 2,
+      "community": 301,
       "norm_label": "4.1 commit group \u2014 us2"
     },
     {
@@ -27886,7 +28256,7 @@
       "source_location": "L158",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_tasks_phase_6_user_story_4_apps_erp_e_factoryfloor_atr\u00e1s_da_borda_priority_p2",
-      "community": 2,
+      "community": 314,
       "norm_label": "phase 6: user story 4 - apps erp e factoryfloor atras da borda (priority: p2)"
     },
     {
@@ -27896,7 +28266,7 @@
       "source_location": "L164",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_tasks_tests_for_user_story_4_escrever_primeiro_devem_falhar",
-      "community": 2,
+      "community": 314,
       "norm_label": "tests for user story 4 (escrever primeiro, devem falhar) \u26a0\ufe0f"
     },
     {
@@ -27906,7 +28276,7 @@
       "source_location": "L170",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_tasks_implementation_for_user_story_4",
-      "community": 2,
+      "community": 314,
       "norm_label": "implementation for user story 4"
     },
     {
@@ -27916,7 +28286,7 @@
       "source_location": "L177",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_tasks_6_1_commit_group_us4",
-      "community": 2,
+      "community": 314,
       "norm_label": "6.1 commit group \u2014 us4"
     },
     {
@@ -28006,7 +28376,7 @@
       "source_location": "L248",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_tasks_implementation_strategy",
-      "community": 2,
+      "community": 320,
       "norm_label": "implementation strategy"
     },
     {
@@ -28016,7 +28386,7 @@
       "source_location": "L250",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_tasks_mvp_first_us1",
-      "community": 2,
+      "community": 320,
       "norm_label": "mvp first (us1)"
     },
     {
@@ -28026,7 +28396,7 @@
       "source_location": "L254",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_tasks_incremental_delivery",
-      "community": 2,
+      "community": 320,
       "norm_label": "incremental delivery"
     },
     {
@@ -28036,7 +28406,7 @@
       "source_location": "L258",
       "_origin": "ast",
       "id": "specs_002_cloudflare_edge_proxy_tasks_cross_repo",
-      "community": 2,
+      "community": 320,
       "norm_label": "cross-repo"
     },
     {
@@ -32076,7 +32446,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "specs_016_shared_profile_and_admin_data_ui_checklists_requirements_specification_quality_checklist_grade_com_a\u00e7\u00f5es_\u00edcones_recorte_de_imagem_e_aviso_com_t\u00edtulo",
-      "community": 282,
+      "community": 96,
       "norm_label": "specification quality checklist: grade com acoes, icones, recorte de imagem e aviso com titulo"
     },
     {
@@ -32086,7 +32456,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "specs_016_shared_profile_and_admin_data_ui_checklists_requirements_content_quality",
-      "community": 282,
+      "community": 96,
       "norm_label": "content quality"
     },
     {
@@ -32096,7 +32466,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "specs_016_shared_profile_and_admin_data_ui_checklists_requirements_requirement_completeness",
-      "community": 282,
+      "community": 96,
       "norm_label": "requirement completeness"
     },
     {
@@ -32106,7 +32476,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "specs_016_shared_profile_and_admin_data_ui_checklists_requirements_feature_readiness",
-      "community": 282,
+      "community": 96,
       "norm_label": "feature readiness"
     },
     {
@@ -32116,7 +32486,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "specs_016_shared_profile_and_admin_data_ui_checklists_requirements_notes",
-      "community": 282,
+      "community": 96,
       "norm_label": "notes"
     },
     {
@@ -32126,7 +32496,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "specs_016_shared_profile_and_admin_data_ui_contracts_shared_elements_0_8",
-      "community": 96,
+      "community": 179,
       "norm_label": "shared-elements-0.8.md"
     },
     {
@@ -34749,6 +35119,28 @@
       "weight": 1.0,
       "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovaia_new_shareds_worktrees_005_shared_storybook_specify_scripts_powershell_create_new_feature_get_branchname",
       "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genovaia_new_shareds_worktrees_005_shared_storybook_specify_scripts_powershell_create_new_feature_convertto_cleanbranchname",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "e2e-flow/admin-enters-erp.spec.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "e2e_flow_admin_enters_erp_spec",
+      "target": "e2e_flow_fixtures",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "e2e-flow/admin-enters-erp.spec.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "e2e_flow_admin_enters_erp_spec",
+      "target": "e2e_flow_fixtures_test",
       "confidence_score": 1.0
     },
     {
@@ -39511,6 +39903,81 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/constants/remote-contract.constants.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_constants_remote_contract_constants",
+      "target": "packages_core_src_domain_constants_remote_contract_constants_genova_remote_attributes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/constants/remote-contract.constants.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_constants_remote_contract_constants",
+      "target": "packages_core_src_domain_constants_remote_contract_constants_genova_remote_events",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_helpers_remote_message_helpers",
+      "target": "packages_core_src_domain_constants_remote_contract_constants",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "re_exports",
+      "context": "export",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/exports/application-and-ui.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "packages_core_src_exports_application_and_ui",
+      "target": "packages_core_src_domain_constants_remote_contract_constants",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/tests/remote-contract.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_core_tests_remote_contract_test",
+      "target": "packages_core_src_domain_constants_remote_contract_constants_genova_remote_attributes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_helpers_remote_message_helpers",
+      "target": "packages_core_src_domain_constants_remote_contract_constants_genova_remote_events",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/tests/remote-contract.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_core_tests_remote_contract_test",
+      "target": "packages_core_src_domain_constants_remote_contract_constants_genova_remote_events",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "packages/core/src/domain/dtos/admin-profile-role.dto.ts",
       "source_location": "L1",
       "weight": 1.0,
@@ -41799,6 +42266,17 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/dtos/remote-contract.dto.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_dtos_remote_contract_dto",
+      "target": "packages_core_src_domain_dtos_menu_dto",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "re_exports",
       "context": "export",
       "confidence": "EXTRACTED",
@@ -41807,6 +42285,17 @@
       "weight": 1.0,
       "source": "packages_core_src_exports_application_and_ui",
       "target": "packages_core_src_domain_dtos_menu_dto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/dtos/remote-contract.dto.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_dtos_remote_contract_dto",
+      "target": "packages_core_src_domain_dtos_menu_dto_menuitemkind",
       "confidence_score": 1.0
     },
     {
@@ -42191,6 +42680,176 @@
       "weight": 1.0,
       "source": "packages_core_src_exports_foundation",
       "target": "packages_core_src_domain_dtos_profile_scope_dto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/dtos/remote-contract.dto.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_dtos_remote_contract_dto",
+      "target": "packages_core_src_domain_dtos_remote_contract_dto_genovaremotecontext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/dtos/remote-contract.dto.ts",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_dtos_remote_contract_dto",
+      "target": "packages_core_src_domain_dtos_remote_contract_dto_genovaremoteeventdetailmap",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/dtos/remote-contract.dto.ts",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_dtos_remote_contract_dto",
+      "target": "packages_core_src_domain_dtos_remote_contract_dto_genovaremoteeventname",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/dtos/remote-contract.dto.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_dtos_remote_contract_dto",
+      "target": "packages_core_src_domain_dtos_remote_contract_dto_genovaremotekind",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/dtos/remote-contract.dto.ts",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_dtos_remote_contract_dto",
+      "target": "packages_core_src_domain_dtos_remote_contract_dto_genovaremotemessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/dtos/remote-contract.dto.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_dtos_remote_contract_dto",
+      "target": "packages_core_src_domain_dtos_remote_contract_dto_genovaremotetheme",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/dtos/remote-contract.dto.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_dtos_remote_contract_dto",
+      "target": "packages_core_src_domain_dtos_supported_locale_dto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/dtos/remote-contract.dto.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_dtos_remote_contract_dto",
+      "target": "packages_core_src_domain_dtos_supported_locale_dto_supportedlocale",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_helpers_remote_message_helpers",
+      "target": "packages_core_src_domain_dtos_remote_contract_dto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "re_exports",
+      "context": "export",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/exports/application-and-ui.ts",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "packages_core_src_exports_application_and_ui",
+      "target": "packages_core_src_domain_dtos_remote_contract_dto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/tests/remote-contract.test.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "packages_core_tests_remote_contract_test",
+      "target": "packages_core_src_domain_dtos_remote_contract_dto_genovaremotekind",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/dtos/remote-contract.dto.ts",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_dtos_remote_contract_dto_genovaremotecontext",
+      "target": "packages_core_src_domain_dtos_supported_locale_dto_supportedlocale",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/tests/remote-contract.test.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "packages_core_tests_remote_contract_test",
+      "target": "packages_core_src_domain_dtos_remote_contract_dto_genovaremotecontext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/tests/remote-contract.test.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "packages_core_tests_remote_contract_test",
+      "target": "packages_core_src_domain_dtos_remote_contract_dto_genovaremoteeventdetailmap",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_helpers_remote_message_helpers",
+      "target": "packages_core_src_domain_dtos_remote_contract_dto_genovaremotemessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/tests/remote-contract.test.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "packages_core_tests_remote_contract_test",
+      "target": "packages_core_src_domain_dtos_remote_contract_dto_genovaremotemessage",
       "confidence_score": 1.0
     },
     {
@@ -43646,6 +44305,239 @@
       "weight": 1.0,
       "source": "packages_core_tests_photo_crop_test",
       "target": "packages_core_src_domain_helpers_photo_crop_helpers_clampuploadprogress",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_helpers_remote_message_helpers",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_event_names",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_helpers_remote_message_helpers",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_genovaremoteentryurl",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_helpers_remote_message_helpers",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_genovaremotetagname",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_helpers_remote_message_helpers",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_hasonlykeys",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_helpers_remote_message_helpers",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_isallowedremoteorigin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_helpers_remote_message_helpers",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_isgenovaremotemessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_helpers_remote_message_helpers",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_isplainobject",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_helpers_remote_message_helpers",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_issaferemotepath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_helpers_remote_message_helpers",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_isvaliddetail",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "re_exports",
+      "context": "export",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/exports/application-and-ui.ts",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "packages_core_src_exports_application_and_ui",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_helpers_remote_message_helpers_isgenovaremotemessage",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_event_names"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_helpers_remote_message_helpers_isgenovaremotemessage",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_isplainobject",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_helpers_remote_message_helpers_isvaliddetail",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_isplainobject",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_helpers_remote_message_helpers_isgenovaremotemessage",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_hasonlykeys",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_helpers_remote_message_helpers_isvaliddetail",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_hasonlykeys",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_helpers_remote_message_helpers_isvaliddetail",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_issaferemotepath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/tests/remote-message.helpers.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_core_tests_remote_message_helpers_test",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_issaferemotepath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/src/domain/helpers/remote-message.helpers.ts",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "packages_core_src_domain_helpers_remote_message_helpers_isgenovaremotemessage",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_isvaliddetail",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/tests/remote-message.helpers.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_core_tests_remote_message_helpers_test",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_isgenovaremotemessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/tests/remote-message.helpers.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_core_tests_remote_message_helpers_test",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_isallowedremoteorigin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/tests/remote-message.helpers.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_core_tests_remote_message_helpers_test",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_genovaremotetagname",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/tests/remote-message.helpers.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_core_tests_remote_message_helpers_test",
+      "target": "packages_core_src_domain_helpers_remote_message_helpers_genovaremoteentryurl",
       "confidence_score": 1.0
     },
     {
@@ -47094,6 +47986,28 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/tests/remote-contract.test.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "packages_core_tests_remote_contract_test",
+      "target": "packages_core_src_exports_application_and_ui",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/tests/remote-message.helpers.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "packages_core_tests_remote_message_helpers_test",
+      "target": "packages_core_src_exports_application_and_ui",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "re_exports",
       "context": "export",
       "confidence": "EXTRACTED",
@@ -47476,6 +48390,16 @@
       "weight": 1.0,
       "source": "packages_core_tests_post_login_action_test",
       "target": "packages_core_tests_post_login_action_test_createapi",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/core/tests/remote-contract.test.ts",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "packages_core_tests_remote_contract_test",
+      "target": "packages_core_tests_remote_contract_test_unknown",
       "confidence_score": 1.0
     },
     {
@@ -70588,7 +71512,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "AGENTS.md",
-      "source_location": "L92",
+      "source_location": "L93",
       "weight": 1.0,
       "source": "agents_agents_md_new_shareds_genovalv_shareds",
       "target": "agents_documenta\u00e7\u00e3o_obrigat\u00f3ria_a_cada_feature_ou_corre\u00e7\u00e3o",
@@ -70608,7 +71532,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "AGENTS.md",
-      "source_location": "L88",
+      "source_location": "L89",
       "weight": 1.0,
       "source": "agents_agents_md_new_shareds_genovalv_shareds",
       "target": "agents_qualidade_de_c\u00f3digo",
@@ -70645,6 +71569,16 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "readme",
+      "target": "docs_remote_contract",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
@@ -70658,7 +71592,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L134",
+      "source_location": "L138",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_a\u00e7\u00f5es_de_linha_\u00edcones_recorte_e_aviso_v0_8_0",
@@ -70668,7 +71602,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L252",
+      "source_location": "L256",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_comandos",
@@ -70678,7 +71612,17 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L304",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "readme_genova_shareds_new_shareds",
+      "target": "readme_contrato_shell_remotes_v0_12_0",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L308",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_e2e_do_fluxo_de_onboarding_spec_019",
@@ -70688,7 +71632,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L22",
+      "source_location": "L26",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_menu_shareds_s\u00f3_tem_o_contrato_v0_11_0",
@@ -70701,14 +71645,14 @@
       "source_location": "L5",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
-      "target": "readme_pacotes_v0_11_0",
+      "target": "readme_pacotes_v0_12_0",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L268",
+      "source_location": "L272",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_proxy_de_borda_local_simula\u00e7\u00e3o_cloudflare",
@@ -70718,7 +71662,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L42",
+      "source_location": "L46",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_sess\u00e3o_verifica\u00e7\u00e3o_de_e_mail_e_avatar_v0_9_0",
@@ -70728,7 +71672,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L50",
+      "source_location": "L54",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
@@ -70738,7 +71682,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L37",
+      "source_location": "L41",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_treegrid_e_e2e_de_onboarding_v0_10_0",
@@ -70748,7 +71692,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L178",
+      "source_location": "L182",
       "weight": 1.0,
       "source": "readme_genova_shareds_new_shareds",
       "target": "readme_verifica\u00e7\u00e3o_de_email_e_sess\u00e3o_v0_9_0",
@@ -70760,7 +71704,7 @@
       "source_file": "README.md",
       "source_location": "L13",
       "weight": 1.0,
-      "source": "readme_pacotes_v0_11_0",
+      "source": "readme_pacotes_v0_12_0",
       "target": "readme_reaproveitamento_do_management_token_auth0gateway",
       "confidence_score": 1.0
     },
@@ -70768,7 +71712,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L128",
+      "source_location": "L132",
       "weight": 1.0,
       "source": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
       "target": "readme_genova_app_header",
@@ -70778,7 +71722,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L98",
+      "source_location": "L102",
       "weight": 1.0,
       "source": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
       "target": "readme_genova_avatar",
@@ -70788,7 +71732,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L88",
+      "source_location": "L92",
       "weight": 1.0,
       "source": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
       "target": "readme_genova_pagination",
@@ -70798,7 +71742,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L59",
+      "source_location": "L63",
       "weight": 1.0,
       "source": "readme_tabela_pagina\u00e7\u00e3o_e_avatar_v0_7_0",
       "target": "readme_genova_table",
@@ -70808,7 +71752,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L139",
+      "source_location": "L143",
       "weight": 1.0,
       "source": "readme_a\u00e7\u00f5es_de_linha_\u00edcones_recorte_e_aviso_v0_8_0",
       "target": "readme_a\u00e7\u00f5es_de_linha_do_genova_table",
@@ -70818,7 +71762,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L147",
+      "source_location": "L151",
       "weight": 1.0,
       "source": "readme_a\u00e7\u00f5es_de_linha_\u00edcones_recorte_e_aviso_v0_8_0",
       "target": "readme_genova_icon",
@@ -70828,7 +71772,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L153",
+      "source_location": "L157",
       "weight": 1.0,
       "source": "readme_a\u00e7\u00f5es_de_linha_\u00edcones_recorte_e_aviso_v0_8_0",
       "target": "readme_genova_image_cropper_novo",
@@ -70838,7 +71782,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L173",
+      "source_location": "L177",
       "weight": 1.0,
       "source": "readme_a\u00e7\u00f5es_de_linha_\u00edcones_recorte_e_aviso_v0_8_0",
       "target": "readme_genova_toast",
@@ -70848,7 +71792,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L236",
+      "source_location": "L240",
       "weight": 1.0,
       "source": "readme_verifica\u00e7\u00e3o_de_email_e_sess\u00e3o_v0_9_0",
       "target": "readme_avatar_padr\u00e3o_e_recorte_webp",
@@ -70858,7 +71802,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L227",
+      "source_location": "L231",
       "weight": 1.0,
       "source": "readme_verifica\u00e7\u00e3o_de_email_e_sess\u00e3o_v0_9_0",
       "target": "readme_cookies_criptografados",
@@ -70868,7 +71812,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L183",
+      "source_location": "L187",
       "weight": 1.0,
       "source": "readme_verifica\u00e7\u00e3o_de_email_e_sess\u00e3o_v0_9_0",
       "target": "readme_genovalv_server_novos_exports",
@@ -70878,7 +71822,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L242",
+      "source_location": "L246",
       "weight": 1.0,
       "source": "readme_verifica\u00e7\u00e3o_de_email_e_sess\u00e3o_v0_9_0",
       "target": "readme_teste_real_auth0",
@@ -70888,7 +71832,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L216",
+      "source_location": "L220",
       "weight": 1.0,
       "source": "readme_verifica\u00e7\u00e3o_de_email_e_sess\u00e3o_v0_9_0",
       "target": "readme_uso_renova\u00e7\u00e3o_de_sess\u00e3o",
@@ -70898,10 +71842,90 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L197",
+      "source_location": "L201",
       "weight": 1.0,
       "source": "readme_verifica\u00e7\u00e3o_de_email_e_sess\u00e3o_v0_9_0",
       "target": "readme_uso_verifica\u00e7\u00e3o_de_email",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/remote-contract.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_remote_contract",
+      "target": "docs_remote_contract_contrato_shell_remotes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/remote-contract.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "docs_remote_contract_contrato_shell_remotes",
+      "target": "docs_remote_contract_atributos_de_entrada_web_component",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/remote-contract.md",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "docs_remote_contract_contrato_shell_remotes",
+      "target": "docs_remote_contract_carregamento_e_falha",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/remote-contract.md",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "docs_remote_contract_contrato_shell_remotes",
+      "target": "docs_remote_contract_eventos_de_sa\u00edda",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/remote-contract.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "docs_remote_contract_contrato_shell_remotes",
+      "target": "docs_remote_contract_fora_deste_contrato",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/remote-contract.md",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "docs_remote_contract_contrato_shell_remotes",
+      "target": "docs_remote_contract_iframe_same_origin_cookie_httponly_postmessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/remote-contract.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "docs_remote_contract_contrato_shell_remotes",
+      "target": "docs_remote_contract_remotes_e_transporte",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/remote-contract.md",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "docs_remote_contract_atributos_de_entrada_web_component",
+      "target": "docs_remote_contract_tenant_id_n\u00e3o_\u00e9_confi\u00e1vel",
       "confidence_score": 1.0
     },
     {
@@ -71788,7 +72812,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/platform-remote-contract/proposal.md",
-      "source_location": "L15",
+      "source_location": "L16",
       "weight": 1.0,
       "source": "openspec_changes_platform_remote_contract_proposal",
       "target": "openspec_changes_platform_remote_contract_proposal_capabilities",
@@ -71798,7 +72822,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/platform-remote-contract/proposal.md",
-      "source_location": "L23",
+      "source_location": "L24",
       "weight": 1.0,
       "source": "openspec_changes_platform_remote_contract_proposal",
       "target": "openspec_changes_platform_remote_contract_proposal_impact",
@@ -71828,7 +72852,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/platform-remote-contract/proposal.md",
-      "source_location": "L20",
+      "source_location": "L21",
       "weight": 1.0,
       "source": "openspec_changes_platform_remote_contract_proposal_capabilities",
       "target": "openspec_changes_platform_remote_contract_proposal_modified_capabilities",
@@ -71838,7 +72862,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/platform-remote-contract/proposal.md",
-      "source_location": "L17",
+      "source_location": "L18",
       "weight": 1.0,
       "source": "openspec_changes_platform_remote_contract_proposal_capabilities",
       "target": "openspec_changes_platform_remote_contract_proposal_new_capabilities",
@@ -71868,7 +72892,17 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L80",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_added_requirements",
+      "target": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_conven\u00e7\u00e3o_de_entrada_e_timeout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
+      "source_location": "L91",
       "weight": 1.0,
       "source": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_added_requirements",
       "target": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_documenta\u00e7\u00e3o_normativa_do_contrato",
@@ -71888,7 +72922,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L40",
+      "source_location": "L44",
       "weight": 1.0,
       "source": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_added_requirements",
       "target": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_iframe_same_origin_com_cookie_httponly",
@@ -71898,7 +72932,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L73",
+      "source_location": "L84",
       "weight": 1.0,
       "source": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_added_requirements",
       "target": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_isolamento_de_falha_do_remote",
@@ -71908,7 +72942,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L66",
+      "source_location": "L77",
       "weight": 1.0,
       "source": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_added_requirements",
       "target": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_lazy_load_por_rota",
@@ -71918,7 +72952,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L87",
+      "source_location": "L98",
       "weight": 1.0,
       "source": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_added_requirements",
       "target": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_passo_e2e_admin_no_erp_com_tenant_da_matriz",
@@ -71928,7 +72962,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L47",
+      "source_location": "L51",
       "weight": 1.0,
       "source": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_added_requirements",
       "target": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_postmessage_apenas_de_ui_com_origin_validado",
@@ -71998,7 +73032,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L36",
+      "source_location": "L40",
       "weight": 1.0,
       "source": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_eventos_de_sa\u00edda_do_web_component",
       "target": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_evento_fora_do_contrato",
@@ -72018,7 +73052,17 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L43",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_eventos_de_sa\u00edda_do_web_component",
+      "target": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_path_de_navega\u00e7\u00e3o_inseguro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
+      "source_location": "L47",
       "weight": 1.0,
       "source": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_iframe_same_origin_com_cookie_httponly",
       "target": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_sandbox_incompleto",
@@ -72028,7 +73072,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L62",
+      "source_location": "L66",
       "weight": 1.0,
       "source": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_postmessage_apenas_de_ui_com_origin_validado",
       "target": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_mensagem_com_campo_extra_de_credencial",
@@ -72038,7 +73082,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L50",
+      "source_location": "L54",
       "weight": 1.0,
       "source": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_postmessage_apenas_de_ui_com_origin_validado",
       "target": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_mensagem_v\u00e1lida_de_origem_permitida",
@@ -72048,7 +73092,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L54",
+      "source_location": "L58",
       "weight": 1.0,
       "source": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_postmessage_apenas_de_ui_com_origin_validado",
       "target": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_origem_n\u00e3o_permitida",
@@ -72058,7 +73102,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L58",
+      "source_location": "L62",
       "weight": 1.0,
       "source": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_postmessage_apenas_de_ui_com_origin_validado",
       "target": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_payload_fora_do_contrato",
@@ -72068,7 +73112,17 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L69",
+      "source_location": "L73",
+      "weight": 1.0,
+      "source": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_conven\u00e7\u00e3o_de_entrada_e_timeout",
+      "target": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_deriva\u00e7\u00e3o_por_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
+      "source_location": "L80",
       "weight": 1.0,
       "source": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_lazy_load_por_rota",
       "target": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_rota_de_outro_m\u00f3dulo",
@@ -72078,7 +73132,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L76",
+      "source_location": "L87",
       "weight": 1.0,
       "source": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_isolamento_de_falha_do_remote",
       "target": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_bundle_indispon\u00edvel",
@@ -72088,7 +73142,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L83",
+      "source_location": "L94",
       "weight": 1.0,
       "source": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_documenta\u00e7\u00e3o_normativa_do_contrato",
       "target": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_doc_publicado",
@@ -72098,7 +73152,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/platform-remote-contract/specs/remote-contract/spec.md",
-      "source_location": "L90",
+      "source_location": "L101",
       "weight": 1.0,
       "source": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_requirement_passo_e2e_admin_no_erp_com_tenant_da_matriz",
       "target": "openspec_changes_platform_remote_contract_specs_remote_contract_spec_scenario_passo_registrado",
@@ -81996,5 +83050,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "6e0f1662e9b3ca27f63173b53f499a4514773fcb"
+  "built_at_commit": "333314505e64d7dcf9fdf65f4351683856a11160"
 }

@@ -1,0 +1,287 @@
+# Remotes por path no host erp (change remotes-edge-routing). Incluido ANTES de server-common no server do erp:
+# locations regex por id precisam vir antes dos regex genericos de estaticos (primeiro match vence).
+# Upstream por id: EDGE_UPSTREAM_REMOTE_<ID>. Variavel em proxy_pass + resolver dinamico: remote parado = 502,
+# o nginx sobe sem remotes. O prefixo /_remotes/<id>/ e removido (o upstream serve na raiz).
+
+# Prefixo reservado: id desconhecido = 404 sem encaminhar a nenhum upstream
+location ^~ /_remotes/ {
+  default_type text/plain;
+  return 404 "edge: remote desconhecido";
+}
+
+# --- registrations ---
+location = /_remotes/registrations/remote-entry.js {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_REGISTRATIONS};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  proxy_hide_header Cache-Control;
+  add_header Cache-Control "no-cache" always;
+  rewrite ^/_remotes/registrations/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+location ~* ^/_remotes/registrations/.+\.(js|mjs|css|png|jpe?g|svg|woff2?|ico)$ {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_REGISTRATIONS};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  include /etc/nginx/edge.d/snippets/static-cache.conf;
+  rewrite ^/_remotes/registrations/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+location /_remotes/registrations/ {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_REGISTRATIONS};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  rewrite ^/_remotes/registrations/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+
+# --- finance ---
+location = /_remotes/finance/remote-entry.js {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_FINANCE};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  proxy_hide_header Cache-Control;
+  add_header Cache-Control "no-cache" always;
+  rewrite ^/_remotes/finance/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+location ~* ^/_remotes/finance/.+\.(js|mjs|css|png|jpe?g|svg|woff2?|ico)$ {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_FINANCE};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  include /etc/nginx/edge.d/snippets/static-cache.conf;
+  rewrite ^/_remotes/finance/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+location /_remotes/finance/ {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_FINANCE};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  rewrite ^/_remotes/finance/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+
+# --- factoryfloor ---
+location = /_remotes/factoryfloor/remote-entry.js {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_FACTORYFLOOR};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  proxy_hide_header Cache-Control;
+  add_header Cache-Control "no-cache" always;
+  rewrite ^/_remotes/factoryfloor/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+location ~* ^/_remotes/factoryfloor/.+\.(js|mjs|css|png|jpe?g|svg|woff2?|ico)$ {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_FACTORYFLOOR};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  include /etc/nginx/edge.d/snippets/static-cache.conf;
+  rewrite ^/_remotes/factoryfloor/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+location /_remotes/factoryfloor/ {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_FACTORYFLOOR};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  rewrite ^/_remotes/factoryfloor/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+
+# --- sales ---
+location = /_remotes/sales/remote-entry.js {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_SALES};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  proxy_hide_header Cache-Control;
+  add_header Cache-Control "no-cache" always;
+  rewrite ^/_remotes/sales/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+location ~* ^/_remotes/sales/.+\.(js|mjs|css|png|jpe?g|svg|woff2?|ico)$ {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_SALES};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  include /etc/nginx/edge.d/snippets/static-cache.conf;
+  rewrite ^/_remotes/sales/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+location /_remotes/sales/ {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_SALES};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  rewrite ^/_remotes/sales/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+
+# --- purchasinginventory ---
+location = /_remotes/purchasinginventory/remote-entry.js {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_PURCHASINGINVENTORY};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  proxy_hide_header Cache-Control;
+  add_header Cache-Control "no-cache" always;
+  rewrite ^/_remotes/purchasinginventory/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+location ~* ^/_remotes/purchasinginventory/.+\.(js|mjs|css|png|jpe?g|svg|woff2?|ico)$ {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_PURCHASINGINVENTORY};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  include /etc/nginx/edge.d/snippets/static-cache.conf;
+  rewrite ^/_remotes/purchasinginventory/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+location /_remotes/purchasinginventory/ {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_PURCHASINGINVENTORY};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  rewrite ^/_remotes/purchasinginventory/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+
+# --- fiscal ---
+location = /_remotes/fiscal/remote-entry.js {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_FISCAL};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  proxy_hide_header Cache-Control;
+  add_header Cache-Control "no-cache" always;
+  rewrite ^/_remotes/fiscal/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+location ~* ^/_remotes/fiscal/.+\.(js|mjs|css|png|jpe?g|svg|woff2?|ico)$ {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_FISCAL};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  include /etc/nginx/edge.d/snippets/static-cache.conf;
+  rewrite ^/_remotes/fiscal/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+location /_remotes/fiscal/ {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_FISCAL};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  rewrite ^/_remotes/fiscal/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+
+# --- transport ---
+location = /_remotes/transport/remote-entry.js {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_TRANSPORT};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  proxy_hide_header Cache-Control;
+  add_header Cache-Control "no-cache" always;
+  rewrite ^/_remotes/transport/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+location ~* ^/_remotes/transport/.+\.(js|mjs|css|png|jpe?g|svg|woff2?|ico)$ {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_TRANSPORT};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  include /etc/nginx/edge.d/snippets/static-cache.conf;
+  rewrite ^/_remotes/transport/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+location /_remotes/transport/ {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_TRANSPORT};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  rewrite ^/_remotes/transport/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+
+# --- hr ---
+location = /_remotes/hr/remote-entry.js {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_HR};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  proxy_hide_header Cache-Control;
+  add_header Cache-Control "no-cache" always;
+  rewrite ^/_remotes/hr/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+location ~* ^/_remotes/hr/.+\.(js|mjs|css|png|jpe?g|svg|woff2?|ico)$ {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_HR};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  include /etc/nginx/edge.d/snippets/static-cache.conf;
+  rewrite ^/_remotes/hr/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+location /_remotes/hr/ {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_HR};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  rewrite ^/_remotes/hr/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+
+# --- dashboards ---
+location = /_remotes/dashboards/remote-entry.js {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_DASHBOARDS};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  proxy_hide_header Cache-Control;
+  add_header Cache-Control "no-cache" always;
+  rewrite ^/_remotes/dashboards/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+location ~* ^/_remotes/dashboards/.+\.(js|mjs|css|png|jpe?g|svg|woff2?|ico)$ {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_DASHBOARDS};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  include /etc/nginx/edge.d/snippets/static-cache.conf;
+  rewrite ^/_remotes/dashboards/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+location /_remotes/dashboards/ {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_DASHBOARDS};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  add_header Content-Security-Policy "frame-ancestors 'self'" always;
+  rewrite ^/_remotes/dashboards/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+
+# --- reports ---
+location = /_remotes/reports/remote-entry.js {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_REPORTS};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  proxy_hide_header Cache-Control;
+  add_header Cache-Control "no-cache" always;
+  rewrite ^/_remotes/reports/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+location ~* ^/_remotes/reports/.+\.(js|mjs|css|png|jpe?g|svg|woff2?|ico)$ {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_REPORTS};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  include /etc/nginx/edge.d/snippets/static-cache.conf;
+  rewrite ^/_remotes/reports/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+location /_remotes/reports/ {
+  set $remote_upstream ${EDGE_UPSTREAM_REMOTE_REPORTS};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  add_header Content-Security-Policy "frame-ancestors 'self'" always;
+  rewrite ^/_remotes/reports/(.*)$ /$1 break;
+  proxy_pass http://$remote_upstream;
+}
+
+# --- API Fiscal (.NET 10) ---
+location = /api/fiscal/health {
+  set $fiscal_upstream ${EDGE_UPSTREAM_FISCAL_API};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  rewrite ^ /health break;
+  proxy_pass http://$fiscal_upstream;
+}
+location ^~ /api/fiscal/ {
+  set $fiscal_upstream ${EDGE_UPSTREAM_FISCAL_API};
+  include /etc/nginx/edge.d/snippets/proxy-common.conf;
+  include /etc/nginx/edge.d/snippets/cf-headers.conf;
+  proxy_pass http://$fiscal_upstream;
+}
