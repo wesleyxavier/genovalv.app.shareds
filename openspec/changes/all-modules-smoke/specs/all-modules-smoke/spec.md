@@ -1,15 +1,15 @@
 ## ADDED Requirements
 
 ### Requirement: Dados dos módulos
-O E2E SHALL manter em `e2e-flow/modules.data.ts` a lista tipada dos 10 módulos (`id`, `code`, `kind`, rotas com título esperado). Cada módulo MUST ter no mínimo 2 rotas.
+O E2E SHALL manter em `e2e-flow/modules.data.ts` a lista tipada dos 10 módulos (`id`, `code`, `kind`, rotas com título esperado). Cada módulo MUST ter no mínimo 1 rota (módulos sem subitens definidos expõem só a raiz).
 
 #### Scenario: Dados completos
 - **WHEN** a suíte carrega `modules.data.ts`
-- **THEN** existem 10 módulos, cada um com pelo menos 2 rotas e título esperado por rota
+- **THEN** existem 10 módulos, cada um com pelo menos 1 rota
 
 #### Scenario: Ids, códigos e rotas
 - **WHEN** a lista é inspecionada
-- **THEN** contém registrations/REGISTRATIONS (`/registrations/customers`, `/registrations/suppliers`, `/registrations/parts`), finance/FINANCE (`/finance/payables`, `/finance/receivables`, `/finance/cash-flow`), factoryfloor/FACTORY_FLOOR (`/factoryfloor/machines`, `/factoryfloor/work-orders`, `/factoryfloor/receiving`, `/factoryfloor/tv`), sales/SALES (`/sales/quotes`, `/sales/orders`), purchasinginventory/PURCHASING_INVENTORY (`/purchasinginventory/purchase-orders`, `/purchasinginventory/stock`), fiscal/FISCAL (`/fiscal/invoices`, `/fiscal/certificates`), transport/TRANSPORT (`/transport/pickups`, `/transport/manifests`), hr/HR (`/hr/employees`, `/hr/shifts`), dashboards/DASHBOARDS (`/dashboards/overview`, `/dashboards/production`), reports/REPORTS (`/reports/catalog`, `/reports/viewer/:id`)
+- **THEN** contém registrations/REGISTRATIONS (`/registrations/customers`, `/registrations/suppliers`, `/registrations/products`), finance/FINANCE (`/finance/payables`, `/finance/receivables`, `/finance/cash-flow`), factoryfloor/FACTORY_FLOOR (`/factoryfloor`), sales/SALES (`/sales`), purchasinginventory/PURCHASING_INVENTORY (`/purchasinginventory`), fiscal/FISCAL (`/fiscal`), transport/TRANSPORT (`/transport/pickups`, `/transport/manifests`), hr/HR (`/hr`) (módulos sem subitens definidos nos repos expõem só a raiz), dashboards/DASHBOARDS (`/dashboards/overview`, `/dashboards/production`), reports/REPORTS (`/reports/catalog`, `/reports/viewer/:id`)
 
 ### Requirement: Passo 1 — login do master
 A spec SHALL autenticar o master no ERP reutilizando as fixtures `erpLogin` e `masterSeed` do onboarding e confirmar sessão ativa via `erpHome`.
@@ -65,3 +65,32 @@ A spec MUST seguir a skill `playwright-best-practices`: POM e fixtures (sem sele
 #### Scenario: Spec limpa
 - **WHEN** o lint/revisão inspeciona `all-modules.spec.ts`
 - **THEN** não há `page.locator('css')`, `fetch`, SQL nem `waitForTimeout`
+
+### Requirement: Tour de rotas
+O E2E SHALL, logado, visitar todas as rotas de `modules.data.ts` (10 módulos), as páginas do shell do ERP e as rotas do Admin, e para cada rota verificar: (1) remote montado (web component: slot sem `aria-busy` e custom element definido; iframe: elemento `/_remotes/<id>/` presente no mesmo origin); (2) todo `genova-*` do documento, de shadow roots e de iframes definido e atualizado; (3) zero `console.error`, `pageerror`, resposta HTTP >= 400 e request falha; (4) um screenshot por rota em `playwright-report/tour/`. Falha MUST nomear a rota e a categoria do problema.
+
+#### Scenario: Rota limpa
+- **WHEN** o tour abre `/finance/payables` com o módulo `finance` conforme o contrato
+- **THEN** o slot fica pronto, nenhum `genova-*` fica sem atualizar, `problems()` é vazio e o screenshot é salvo
+
+#### Scenario: Módulo não conforme
+- **WHEN** o módulo não serve `remote-entry.js` no caminho do edge
+- **THEN** a rota falha com mensagem do módulo e a suíte não a marca como `fixme`
+
+#### Scenario: Iframe sem host no shell
+- **WHEN** a rota é de `dashboards` ou `reports`
+- **THEN** o teste é `test.fixme` com motivo "aguardando host de iframe no shell do ERP"
+
+### Requirement: Modos headless e visual
+A suíte SHALL rodar em modo headless (padrão) e em modo visual (`E2E_VISUAL=1` ou `--visual`: navegador visível e `slowMo` de 300 ms), pelo mesmo `playwright.flow.config.ts` e scripts `test:flow:tour` e `test:flow:tour:visual`.
+
+#### Scenario: Modo visual
+- **WHEN** o tour roda com `npm run test:flow:tour:visual`
+- **THEN** o Chromium abre com janela e cada ação é atrasada em 300 ms
+
+### Requirement: Autoteste do RouteProbe
+O `RouteProbe` MUST ter autoteste sem a stack Docker (projeto `selftest`) cobrindo `genova-*` indefinido no documento, no shadow DOM e em iframe, `console.error`, `pageerror` e HTTP >= 400.
+
+#### Scenario: Detecção validada
+- **WHEN** o projeto `selftest` roda
+- **THEN** os 4 testes passam sem Docker

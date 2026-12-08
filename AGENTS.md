@@ -69,6 +69,7 @@ Monorepo `npm workspaces` (`packages/*` e `playground`):
   - `pages/<app>/*.page.ts`: Page Objects (ações de negócio; locators como propriedades `readonly`).
   - `fixtures.ts`: `test.extend` injeta pages e recursos com ciclo de vida (`db`, `apiClient`, simulator Auth0, `masterSeed` com teardown).
   - `support/`: utilitários sem estado e clientes (`helpers.ts`, `db.ts`, `auth0-simulator.ts`).
+- Tour de rotas: `route-tour.spec.ts` + `modules.data.ts` (espelha o catálogo do ERP; ao mudar rotas de módulo/Admin, atualizar os dois) + `support/route-probe.ts`. Modos: headless (`npm run test:flow:tour`) e visual (`test:flow:tour:visual`: headed + slowMo 300). Projetos: `selftest`, `onboarding`, `tour`.
 - Regra: o `*.spec.ts` não contém seletores, `fetch` nem SQL; só passos de negócio via pages/fixtures.
 - Web components `genova-*`: o `<input>` real fica no host; `#id input` é a exceção documentada a `getByRole`/`getByLabel`. Fora disso, siga a prioridade de `core/locators.md`.
 - Sem `waitForLoadState('networkidle')`: espere elemento/estado (hidratação, `expect(...)` web-first).
