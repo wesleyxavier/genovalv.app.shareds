@@ -55,6 +55,8 @@ services:
     environment:
       APP_ENV: test
       PORT: "3101"
+      # Modulos habilitados no shell (fail-closed): todos os 10 para o tour de rotas
+      ERP_ENABLED_REMOTES: registrations,finance,factoryfloor,sales,purchasinginventory,fiscal,transport,hr,dashboards,reports
       AUTH0_MODE: simulator
       AUTH0_DOMAIN: auth0-simulator:4400
       AUTH0_CLIENT_ID: genova-erp-test-client

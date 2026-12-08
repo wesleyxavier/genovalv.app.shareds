@@ -17,3 +17,6 @@ edge/cache/
 
 # E2E flow: chaves de teste geradas em runtime (nunca versionar)
 e2e-flow/.keys/
+
+# E2E flow: sessoes salvas pelo tour (nunca versionar)
+e2e-flow/.auth/

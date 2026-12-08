@@ -1,6 +1,6 @@
 {
   "name": "@genovalv/shareds",
-  "version": "0.13.0",
+  "version": "0.14.0",
   "private": true,
   "type": "module",
   "workspaces": [
@@ -15,6 +15,8 @@
     "test:e2e": "playwright test",
     "test:edge": "playwright test -c playwright.edge.config.ts --grep-invert @hmr",
     "test:flow": "node e2e-flow/scripts/run-flow.mjs",
+    "test:flow:tour": "node e2e-flow/scripts/run-flow.mjs --project=tour",
+    "test:flow:tour:visual": "node e2e-flow/scripts/run-flow.mjs --project=tour --visual",
     "test:edge:hmr": "playwright test -c playwright.edge.config.ts --grep @hmr"
   },
   "devDependencies": {
