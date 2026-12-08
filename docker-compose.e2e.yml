@@ -1,7 +1,7 @@
 # Stack E2E do fluxo de onboarding (spec 019). Sem Auth0 real, sem Supabase, sem segredos reais.
 #   docker compose -f docker-compose.e2e.yml up -d --build --wait
 name: genova-e2e
-include: [docker-compose.e2e.apps.yml]
+include: [docker-compose.e2e.apps.yml, docker-compose.e2e.remotes.yml]
 
 services:
   postgres:
@@ -33,7 +33,7 @@ services:
   edge-proxy:
     image: nginx:1.27-alpine
     entrypoint: [/bin/sh, /edge/entrypoint.sh]
-    depends_on: { edge-certs-init: { condition: service_completed_successfully }, admin: { condition: service_healthy }, erp-front: { condition: service_healthy } }
+    depends_on: { edge-certs-init: { condition: service_completed_successfully }, admin: { condition: service_healthy }, erp-front: { condition: service_healthy }, registrations: { condition: service_healthy }, finance: { condition: service_healthy }, factoryfloor: { condition: service_healthy }, sales: { condition: service_healthy }, purchasinginventory: { condition: service_healthy }, fiscal: { condition: service_healthy }, transport: { condition: service_healthy }, hr: { condition: service_healthy }, dashboards: { condition: service_healthy }, reports: { condition: service_healthy }, fiscal-api: { condition: service_healthy } }
     environment:
       NGINX_ENVSUBST_FILTER: "^EDGE_"
       NGINX_ENVSUBST_OUTPUT_DIR: /etc/nginx/edge.d
@@ -43,6 +43,17 @@ services:
       EDGE_UPSTREAM_ADMIN: admin:3103
       EDGE_UPSTREAM_ERP: erp-front:3101
       EDGE_UPSTREAM_FACTORYFLOOR: erp-front:3101
+      EDGE_UPSTREAM_REMOTE_REGISTRATIONS: registrations:80
+      EDGE_UPSTREAM_REMOTE_FINANCE: finance:3105
+      EDGE_UPSTREAM_REMOTE_FACTORYFLOOR: factoryfloor:3102
+      EDGE_UPSTREAM_REMOTE_SALES: sales:3103
+      EDGE_UPSTREAM_REMOTE_PURCHASINGINVENTORY: purchasinginventory:80
+      EDGE_UPSTREAM_REMOTE_FISCAL: fiscal:80
+      EDGE_UPSTREAM_REMOTE_TRANSPORT: transport:80
+      EDGE_UPSTREAM_REMOTE_HR: hr:80
+      EDGE_UPSTREAM_REMOTE_DASHBOARDS: dashboards:3001
+      EDGE_UPSTREAM_REMOTE_REPORTS: reports:3000
+      EDGE_UPSTREAM_FISCAL_API: fiscal-api:80
       EDGE_RATE_LIMIT_RPS: "1000"
       EDGE_RATE_LIMIT_BURST: "2000"
       EDGE_CF_COUNTRY: BR
