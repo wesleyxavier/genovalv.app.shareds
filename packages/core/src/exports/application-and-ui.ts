@@ -17,3 +17,6 @@ export * from '../domain/helpers/data-table.helpers';
 export * from '../domain/dtos/photo.dto';
 export * from '../domain/helpers/photo-crop.helpers';
 export * from '../domain/dtos/menu.dto';
+export * from '../domain/dtos/remote-contract.dto';
+export * from '../domain/constants/remote-contract.constants';
+export * from '../domain/helpers/remote-message.helpers';
