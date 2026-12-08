@@ -2,7 +2,7 @@
 
 Camada compartilhada multi-framework para os frontends **Admin** (`AnalogJS`), **ERP** (`Next.js`) e **FactoryFloor** (`Nuxt.js`), além do proxy de borda local (simulação Cloudflare).
 
-## Pacotes (`v0.12.0`)
+## Pacotes (`v0.13.0`)
 
 - **`@genovalv/core`** (`packages/core/`): TypeScript puro (SSR-safe, zero dependências de DOM/Node/framework) com `GENOVA_BRAND_NAME` (`'Genova Cloud'`), contratos puros de sessão/auth/repositórios base (`AppSetupContext`, `CreateManagementUserPayload`, `validateAppSetupMetadata`), normalização/validação (`email`, `password`, `mfaCode`, CPF/CNPJ/CEP e máscaras `formatCpf`, `formatCnpj`, `formatCep`, `isValidCep`), catálogo/resolução de módulos, `Money`, idempotência, `onExecutePostLogin`, `isTrustedVerifyUrl`, `IEmailVerificationRepository`, `IResendCounter`, `ClockPort`/`systemClock` e i18n padrão (`pt-BR`, `en-US`, `es-ES`).
 - **`@genovalv/server`** (`packages/server/`): Pacote BFF/Node compartilhado **agnóstico de framework** (zero dependência de `h3`, Next ou Nuxt) com `Auth0Gateway` (suporte a `app_setup_id`, `app_setup_secret`, `environment` em `app_metadata` e `genova_admin` em `user_metadata`, além de `getUserMetadata`), `JoseSessionTokenGateway`, `NodeHashService`, cookies `HttpOnly`, `loadEnvFile`, casos de uso de autenticação (`ResolvePostLoginUseCase`, `PasswordLoginUseCase`, `OAuthCallbackUseCase`, `BackchannelLogoutUseCase`, com validação opcional `expectedAppSetup`) e novos casos de uso de verificação de email e sessão (`VerifyEmailUseCase`, `ResendVerificationEmailUseCase`, `RefreshSessionUseCase`, `evaluateEmailVerified`, `buildVerifyResponse`, `JweTokenCookieGateway`, `buildTokenCookieHeaders`, `TokenSet`).
@@ -36,7 +36,7 @@ Camada compartilhada multi-framework para os frontends **Admin** (`AnalogJS`), *
 
 - `BASE_MODULE_CATALOG` e `resolveEffectiveModules` continuam no core.
 - Apps devem re-vendorar o `.tgz` gerado por `npm pack` desta versão (nunca `.tgz` antigo).
-- Dependências internas `@genovalv/*` em `0.12.0` (peer de `@genovalv/server`: `^0.12.0`).
+- Dependências internas `@genovalv/*` em `0.13.0` (peer de `@genovalv/server`: `^0.13.0`).
 
 ## Treegrid e E2E de onboarding (v0.10.0)
 
@@ -268,6 +268,31 @@ npm run test:edge:hmr   # HMR/WebSocket via borda
 ```
 
 > Os testes que montam `<genova-table>` usam `jsdom` 31, que exige Node `^22.22.2`, `^24.15.0` ou `>=26`.
+
+## Remotes no edge (v0.13.0)
+
+O host `erp` roteia `https://erp.<domínio>/_remotes/<id>/` para o upstream de cada módulo (change `remotes-edge-routing`; `edge/nginx/templates/snippets/remotes.conf.template`, incluído no `server` do erp antes do `server-common`).
+
+| Remote | Tipo | URL no edge | Variável de upstream | Porta interna (Dockerfile do módulo) |
+| --- | --- | --- | --- | --- |
+| `registrations` | web component | `/_remotes/registrations/` | `EDGE_UPSTREAM_REMOTE_REGISTRATIONS` | `80` |
+| `finance` | web component | `/_remotes/finance/` | `EDGE_UPSTREAM_REMOTE_FINANCE` | `3105` |
+| `factoryfloor` | web component | `/_remotes/factoryfloor/` | `EDGE_UPSTREAM_REMOTE_FACTORYFLOOR` | `3102` |
+| `sales` | web component | `/_remotes/sales/` | `EDGE_UPSTREAM_REMOTE_SALES` | `3103` |
+| `purchasinginventory` | web component | `/_remotes/purchasinginventory/` | `EDGE_UPSTREAM_REMOTE_PURCHASINGINVENTORY` | `80` |
+| `fiscal` | web component | `/_remotes/fiscal/` | `EDGE_UPSTREAM_REMOTE_FISCAL` | `80` |
+| `transport` | web component | `/_remotes/transport/` | `EDGE_UPSTREAM_REMOTE_TRANSPORT` | `80` |
+| `hr` | web component | `/_remotes/hr/` | `EDGE_UPSTREAM_REMOTE_HR` | `80` |
+| `dashboards` | iframe | `/_remotes/dashboards/` | `EDGE_UPSTREAM_REMOTE_DASHBOARDS` | `3001` |
+| `reports` | iframe | `/_remotes/reports/` | `EDGE_UPSTREAM_REMOTE_REPORTS` | `3000` |
+
+- O edge **remove o prefixo** `/_remotes/<id>/`: o upstream serve `remote-entry.js` (e assets) a partir da raiz.
+- **Requisitos fora do edge (decisão 2026-12-07: edge remove o prefixo):** (1) a camada de roteamento de **produção** (ainda não definida) precisa fazer o mesmo rewrite `/_remotes/<id>/(.*)` -> `/$1`; (2) cada módulo deve buildar com caminho base `/_remotes/<id>/` (ex.: Vite `base`) para que chunks e assets sejam pedidos sob o prefixo, senão dão 404 na raiz do ERP.
+- `remote-entry.js` sai com `Cache-Control: no-cache`; assets com extensão estática usam o `static-cache` do edge; `dashboards` e `reports` (iframe) recebem `Content-Security-Policy: frame-ancestors 'self'` (o edge não define `X-Frame-Options`).
+- `/_remotes/<outro>/` responde `404` sem tocar upstream; remote parado ou sem DNS responde `502` (resolver dinâmico: o nginx sobe sem remotes e a falha de um não afeta os demais, nem o shell).
+- API Fiscal: `/api/fiscal/*` -> `EDGE_UPSTREAM_FISCAL_API` (padrão `fiscal-api:80`), com `/api/fiscal/health` -> `/health`.
+- Variáveis em `.env.example`; `edge/test.env` aponta os remotes para o `edge-origin-echo` (`hr` fica inexistente para o teste de 502). Testes: `edge/tests/remotes-routing.spec.ts` (`npm run test:edge`).
+- **E2E:** `docker-compose.e2e.remotes.yml` (incluído por `docker-compose.e2e.yml`) builda os 10 remotes e a `fiscal-api` (contexto `E2E_REMOTE_<ID>_CONTEXT` / `E2E_FISCAL_API_CONTEXT`) com `healthcheck`; o `edge-proxy` depende de todos (`service_healthy`). Requer que cada módulo sirva `remote-entry.js` na raiz do container.
 
 ## Proxy de borda local (simulação Cloudflare)
 
