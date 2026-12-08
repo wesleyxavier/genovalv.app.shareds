@@ -2,7 +2,7 @@
 
 Camada compartilhada multi-framework para os frontends **Admin** (`AnalogJS`), **ERP** (`Next.js`) e **FactoryFloor** (`Nuxt.js`), além do proxy de borda local (simulação Cloudflare).
 
-## Pacotes (`v0.13.0`)
+## Pacotes (`v0.14.0`)
 
 - **`@genovalv/core`** (`packages/core/`): TypeScript puro (SSR-safe, zero dependências de DOM/Node/framework) com `GENOVA_BRAND_NAME` (`'Genova Cloud'`), contratos puros de sessão/auth/repositórios base (`AppSetupContext`, `CreateManagementUserPayload`, `validateAppSetupMetadata`), normalização/validação (`email`, `password`, `mfaCode`, CPF/CNPJ/CEP e máscaras `formatCpf`, `formatCnpj`, `formatCep`, `isValidCep`), catálogo/resolução de módulos, `Money`, idempotência, `onExecutePostLogin`, `isTrustedVerifyUrl`, `IEmailVerificationRepository`, `IResendCounter`, `ClockPort`/`systemClock` e i18n padrão (`pt-BR`, `en-US`, `es-ES`).
 - **`@genovalv/server`** (`packages/server/`): Pacote BFF/Node compartilhado **agnóstico de framework** (zero dependência de `h3`, Next ou Nuxt) com `Auth0Gateway` (suporte a `app_setup_id`, `app_setup_secret`, `environment` em `app_metadata` e `genova_admin` em `user_metadata`, além de `getUserMetadata`), `JoseSessionTokenGateway`, `NodeHashService`, cookies `HttpOnly`, `loadEnvFile`, casos de uso de autenticação (`ResolvePostLoginUseCase`, `PasswordLoginUseCase`, `OAuthCallbackUseCase`, `BackchannelLogoutUseCase`, com validação opcional `expectedAppSetup`) e novos casos de uso de verificação de email e sessão (`VerifyEmailUseCase`, `ResendVerificationEmailUseCase`, `RefreshSessionUseCase`, `evaluateEmailVerified`, `buildVerifyResponse`, `JweTokenCookieGateway`, `buildTokenCookieHeaders`, `TokenSet`).
@@ -36,7 +36,7 @@ Camada compartilhada multi-framework para os frontends **Admin** (`AnalogJS`), *
 
 - `BASE_MODULE_CATALOG` e `resolveEffectiveModules` continuam no core.
 - Apps devem re-vendorar o `.tgz` gerado por `npm pack` desta versão (nunca `.tgz` antigo).
-- Dependências internas `@genovalv/*` em `0.13.0` (peer de `@genovalv/server`: `^0.13.0`).
+- Dependências internas `@genovalv/*` em `0.14.0` (peer de `@genovalv/server`: `^0.14.0`).
 
 ## Treegrid e E2E de onboarding (v0.10.0)
 
@@ -293,6 +293,21 @@ O host `erp` roteia `https://erp.<domínio>/_remotes/<id>/` para o upstream de c
 - API Fiscal: `/api/fiscal/*` -> `EDGE_UPSTREAM_FISCAL_API` (padrão `fiscal-api:80`), com `/api/fiscal/health` -> `/health`.
 - Variáveis em `.env.example`; `edge/test.env` aponta os remotes para o `edge-origin-echo` (`hr` fica inexistente para o teste de 502). Testes: `edge/tests/remotes-routing.spec.ts` (`npm run test:edge`).
 - **E2E:** `docker-compose.e2e.remotes.yml` (incluído por `docker-compose.e2e.yml`) builda os 10 remotes e a `fiscal-api` (contexto `E2E_REMOTE_<ID>_CONTEXT` / `E2E_FISCAL_API_CONTEXT`) com `healthcheck`; o `edge-proxy` depende de todos (`service_healthy`). Requer que cada módulo sirva `remote-entry.js` na raiz do container.
+
+## E2E de todos os módulos: tour de rotas (v0.14.0)
+
+`e2e-flow/route-tour.spec.ts` (change `all-modules-smoke`) loga e visita **todas as rotas existentes**: Admin (`/companies`, `/plans`, `/segments`, `/modules`, `/permissions`, `/users`), shell do ERP (`/`, `/profile`) e os 10 módulos (`e2e-flow/modules.data.ts`, paths em inglês). Por rota: remote montado (web component: `genova-ready` + custom element definido; iframe: `/_remotes/<id>/` no mesmo origin), `genova-*` internos atualizados (shadow DOM e iframes), **zero** `console.error`/`pageerror`/HTTP 4xx-5xx/request falha e **1 screenshot** em `playwright-report/tour/`.
+
+| Comando | Modo |
+| --- | --- |
+| `npm run test:flow:tour` | headless (sobe a stack, roda `onboarding` e depois `tour`) |
+| `npm run test:flow:tour:visual` | visual: Chromium com janela + `slowMo` 300 ms (`E2E_VISUAL=1`) |
+| `npx playwright test -c playwright.flow.config.ts --project=selftest` | autoteste do `RouteProbe`, sem Docker |
+
+- Projetos do `playwright.flow.config.ts`: `selftest`, `onboarding` e `tour` (depende de `onboarding`: usa o admin e o master criados lá; sessões salvas em `e2e-flow/.auth/`, ignorado pelo git).
+- `ERP_ENABLED_REMOTES` do `erp-front` no compose E2E habilita os 10 módulos.
+- **`test.fixme`:** `dashboards` e `reports` (iframe) até o shell do ERP ter host de iframe; "módulo desativado no plano" (sem fonte de plano no ERP). **Não são `fixme`** (falham de verdade): módulos que não servem `remote-entry.js` no caminho do edge.
+- Remote quebrado: o teste aborta `/_remotes/finance/**` com `page.route` e confere erro isolado no slot com header e `/sales` seguindo abertos.
 
 ## Proxy de borda local (simulação Cloudflare)
 
