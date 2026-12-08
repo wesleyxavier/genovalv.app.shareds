@@ -37,6 +37,8 @@ server {
   http2 on;
   server_name erp.${EDGE_BASE_DOMAIN};
   set $edge_target http://edge_erp;
+  # remotes por path (/_remotes/<id>/) e API Fiscal: antes do server-common (regex de estaticos genericos)
+  include /etc/nginx/edge.d/snippets/remotes.conf;
   include /etc/nginx/edge.d/snippets/server-common.conf;
 }
 
