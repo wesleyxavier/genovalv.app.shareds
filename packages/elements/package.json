@@ -1,6 +1,6 @@
 {
   "name": "@genovalv/elements",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "private": true,
   "type": "module",
   "main": "./dist/index.js",
@@ -20,7 +20,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@genovalv/core": "0.11.0",
+    "@genovalv/core": "0.12.0",
     "lit": "^3.2.1"
   },
   "devDependencies": {

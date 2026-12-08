@@ -10,7 +10,8 @@ O ERP vira shell que hospeda remotes em vários frameworks (web components e ifr
   - Mensagem `postMessage` para iframes **somente de UI** (mesmos 4 eventos), sem campo de credencial, com type guard puro e checagem de `origin` contra lista permitida.
   - Tipo `GenovaRemoteKind` derivado de `MenuItemKind` (sem `internal`); não existe mais `sandbox`.
 - Adicionar o documento `docs/remote-contract.md` (contrato normativo: atributos, eventos, iframe same-origin + cookie HttpOnly, regra do atributo `sandbox` com `allow-same-origin allow-scripts`, lazy load por rota, isolamento de falha, `tenant-id` não confiável, admin da plataforma entrando no ERP com tenant da matriz).
-- Bump **minor** de `@genovalv/*` (aditivo).
+- **Reconciliação com o contrato do shell** (`genovalv.app.erp/docs/module-contract.md`): o core também exporta a convenção de entrada (`GENOVA_REMOTES_PREFIX`, `GENOVA_REMOTE_ENTRY_FILE`, `GENOVA_REMOTE_READY_TIMEOUT_MS = 15 s`), os helpers `genovaRemoteTagName(id)`/`genovaRemoteEntryUrl(id)` e o guard `isSafeRemotePath` (path de `genova-navigate` relativo, iniciado por `/`, nunca `//` nem `\`). Ids de remote seguem o repo: `registrations`, `dashboards` (plural) e `reports`.
+- Bump **minor** de `@genovalv/*` (aditivo): `0.12.0`.
 
 ## Capabilities
 

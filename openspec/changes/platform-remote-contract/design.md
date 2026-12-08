@@ -1,8 +1,8 @@
 ## Context
 
 - Topologia: domínios `admin` e `erp` (local e produção). O ERP vira shell com menu próprio e hospeda remotes por path no domínio `erp`:
-  - **iframe:** `dashboard` (Next.js+TS+ECharts), `reports` (Next.js+TS+Blazor WASM via JS root components) — ambos com DB próprio, consolidando dados da API Go.
-  - **web components:** `registration` (Angular), `finance` (React), `factoryfloor` (React; Recebimento e Conferência/F01), `sales` (Vue), `purchasinginventory` (Vue), `fiscal` (Vue WC + API .NET 10), `transport` (Angular), `hr` (React).
+  - **iframe:** `dashboards` (Next.js+TS+ECharts), `reports` (Next.js+TS+Blazor WASM via JS root components) — ambos com DB próprio, consolidando dados da API Go.
+  - **web components:** `registrations` (Angular), `finance` (React), `factoryfloor` (React; Recebimento e Conferência/F01), `sales` (Vue), `purchasinginventory` (Vue), `fiscal` (Vue WC + API .NET 10), `transport` (Angular), `hr` (React).
 - API ERP = Go. Ambiente 100% de testes (dados/certificados fictícios).
 - `@genovalv/core` é TS puro (sem DOM/Node/framework), gate de 100% de cobertura; `@genovalv/elements` já usa `{ bubbles: true, composed: true }` nos eventos.
 - Depende da change `remove-menu-data` (`MenuItemKind`).
@@ -59,7 +59,7 @@
 
 - Valores de `theme`: decisão mínima `'light' | 'dark'` (não há tipo de tema no Shareds hoje). Confirmar.
 - Contexto do iframe: confirmar que dashboard/reports leem tenant/locale/support-mode do BFF (same-origin) em vez de query string/mensagem shell→iframe.
-- Timeout de `genova-ready` e política de retry no slot (definir no ERP shell).
+- ~~Timeout de `genova-ready`~~ Adotado 15 s (`GENOVA_REMOTE_READY_TIMEOUT_MS`), igual ao shell do ERP; retry remonta o remote.
 - Criar um `<genova-remote-host>` em `@genovalv/elements` (lazy load + isolamento + escuta de eventos) para reduzir duplicação no shell? Fora do brief; não incluído.
 - Lista de origens permitidas por ambiente (local/produção) — configuração do ERP shell.
 - `genova-session-expired`: shell redireciona para login ou abre modal? Definir na change do ERP shell.
