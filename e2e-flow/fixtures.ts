@@ -8,11 +8,13 @@ import { AdminShell } from './pages/admin/shell.page';
 import { VerifyEmailPage } from './pages/admin/verify-email.page';
 import { ErpHomePage } from './pages/erp/home.page';
 import { ErpLoginPage } from './pages/erp/login.page';
+import { ModuleHostPage } from './pages/erp/module-host.page';
 import { ApiClient } from './support/api-client';
 import { Auth0Simulator } from './support/auth0-simulator';
 import { Db } from './support/db';
 import { EmailVerification } from './support/email-verification';
 import { MasterSeed } from './support/master-seed';
+import { RouteProbe } from './support/route-probe';
 
 interface Fixtures {
   db: Db;
@@ -28,6 +30,8 @@ interface Fixtures {
   companyForm: CompanyFormPage;
   erpLogin: ErpLoginPage;
   erpHome: ErpHomePage;
+  moduleHost: ModuleHostPage;
+  routeProbe: RouteProbe;
 }
 
 export const test = base.extend<Fixtures>({
@@ -48,6 +52,8 @@ export const test = base.extend<Fixtures>({
   companyForm: async ({ page }, use) => use(new CompanyFormPage(page)),
   erpLogin: async ({ page }, use) => use(new ErpLoginPage(page, ERP_URL)),
   erpHome: async ({ page, apiClient }, use) => use(new ErpHomePage(page, apiClient, ERP_URL)),
+  moduleHost: async ({ page }, use) => use(new ModuleHostPage(page)),
+  routeProbe: async ({ page }, use) => use(new RouteProbe(page)),
 });
 
 export { expect };
