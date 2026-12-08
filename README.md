@@ -2,7 +2,7 @@
 
 Camada compartilhada multi-framework para os frontends **Admin** (`AnalogJS`), **ERP** (`Next.js`) e **FactoryFloor** (`Nuxt.js`), além do proxy de borda local (simulação Cloudflare).
 
-## Pacotes (`v0.11.0`)
+## Pacotes (`v0.12.0`)
 
 - **`@genovalv/core`** (`packages/core/`): TypeScript puro (SSR-safe, zero dependências de DOM/Node/framework) com `GENOVA_BRAND_NAME` (`'Genova Cloud'`), contratos puros de sessão/auth/repositórios base (`AppSetupContext`, `CreateManagementUserPayload`, `validateAppSetupMetadata`), normalização/validação (`email`, `password`, `mfaCode`, CPF/CNPJ/CEP e máscaras `formatCpf`, `formatCnpj`, `formatCep`, `isValidCep`), catálogo/resolução de módulos, `Money`, idempotência, `onExecutePostLogin`, `isTrustedVerifyUrl`, `IEmailVerificationRepository`, `IResendCounter`, `ClockPort`/`systemClock` e i18n padrão (`pt-BR`, `en-US`, `es-ES`).
 - **`@genovalv/server`** (`packages/server/`): Pacote BFF/Node compartilhado **agnóstico de framework** (zero dependência de `h3`, Next ou Nuxt) com `Auth0Gateway` (suporte a `app_setup_id`, `app_setup_secret`, `environment` em `app_metadata` e `genova_admin` em `user_metadata`, além de `getUserMetadata`), `JoseSessionTokenGateway`, `NodeHashService`, cookies `HttpOnly`, `loadEnvFile`, casos de uso de autenticação (`ResolvePostLoginUseCase`, `PasswordLoginUseCase`, `OAuthCallbackUseCase`, `BackchannelLogoutUseCase`, com validação opcional `expectedAppSetup`) e novos casos de uso de verificação de email e sessão (`VerifyEmailUseCase`, `ResendVerificationEmailUseCase`, `RefreshSessionUseCase`, `evaluateEmailVerified`, `buildVerifyResponse`, `JweTokenCookieGateway`, `buildTokenCookieHeaders`, `TokenSet`).
@@ -19,6 +19,10 @@ Camada compartilhada multi-framework para os frontends **Admin** (`AnalogJS`), *
 - Em serverless (ex.: Vercel), cada instância ativa emite o próprio token. Crie o gateway uma vez por processo para aproveitar o cache.
 - Mudança de scopes ou revogação no Auth0 só vale após a renovação do token ou o reinício/redeploy do app. Não há invalidação em `401`/`403`.
 
+## Contrato shell ↔ remotes (v0.12.0)
+
+`@genovalv/core` exporta o contrato entre o shell (ERP) e os remotes (web components e iframes): `GENOVA_REMOTE_ATTRIBUTES`, `GENOVA_REMOTE_EVENTS`, `GenovaRemoteContext`, `GenovaRemoteEventDetailMap`, `GenovaRemoteMessage`, `GenovaRemoteKind`, `GenovaRemoteTheme`, os guards `isGenovaRemoteMessage` / `isAllowedRemoteOrigin` / `isSafeRemotePath` e os helpers `genovaRemoteTagName` / `genovaRemoteEntryUrl` (+ `GENOVA_REMOTES_PREFIX`, `GENOVA_REMOTE_ENTRY_FILE`, `GENOVA_REMOTE_READY_TIMEOUT_MS`). `postMessage` só carrega eventos de UI, nunca token. Normativo: [docs/remote-contract.md](docs/remote-contract.md). O passo E2E "admin entra no ERP com tenant da matriz" está como `test.fixme` em `e2e-flow/admin-enters-erp.spec.ts`.
+
 ## Menu: Shareds só tem o contrato (v0.11.0)
 
 - **BREAKING:** `@genovalv/core` não contém mais dados nem builders de menu de apps. Cada app (Admin, shell do ERP) monta o próprio menu.
@@ -32,7 +36,7 @@ Camada compartilhada multi-framework para os frontends **Admin** (`AnalogJS`), *
 
 - `BASE_MODULE_CATALOG` e `resolveEffectiveModules` continuam no core.
 - Apps devem re-vendorar o `.tgz` gerado por `npm pack` desta versão (nunca `.tgz` antigo).
-- Dependências internas `@genovalv/*` em `0.11.0` (peer de `@genovalv/server`: `^0.11.0`).
+- Dependências internas `@genovalv/*` em `0.12.0` (peer de `@genovalv/server`: `^0.12.0`).
 
 ## Treegrid e E2E de onboarding (v0.10.0)
 

@@ -30,8 +30,12 @@ O `tenant-id` SHALL ser a empresa ativa obtida da sessão do BFF e repassada pel
 O remote web component SHALL comunicar o shell somente pelos eventos `genova-navigate`, `genova-title`, `genova-session-expired` e `genova-ready`, disparados como `CustomEvent` com `{ bubbles: true, composed: true }`. O `@genovalv/core` MUST exportar a constante `GENOVA_REMOTE_EVENTS` e o mapa de tipos `GenovaRemoteEventDetailMap` (`genova-navigate`: `{ path: string; replace?: boolean }`; `genova-title`: `{ title: string }`; `genova-session-expired`: `{}`; `genova-ready`: `{}`).
 
 #### Scenario: Navegação atravessa Shadow DOM
-- **WHEN** um remote dentro de Shadow DOM dispara `genova-navigate` com `{ path: '/finance/contas' }`
+- **WHEN** um remote dentro de Shadow DOM dispara `genova-navigate` com `{ path: '/finance/payables' }`
 - **THEN** o shell recebe o evento no host do slot, com `detail.path` tipado
+
+#### Scenario: Path de navegação inseguro
+- **WHEN** `genova-navigate` chega com `path` absoluto (`https://...`), protocol-relative (`//host`) ou com `\`
+- **THEN** `isGenovaRemoteMessage` retorna `false` (`isSafeRemotePath`)
 
 #### Scenario: Evento fora do contrato
 - **WHEN** código tipado tenta referenciar `GenovaRemoteEventDetailMap['genova-sandbox']`
@@ -62,6 +66,13 @@ Remotes em iframe SHALL ser servidos no mesmo domínio `erp` (por path), para qu
 #### Scenario: Mensagem com campo extra de credencial
 - **WHEN** chega `{ type: 'genova-ready', detail: {}, token: 'x' }`
 - **THEN** `isGenovaRemoteMessage` retorna `false`
+
+### Requirement: Convenção de entrada e timeout
+O core SHALL exportar `GENOVA_REMOTES_PREFIX` (`/_remotes`), `GENOVA_REMOTE_ENTRY_FILE` (`remote-entry.js`), `GENOVA_REMOTE_READY_TIMEOUT_MS` (15 000) e os helpers `genovaRemoteTagName(id)` (`genova-<id>-app`) e `genovaRemoteEntryUrl(id)` (`/_remotes/<id>/remote-entry.js`), idênticos ao contrato operacional do shell.
+
+#### Scenario: Derivação por id
+- **WHEN** o shell ou um remote chama `genovaRemoteTagName('finance')` e `genovaRemoteEntryUrl('finance')`
+- **THEN** obtém `genova-finance-app` e `/_remotes/finance/remote-entry.js`
 
 ### Requirement: Lazy load por rota
 O shell SHALL carregar o bundle (ou criar o iframe) de um remote somente quando a rota sob seu `basePath` for aberta, baixando apenas o framework do módulo aberto.
