@@ -2969,11 +2969,6 @@
     "ast_hash": "ba24a21c94dab349a2386c31aa130a4e",
     "semantic_hash": ""
   },
-  ".agents/agents/hydrogen-executor.md": {
-    "mtime": 1796248733.638014,
-    "ast_hash": "d1a874ecbfc5b8fe5489133da7dba4a3",
-    "semantic_hash": ""
-  },
   ".agents/agents/queen3.6-llama-executor.md": {
     "mtime": 1796331681.889334,
     "ast_hash": "f9fbc0e01e1280117b9792fd57cd8666",
@@ -4972,6 +4967,21 @@
   ".opencode/skills/playwright-best-practices/testing-patterns/visual-regression.md": {
     "mtime": 1796839110.82919,
     "ast_hash": "d8ecb671223a17b6f0cdae573f1ac059",
+    "semantic_hash": ""
+  },
+  "scripts/install_post_merge_hook.py": {
+    "mtime": 1796839683.1162653,
+    "ast_hash": "4cab55e16e3634089a1553058fcde73b",
+    "semantic_hash": ""
+  },
+  "scripts/prune_merged_branches.py": {
+    "mtime": 1796839683.062608,
+    "ast_hash": "25d6969f737411df26003f9058bfc4e3",
+    "semantic_hash": ""
+  },
+  ".agents/agents/agent-minimal-executor.md": {
+    "mtime": 1797002823.9603891,
+    "ast_hash": "30f21c2cf7fc5e76a95779c3f70b47f3",
     "semantic_hash": ""
   }
 }

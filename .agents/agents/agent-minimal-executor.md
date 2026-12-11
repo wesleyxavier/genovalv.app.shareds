@@ -1,5 +1,5 @@
 ---
-name: hydrogen-executor
+name: agent-minimal-executor
 description: Executes focused, isolated tasks using minimal context, Graphify, RTK, and compact TOML or CSV outputs.
 subagent: true
 model: gemini-4-hydrogen-low
